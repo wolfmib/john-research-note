@@ -1,0 +1,87 @@
+{
+ "slug": "ap-precalculus-3-2-sine-cosine-and-tangent",
+ "title": "AP Precalculus 3.2 — Sine, Cosine, and Tangent",
+ "course": "AP Precalculus",
+ "unit": "3.2",
+ "question": "Read angle measures and find sine, cosine, and tangent on the unit circle.",
+ "intro": "Give exact values where possible.",
+ "questions": [
+  {
+   "title": "Find a coterminal angle",
+   "type": "mcq",
+   "prompt": "Which angle in \\([0,2\\pi)\\) shares a terminal ray with \\(-13\\pi/6\\)?",
+   "choices": [
+    "\\(7\\pi/6\\)",
+    "\\(\\pi/6\\)",
+    "\\(11\\pi/6\\)",
+    "\\(5\\pi/6\\)"
+   ],
+   "answer": "C",
+   "solution_title": "Add full turns",
+   "solution": "\\[\n\\begin{aligned}\n-\\frac{13\\pi}{6}+4\\pi &= \\boxed{\\frac{11\\pi}{6}}\n\\end{aligned}\n\\]\n\nOne full turn still leaves a negative angle."
+  },
+  {
+   "title": "Find a radian measure",
+   "type": "mcq",
+   "prompt": "A circle has radius 12 cm. An arc is 9 cm long. What angle in radians subtends it?",
+   "choices": [
+    "\\(\\frac{3}{4}\\)",
+    "\\(\\frac{4}{3}\\)",
+    "\\(3\\)",
+    "\\(108\\)"
+   ],
+   "answer": "A",
+   "solution_title": "Divide arc length by radius",
+   "solution": "\\[\n\\begin{aligned}\n\\theta &= \\frac{9}{12} \\\\\n&= \\boxed{\\frac34}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Read sine and cosine",
+   "type": "mcq",
+   "prompt": "Point \\(P=(15/17,8/17)\\) lies on the unit circle. Which pair gives \\((\\sin\\theta,\\cos\\theta)\\)?",
+   "choices": [
+    "\\((15/17,8/17)\\)",
+    "\\((-8/17,15/17)\\)",
+    "\\((8/17,-15/17)\\)",
+    "\\((8/17,15/17)\\)"
+   ],
+   "answer": "D",
+   "solution_title": "Sine uses the second coordinate",
+   "solution": "\\[\n\\begin{aligned}\n\\sin\\theta &= \\frac8{17} \\\\\n\\cos\\theta &= \\frac{15}{17}\n\\end{aligned}\n\\]\n\nThe requested order lists the vertical coordinate first."
+  },
+  {
+   "title": "Find tangent from a point",
+   "type": "mcq",
+   "prompt": "The terminal ray meets the unit circle at \\((-8/17,-15/17)\\). Find \\(\\tan\\theta\\).",
+   "choices": [
+    "\\(-\\frac{15}{8}\\)",
+    "\\(\\frac{15}{8}\\)",
+    "\\(\\frac8{15}\\)",
+    "\\(-\\frac8{15}\\)"
+   ],
+   "answer": "B",
+   "solution_title": "Divide y by x",
+   "solution": "\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{-15/17}{-8/17} \\\\\n&= \\boxed{\\frac{15}{8}}\n\\end{aligned}\n\\]\n\nThe two negative signs give a positive slope."
+  },
+  {
+   "title": "A vertical terminal ray",
+   "type": "mcq",
+   "prompt": "What is the tangent of the angle shown?",
+   "choices": [
+    "\\(0\\)",
+    "\\(1\\)",
+    "Undefined",
+    "\\(-1\\)"
+   ],
+   "answer": "C",
+   "solution_title": "A vertical ray has no defined slope",
+   "solution": "The horizontal coordinate is zero. The tangent ratio has zero in its denominator.",
+   "figure": "3-2-quiz-vertical-ray.svg",
+   "figure_alt": "The terminal ray points straight up from the origin to the unit circle."
+  }
+ ],
+ "link": [
+  "Material 3.2 ›",
+  "../math-material-sine-cosine-and-tangent/material.html"
+ ],
+ "send_to": "John"
+}
