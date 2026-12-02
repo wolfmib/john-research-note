@@ -1,0 +1,132 @@
+{
+ "slug": "math-material-sine-and-cosine-function-values",
+ "title": "Math Material — Sine and Cosine Function Values",
+ "course": "Math Material",
+ "unit": "AP Precalculus 3.3",
+ "question": "Use special triangles and quadrant signs to find exact coordinates on a circle.",
+ "intro": "Use special triangles and quadrant signs to find exact coordinates on a circle.",
+ "questions": [
+  {
+   "title": "The 45-degree triangle",
+   "prompt": "An isosceles right triangle has two equal legs. Its hypotenuse is \\(\\sqrt2\\) times a leg.",
+   "steps": [
+    "With legs 1 and 1, the hypotenuse is \\(\\sqrt2\\). Both coordinate ratios have the same value.",
+    "\\[\n\\begin{aligned}\n\\cos\\frac{\\pi}{4} &= \\boxed{\\frac{\\sqrt2}{2}} \\\\\n\\sin\\frac{\\pi}{4} &= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Find the coefficient of \\(\\sqrt2\\) in the hypotenuse for legs of length 6. Then find a leg when the hypotenuse is \\(8\\sqrt2\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Coefficient}"
+     ],
+     [
+      "\\text{Leg length}"
+     ]
+    ],
+    "answers": [
+     6.0,
+     8.0
+    ],
+    "tolerance": 1e-05
+   },
+   "figure": "3-3-45-degree-triangle.svg",
+   "figure_alt": "A right triangle with equal legs of length one and hypotenuse square root of two."
+  },
+  {
+   "title": "The 30-degree and 60-degree triangle",
+   "prompt": "Halve an equilateral triangle of side 2. Its right triangle has side lengths \\(1,\\sqrt3,2\\).",
+   "steps": [
+    "The shorter leg is opposite the 30-degree angle. The longer leg is opposite the 60-degree angle.",
+    "\\[\n\\begin{aligned}\n(\\cos\\tfrac{\\pi}{6},\\sin\\tfrac{\\pi}{6}) &= \\boxed{(\\tfrac{\\sqrt3}{2},\\tfrac12)} \\\\\n(\\cos\\tfrac{\\pi}{3},\\sin\\tfrac{\\pi}{3}) &= \\boxed{(\\tfrac12,\\tfrac{\\sqrt3}{2})}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Find the short leg for hypotenuse 14. For hypotenuse 18, enter the coefficient of \\(\\sqrt3\\) in the long leg.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Short leg}"
+     ],
+     [
+      "\\text{Coefficient}"
+     ]
+    ],
+    "answers": [
+     7.0,
+     9.0
+    ],
+    "tolerance": 1e-05
+   },
+   "figure": "3-3-30-degree-triangle.svg",
+   "figure_alt": "A right triangle with short leg one, long leg square root of three and hypotenuse two."
+  },
+  {
+   "title": "Reference angle and quadrant signs",
+   "prompt": "The reference angle is the acute angle between the terminal ray and the horizontal axis. Its ratios give the magnitudes. Use the quadrant to choose the signs.",
+   "steps": [
+    "At \\(7\\pi/6\\), the reference angle is \\(\\pi/6\\) and the ray lies in quadrant III.",
+    "\\[\n\\begin{aligned}\n\\cos\\frac{7\\pi}{6} &= \\boxed{-\\frac{\\sqrt3}{2}} \\\\\n\\sin\\frac{7\\pi}{6} &= \\boxed{-\\frac12}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Enter the signed coefficient of \\(\\sqrt2\\) in the cosine at \\(3\\pi/4\\). Then enter the sine at \\(5\\pi/6\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Coefficient}"
+     ],
+     [
+      "\\text{Sine}"
+     ]
+    ],
+    "answers": [
+     -0.5,
+     0.5
+    ],
+    "tolerance": 1e-05
+   }
+  },
+  {
+   "title": "Coordinates on a circle of radius r",
+   "prompt": "Multiply both unit-circle coordinates by the radius.",
+   "steps": [
+    "\\[\n\\begin{aligned}\nP &= (r\\cos\\theta, r\\sin\\theta)\n\\end{aligned}\n\\]",
+    "At \\(11\\pi/6\\) on a circle of radius 10, the point lies below the horizontal axis.\n\n\\[\n\\begin{aligned}\nx &= 10\\cdot\\frac{\\sqrt3}{2} \\\\\n&= 5\\sqrt3 \\\\\ny &= 10\\left(-\\frac12\\right) \\\\\n&= -5 \\\\\nP &= \\boxed{(5\\sqrt3,-5)}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Use radius 14 and angle \\(2\\pi/3\\). Enter x and the coefficient of \\(\\sqrt3\\) in y.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "x"
+     ],
+     [
+      "\\text{Coefficient}"
+     ]
+    ],
+    "answers": [
+     -7.0,
+     7.0
+    ],
+    "tolerance": 1e-05
+   },
+   "figure": "3-3-circle-radius.svg",
+   "figure_alt": "A ray goes down and right to a point on a circle of radius r. Dashed lines show its projections."
+  }
+ ],
+ "link": [
+  "Quiz 3.3 ›",
+  "../ap-precalculus-3-3-sine-and-cosine-function-values/quiz.html"
+ ]
+}

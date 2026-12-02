@@ -192,6 +192,7 @@ Practice quizzes and worked math material by course and topic.
 | [Malta Year 8 Math Chapter 3 — Angles Practice](topics/basic-math/malta-year-8-math-chapter-3-angles-practice/content.md) | 12 angle questions, each with a picture: 4 Easy, 4 Medium, 4 Hard. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-3-angles-practice/quiz.html) |
 | [Math Material — Sine, Cosine, and Tangent](topics/basic-math/math-material-sine-cosine-and-tangent/content.md) | Read angle measures and find sine, cosine, and tangent on the unit circle. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sine-cosine-and-tangent/material.html) |
 | [AP Precalculus 3.2 — Sine, Cosine, and Tangent](topics/basic-math/ap-precalculus-3-2-sine-cosine-and-tangent/content.md) | Read angle measures and find sine, cosine, and tangent on the unit circle. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-2-sine-cosine-and-tangent/quiz.html) |
+| [Math Material — Sine and Cosine Function Values](topics/basic-math/math-material-sine-and-cosine-function-values/content.md) | Use special triangles and quadrant signs to find exact coordinates on a circle. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sine-and-cosine-function-values/material.html) |
 
 ## Animations
 
