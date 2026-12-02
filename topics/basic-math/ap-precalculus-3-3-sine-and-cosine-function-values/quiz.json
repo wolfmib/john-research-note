@@ -1,0 +1,87 @@
+{
+ "slug": "ap-precalculus-3-3-sine-and-cosine-function-values",
+ "title": "AP Precalculus 3.3 — Sine and Cosine Function Values",
+ "course": "AP Precalculus",
+ "unit": "3.3",
+ "question": "Use special triangles and quadrant signs to find exact coordinates on a circle.",
+ "intro": "Give exact values where possible.",
+ "questions": [
+  {
+   "title": "An exact cosine",
+   "type": "mcq",
+   "prompt": "Find \\(\\cos(5\\pi/4)\\) exactly.",
+   "choices": [
+    "\\(\\frac{\\sqrt2}{2}\\)",
+    "\\(-\\frac{\\sqrt2}{2}\\)",
+    "\\(-\\frac12\\)",
+    "\\(-\\frac{\\sqrt3}{2}\\)"
+   ],
+   "answer": "B",
+   "solution_title": "Use the reference angle and the quadrant",
+   "solution": "The reference angle is \\(\\pi/4\\). In quadrant III, the horizontal coordinate is negative.\n\n\\[\n\\begin{aligned}\n\\cos\\frac{5\\pi}{4} &= \\boxed{-\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Use the taller leg",
+   "type": "mcq",
+   "prompt": "Find \\(\\sin(2\\pi/3)\\) exactly.",
+   "choices": [
+    "\\(-\\frac{\\sqrt3}{2}\\)",
+    "\\(\\frac12\\)",
+    "\\(\\frac{\\sqrt2}{2}\\)",
+    "\\(\\frac{\\sqrt3}{2}\\)"
+   ],
+   "answer": "D",
+   "solution_title": "Sine is positive in quadrant II",
+   "solution": "The reference angle is \\(\\pi/3\\), so the sine uses the longer leg of the special triangle.\n\n\\[\n\\begin{aligned}\n\\sin\\frac{2\\pi}{3} &= \\boxed{\\frac{\\sqrt3}{2}}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Choose both signs",
+   "type": "mcq",
+   "prompt": "Which unit-circle point matches \\(\\theta=5\\pi/3\\)?",
+   "choices": [
+    "\\((\\frac12,-\\frac{\\sqrt3}{2})\\)",
+    "\\((-\\frac12,\\frac{\\sqrt3}{2})\\)",
+    "\\((\\frac{\\sqrt3}{2},-\\frac12)\\)",
+    "\\((\\frac12,\\frac{\\sqrt3}{2})\\)"
+   ],
+   "answer": "A",
+   "solution_title": "The horizontal coordinate is positive",
+   "solution": "The reference angle is \\(\\pi/3\\). The point is to the right and below the origin.\n\n\\[\n\\begin{aligned}\nP &= \\boxed{(\\tfrac12,-\\tfrac{\\sqrt3}{2})}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Scale the point by the radius",
+   "type": "mcq",
+   "prompt": "The angle shown is \\(3\\pi/4\\) on a circle of radius 12. Find P.",
+   "choices": [
+    "\\((6\\sqrt2,6\\sqrt2)\\)",
+    "\\((-\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2})\\)",
+    "\\((-6\\sqrt2,6\\sqrt2)\\)",
+    "\\((-6\\sqrt2,-6\\sqrt2)\\)"
+   ],
+   "answer": "C",
+   "solution_title": "Multiply both coordinates by 12",
+   "solution": "\\[\n\\begin{aligned}\nP &= 12(-\\tfrac{\\sqrt2}{2},\\tfrac{\\sqrt2}{2}) \\\\\n&= \\boxed{(-6\\sqrt2,6\\sqrt2)}\n\\end{aligned}\n\\]",
+   "figure": "3-3-quiz-quadrant-two.svg",
+   "figure_alt": "A circle of radius 12 with the terminal point in quadrant II."
+  },
+  {
+   "title": "Read a signed vertical displacement",
+   "type": "mcq",
+   "prompt": "A point is on a circle of radius 16 centred at the origin. What is its vertical displacement at angle \\(4\\pi/3\\)?",
+   "choices": [
+    "\\(-8\\sqrt3\\)",
+    "\\(8\\sqrt3\\)",
+    "\\(-8\\)",
+    "\\(8\\)"
+   ],
+   "answer": "A",
+   "solution_title": "Use the sine for height relative to the centre",
+   "solution": "\\[\n\\begin{aligned}\ny &= 16\\sin\\frac{4\\pi}{3} \\\\\n&= 16\\left(-\\frac{\\sqrt3}{2}\\right) \\\\\n&= \\boxed{-8\\sqrt3}\n\\end{aligned}\n\\]"
+  }
+ ],
+ "link": [
+  "Material 3.3 ›",
+  "../math-material-sine-and-cosine-function-values/material.html"
+ ],
+ "send_to": "John"
+}
