@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 290' width='440' height='290' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='438' height='288' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='angle-arrow' markerWidth='6' markerHeight='6' refX='5' refY='3' orient='auto'><path d='M 0 0 L 6 3 L 0 6 Z' fill='#cf222e'/></marker></defs>
+<circle cx='220' cy='147' r='101' fill='none' stroke='#d0d7de' stroke-width='2'/>
+<path d='M 90 147 H 352 M 220 20 V 273' stroke='#57606a' stroke-width='1.5'/>
+<text x='359' y='152' fill='#1f2328'>x</text>
+<text x='228' y='26' fill='#1f2328'>y</text>
+<path d='M 126.77 147 V 108.15 H 220' fill='none' stroke='#57606a' stroke-dasharray='4 4'/>
+<path d='M 251 147 A 31 31 0 0 0 191.38 135.08' fill='none' stroke='#cf222e' stroke-width='2' marker-end='url(#angle-arrow)'/>
+<text x='224.22' y='105.91' fill='#cf222e'>θ</text>
+<path d='M 220 147 L 126.77 108.15' stroke='#0969da' stroke-width='3'/>
+<text x='173.38' y='115.58' fill='#0969da'>1</text>
+<circle cx='126.77' cy='108.15' r='4.5' fill='#0969da'/>
+<text x='117.77' y='113.15' text-anchor='end' fill='#1f2328'>P</text>
+</svg>
