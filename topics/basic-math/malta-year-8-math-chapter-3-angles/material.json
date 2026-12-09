@@ -5,7 +5,7 @@
  "unit": "Chapter 3",
  "root": "chapters",
  "question": "Angle types, then the angle facts: straight line, around a point, crossing lines, triangles, parallel lines.",
- "intro": "**Ten cards, one idea each.**\n\n- Look at the figure.\n- Tap **Show working** for the example.\n- Type your answer and press **Check**.\n\n**Key facts:**\n\n\\[\\begin{aligned} \\text{straight line} &= 180^\\circ \\\\ \\text{around a point} &= 360^\\circ \\\\ \\text{triangle} &= 180^\\circ \\end{aligned}\\]",
+ "intro": "**Ten cards, one idea each.**\n\n- Look at the figure and read the example.\n- Tap **Show working**: the working opens right under it.\n- Then try **Your turn** and press **Check**.\n\n**Key facts:**\n\n\\[\\begin{aligned} \\text{straight line} &= 180^\\circ \\\\ \\text{around a point} &= 360^\\circ \\\\ \\text{triangle} &= 180^\\circ \\end{aligned}\\]",
  "link": [
   "Practice quiz ›",
   "../malta-year-8-math-chapter-3-angles-practice/quiz.html"
@@ -17,8 +17,9 @@
    "prompt": "- **acute**: less than \\(90^\\circ\\)\n- **right**: exactly \\(90^\\circ\\)\n- **obtuse**: between \\(90^\\circ\\) and \\(180^\\circ\\)\n- **straight**: exactly \\(180^\\circ\\)\n- **reflex**: between \\(180^\\circ\\) and \\(360^\\circ\\)",
    "figure": "a01-types.svg",
    "figure_alt": "Five angles side by side: acute, right, obtuse, straight and reflex.",
+   "example": "**Example:** an angle of \\(128^\\circ\\).",
    "steps": [
-    "**Example:** an angle of \\(128^\\circ\\).\n\nIt is more than \\(90^\\circ\\) and less than \\(180^\\circ\\).\n\n\\[128^\\circ \\to \\boxed{\\text{obtuse}}\\]"
+    "It is more than \\(90^\\circ\\) and less than \\(180^\\circ\\).\n\n\\[128^\\circ \\to \\boxed{\\text{obtuse}}\\]"
    ],
    "practice": {
     "intro": "A reflex angle is less than one full turn.",
@@ -43,8 +44,9 @@
    "prompt": "- Angles on a straight line **add up to \\(180^\\circ\\)**.\n- Missing angle = \\(180^\\circ\\) − the angle you know.",
    "figure": "a02-line.svg",
    "figure_alt": "A straight line with one ray; the left angle is 130 degrees and the right angle is x.",
+   "example": "**Example:** \\(130^\\circ\\) and \\(x\\) on a straight line.",
    "steps": [
-    "**Example:** \\(130^\\circ\\) and \\(x\\) on a straight line.\n\n\\[\\begin{aligned} x &= 180^\\circ - 130^\\circ \\\\ &= \\boxed{50^\\circ} \\end{aligned}\\]"
+    "\\[\\begin{aligned} x &= 180^\\circ - 130^\\circ \\\\ &= \\boxed{50^\\circ} \\end{aligned}\\]"
    ],
    "practice": {
     "intro": "Two angles on a straight line: \\(72^\\circ\\) and \\(x\\).",
@@ -69,8 +71,9 @@
    "prompt": "- Angles all the way **around a point add up to \\(360^\\circ\\)**: one full turn.\n- Add the angles you know, then take the total from \\(360^\\circ\\).",
    "figure": "a03-point.svg",
    "figure_alt": "Three rays from one point make angles of 150 degrees, 120 degrees and x.",
+   "example": "**Example:** \\(150^\\circ\\), \\(120^\\circ\\) and \\(x\\) around a point.",
    "steps": [
-    "**Example:** \\(150^\\circ\\), \\(120^\\circ\\) and \\(x\\) around a point.\n\n\\[\\begin{aligned} 150^\\circ + 120^\\circ &= 270^\\circ \\\\ x &= 360^\\circ - 270^\\circ \\\\ &= \\boxed{90^\\circ} \\end{aligned}\\]"
+    "\\[\\begin{aligned} 150^\\circ + 120^\\circ &= 270^\\circ \\\\ x &= 360^\\circ - 270^\\circ \\\\ &= \\boxed{90^\\circ} \\end{aligned}\\]"
    ],
    "practice": {
     "intro": "Two angles around a point: \\(200^\\circ\\) and \\(x\\).",
@@ -95,8 +98,9 @@
    "prompt": "- Two straight lines cross: **opposite angles are equal**.\n- Neighbouring angles sit on a straight line, so they **add up to \\(180^\\circ\\)**.",
    "figure": "a04-crossing.svg",
    "figure_alt": "Two crossing lines: an angle of 40 degrees, x opposite it, and y next to it.",
+   "example": "**Example:** one angle is \\(40^\\circ\\).",
    "steps": [
-    "**Example:** one angle is \\(40^\\circ\\).\n\n\\[\\begin{aligned} x &= \\boxed{40^\\circ} \\\\ y &= 180^\\circ - 40^\\circ \\\\ &= \\boxed{140^\\circ} \\end{aligned}\\]"
+    "\\[\\begin{aligned} x &= \\boxed{40^\\circ} \\\\ y &= 180^\\circ - 40^\\circ \\\\ &= \\boxed{140^\\circ} \\end{aligned}\\]"
    ],
    "practice": {
     "intro": "- Two lines cross.\n- One angle is \\(115^\\circ\\).",
@@ -121,8 +125,9 @@
    "prompt": "- The three angles of any triangle **add up to \\(180^\\circ\\)**.\n- Add the two you know, take the total from \\(180^\\circ\\).",
    "figure": "a05-triangle.svg",
    "figure_alt": "A triangle with angles 50 degrees and 60 degrees at the base and x at the top.",
+   "example": "**Example:** \\(50^\\circ\\), \\(60^\\circ\\) and \\(x\\).",
    "steps": [
-    "**Example:** \\(50^\\circ\\), \\(60^\\circ\\) and \\(x\\).\n\n\\[\\begin{aligned} 50^\\circ + 60^\\circ &= 110^\\circ \\\\ x &= 180^\\circ - 110^\\circ \\\\ &= \\boxed{70^\\circ} \\end{aligned}\\]"
+    "\\[\\begin{aligned} 50^\\circ + 60^\\circ &= 110^\\circ \\\\ x &= 180^\\circ - 110^\\circ \\\\ &= \\boxed{70^\\circ} \\end{aligned}\\]"
    ],
    "practice": {
     "intro": "A triangle has angles \\(90^\\circ\\) and \\(35^\\circ\\).",
@@ -147,8 +152,9 @@
    "prompt": "- **Isosceles**: two equal sides (the tick marks).\n- The two **base angles** next to the third side are **equal**.",
    "figure": "a06-isosceles.svg",
    "figure_alt": "An isosceles triangle with ticks on its two equal sides; the top angle is 40 degrees and both base angles are x.",
+   "example": "**Example:** the top angle is \\(40^\\circ\\).",
    "steps": [
-    "**Example:** the top angle is \\(40^\\circ\\).\n\n\\[\\begin{aligned} x + x &= 180^\\circ - 40^\\circ \\\\ 2x &= 140^\\circ \\\\ x &= \\boxed{70^\\circ} \\end{aligned}\\]"
+    "\\[\\begin{aligned} x + x &= 180^\\circ - 40^\\circ \\\\ 2x &= 140^\\circ \\\\ x &= \\boxed{70^\\circ} \\end{aligned}\\]"
    ],
    "practice": {
     "intro": "An isosceles triangle has a top angle of \\(100^\\circ\\).",
@@ -173,8 +179,9 @@
    "prompt": "- Make one side of a triangle longer: the angle outside is the **exterior angle**.\n- Exterior angle = the **two opposite inside angles added**.",
    "figure": "a07-exterior.svg",
    "figure_alt": "A triangle with inside angles 50 and 60 degrees; the base is extended on the right and the outside angle is y.",
+   "example": "**Example:** the inside angles opposite are \\(50^\\circ\\) and \\(60^\\circ\\).",
    "steps": [
-    "**Example:** the inside angles opposite are \\(50^\\circ\\) and \\(60^\\circ\\).\n\n\\[\\begin{aligned} y &= 50^\\circ + 60^\\circ \\\\ &= \\boxed{110^\\circ} \\end{aligned}\\]"
+    "\\[\\begin{aligned} y &= 50^\\circ + 60^\\circ \\\\ &= \\boxed{110^\\circ} \\end{aligned}\\]"
    ],
    "practice": {
     "intro": "The two opposite inside angles are \\(45^\\circ\\) and \\(75^\\circ\\).",
@@ -199,22 +206,23 @@
    "prompt": "- The arrows mark **parallel** lines.\n- Angles in the **same position** at each crossing are **equal**: an **F** shape.",
    "figure": "a08-corresponding.svg",
    "figure_alt": "Two parallel lines cut by a slanted line; 65 degrees at the top crossing and x in the same position at the bottom.",
+   "example": "**Example:** the top angle is \\(65^\\circ\\).",
    "steps": [
-    "**Example:** the top angle is \\(65^\\circ\\).\n\nSame position at the bottom crossing:\n\n\\[x = \\boxed{65^\\circ}\\]"
+    "Same position at the bottom crossing:\n\n\\[x = \\boxed{65^\\circ}\\]"
    ],
    "practice": {
-    "intro": "- A corresponding angle is \\(70^\\circ\\).\n- Find its neighbour on the straight line.",
+    "intro": "- The top angle is \\(70^\\circ\\).\n- \\(x\\) is in the same position at the bottom crossing.",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "\\text{Neighbour (}^\\circ\\text{)}"
+      "x\\ (^\\circ)"
      ]
     ],
     "answers": [
-     110
+     70
     ],
     "tolerance": 1e-06
    }
@@ -225,8 +233,9 @@
    "prompt": "- Between the parallel lines, on **opposite sides** of the slanted line.\n- Alternate angles are **equal**: a **Z** shape.",
    "figure": "a09-alternate.svg",
    "figure_alt": "Two parallel lines and a slanted line; 48 degrees below the top line on the left and x above the bottom line on the right.",
+   "example": "**Example:** \\(48^\\circ\\) inside the Z.",
    "steps": [
-    "**Example:** \\(48^\\circ\\) inside the Z.\n\n\\[x = \\boxed{48^\\circ}\\]"
+    "\\[x = \\boxed{48^\\circ}\\]"
    ],
    "practice": {
     "intro": "An alternate angle is \\(57^\\circ\\).",
@@ -251,8 +260,9 @@
    "prompt": "- Between the parallel lines, on the **same side** of the slanted line.\n- Co-interior angles **add up to \\(180^\\circ\\)**: a **C** shape.",
    "figure": "a10-cointerior.svg",
    "figure_alt": "Two parallel lines and a slanted line; on the left side between the lines, 110 degrees at the bottom and x at the top.",
+   "example": "**Example:** one is \\(110^\\circ\\).",
    "steps": [
-    "**Example:** one is \\(110^\\circ\\).\n\n\\[\\begin{aligned} x &= 180^\\circ - 110^\\circ \\\\ &= \\boxed{70^\\circ} \\end{aligned}\\]"
+    "\\[\\begin{aligned} x &= 180^\\circ - 110^\\circ \\\\ &= \\boxed{70^\\circ} \\end{aligned}\\]"
    ],
    "practice": {
     "intro": "One co-interior angle is \\(75^\\circ\\).",
