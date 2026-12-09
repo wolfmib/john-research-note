@@ -1,0 +1,263 @@
+{
+ "slug": "malta-year-8-math-chapter-17-transformations",
+ "title": "Malta Year 8 Math Chapter 17 — Transformations",
+ "course": "Malta Year 8 Math",
+ "unit": "Chapter 17",
+ "root": "chapters",
+ "question": "Slide, flip and turn a shape on a grid: translation, reflection and rotation.",
+ "intro": "**Eight cards, one idea each.**\n\n- Look at the picture: the orange shape moves to the dashed blue shape.\n- Read the example, then tap **Show working**: the working opens right under it.\n- Then try **Your turn**: type the new \\(x\\) and the new \\(y\\), and press **Check**.\n- The **±** button puts in a minus sign.\n\n**Three moves:**\n\n- translation: **slide**\n- reflection: **flip** over a mirror line\n- rotation: **turn** about a point",
+ "link": [
+  "Practice quiz ›",
+  "../malta-year-8-math-chapter-17-transformations-practice/quiz.html"
+ ],
+ "questions": [
+  {
+   "group": "17.1 Translation",
+   "title": "Translation: slide the shape",
+   "prompt": "- A **translation** slides a shape. It does not turn or flip.\n- Every corner moves the **same** number of squares across and the same number up or down.\n- Right adds to \\(x\\), left takes away. Up adds to \\(y\\), down takes away.",
+   "figure": "t01-slide.svg",
+   "figure_alt": "A grid. Orange triangle ABC with A at (1, 1). An arrow goes from A to A′ at (4, 3). The dashed blue triangle A′B′C′ is the same shape, 3 squares to the right and 2 squares up.",
+   "example": "- **Example:** slide triangle ABC 3 squares right and 2 squares up.\n- Where does \\(A(1, 1)\\) go?",
+   "steps": [
+    "\\[\\begin{aligned} x &= 1 + 3 \\\\ &= 4 \\\\ y &= 1 + 2 \\\\ &= 3 \\end{aligned}\\]\n\n\\(A\\) goes to \\(\\boxed{A'(4, 3)}\\)."
+   ],
+   "practice": {
+    "intro": "The point \\((2, 1)\\) slides 4 squares right and 1 square up.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     6,
+     2
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "17.1 Translation",
+   "title": "Translation by a column vector",
+   "prompt": "- A column vector is a short way to write a slide: \\(\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}\\).\n- The **top** number moves across: plus is right, minus is left.\n- The **bottom** number moves up or down: plus is up, minus is down.",
+   "figure": "t02-vector.svg",
+   "figure_alt": "A grid. Orange triangle ABC with A at (−6, 3). An arrow goes from A to A′ at (−3, 1). The dashed blue triangle A′B′C′ is 3 squares to the right and 2 squares down.",
+   "example": "- **Example:** translate triangle ABC by \\(\\begin{pmatrix} 3 \\\\ -2 \\end{pmatrix}\\).\n- Where does \\(A(-6, 3)\\) go?",
+   "steps": [
+    "- Top 3: 3 squares right.\n- Bottom −2: 2 squares down.\n\n\\[\\begin{aligned} x &= -6 + 3 \\\\ &= -3 \\\\ y &= 3 - 2 \\\\ &= 1 \\end{aligned}\\]\n\n\\(A\\) goes to \\(\\boxed{A'(-3, 1)}\\)."
+   ],
+   "practice": {
+    "intro": "Translate the point \\((-1, 4)\\) by \\(\\begin{pmatrix} 2 \\\\ -3 \\end{pmatrix}\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     1,
+     1
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "17.2 Reflection",
+   "title": "Reflection in the y-axis",
+   "prompt": "- A **reflection** flips a shape over a mirror line.\n- Each corner ends up the **same distance** from the mirror, on the other side.\n- Mirror = the \\(y\\)-axis: \\(x\\) changes sign, \\(y\\) stays the same.",
+   "figure": "t03-mirror-y.svg",
+   "figure_alt": "A grid. The y-axis is drawn as a dashed green mirror. Orange triangle ABC is on the right with B at (5, 1). The dashed blue triangle A′B′C′ is its mirror image on the left, with B′ at (−5, 1).",
+   "example": "- **Example:** reflect triangle ABC in the \\(y\\)-axis.\n- Where does \\(B(5, 1)\\) go?",
+   "steps": [
+    "- \\(B\\) is 5 squares right of the mirror, so \\(B'\\) is 5 squares left of it.\n- The height does not change.\n\n\\[\\begin{aligned} x &= -5 \\\\ y &= 1 \\end{aligned}\\]\n\n\\(B\\) goes to \\(\\boxed{B'(-5, 1)}\\)."
+   ],
+   "practice": {
+    "intro": "Reflect the point \\((4, 1)\\) in the \\(y\\)-axis.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     -4,
+     1
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "17.2 Reflection",
+   "title": "Reflection in the x-axis",
+   "prompt": "- Mirror = the \\(x\\)-axis: the shape flips **upside down**.\n- \\(y\\) changes sign, \\(x\\) stays the same.",
+   "figure": "t04-mirror-x.svg",
+   "figure_alt": "A grid. The x-axis is drawn as a dashed green mirror. Orange triangle ABC is above it with C at (−4, 4). The dashed blue triangle A′B′C′ is its mirror image below, with C′ at (−4, −4).",
+   "example": "- **Example:** reflect triangle ABC in the \\(x\\)-axis.\n- Where does \\(C(-4, 4)\\) go?",
+   "steps": [
+    "- \\(C\\) is 4 squares above the mirror, so \\(C'\\) is 4 squares below it.\n- It stays at the same \\(x\\).\n\n\\[\\begin{aligned} x &= -4 \\\\ y &= -4 \\end{aligned}\\]\n\n\\(C\\) goes to \\(\\boxed{C'(-4, -4)}\\)."
+   ],
+   "practice": {
+    "intro": "Reflect the point \\((-5, 2)\\) in the \\(x\\)-axis.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     -5,
+     -2
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "17.2 Reflection",
+   "title": "Reflection in the line x = 2",
+   "prompt": "- The line \\(x = 2\\) is the **up-and-down line** through 2 on the \\(x\\)-axis.\n- Count the squares from the corner to the mirror.\n- Count the same number of squares on the other side. \\(y\\) stays the same.",
+   "figure": "t05-mirror-x2.svg",
+   "figure_alt": "A grid. A dashed green mirror line goes straight up through 2 on the x-axis. Orange triangle ABC is to its right with B at (5, 1). The dashed blue triangle A′B′C′ is its mirror image on the left, with B′ at (−1, 1).",
+   "example": "- **Example:** reflect triangle ABC in the line \\(x = 2\\).\n- Where does \\(B(5, 1)\\) go?",
+   "steps": [
+    "\\(B\\) is 3 squares right of the mirror, so \\(B'\\) is 3 squares left of it.\n\n\\[\\begin{aligned} \\text{squares to the mirror} &= 5 - 2 \\\\ &= 3 \\\\ x &= 2 - 3 \\\\ &= -1 \\end{aligned}\\]\n\n\\(B\\) goes to \\(\\boxed{B'(-1, 1)}\\)."
+   ],
+   "practice": {
+    "intro": "Reflect the point \\((0, 3)\\) in the line \\(x = 2\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     4,
+     3
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "17.3 Rotation",
+   "title": "Rotation of 180° about (0, 0)",
+   "prompt": "- A **rotation** turns a shape around a centre point. Here the centre is \\((0, 0)\\).\n- A half turn is \\(180^\\circ\\). Clockwise or anticlockwise gives the same answer.\n- Both numbers change sign.",
+   "figure": "t06-turn-180.svg",
+   "figure_alt": "A grid with a green dot at (0, 0) and a curved green arrow for a half turn. Orange triangle ABC is top right with B at (5, 1). The dashed blue triangle A′B′C′ is bottom left, upside down, with B′ at (−5, −1).",
+   "example": "- **Example:** rotate triangle ABC \\(180^\\circ\\) about \\((0, 0)\\).\n- Where does \\(B(5, 1)\\) go?",
+   "steps": [
+    "Change the sign of both numbers.\n\n\\[\\begin{aligned} x &= -5 \\\\ y &= -1 \\end{aligned}\\]\n\n\\(B\\) goes to \\(\\boxed{B'(-5, -1)}\\)."
+   ],
+   "practice": {
+    "intro": "Rotate the point \\((2, -4)\\) by \\(180^\\circ\\) about \\((0, 0)\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     -2,
+     4
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "17.3 Rotation",
+   "title": "Rotation of 90° clockwise about (0, 0)",
+   "prompt": "- A quarter turn, the way the hands of a clock move.\n- Swap the two numbers, then change the sign of the **second** one.\n- Check with the picture: a corner top right ends up bottom right.",
+   "figure": "t07-turn-90-clockwise.svg",
+   "figure_alt": "A grid with a green dot at (0, 0) and a curved green arrow turning a quarter turn clockwise. Orange triangle ABC is top right with B at (5, 1). The dashed blue triangle A′B′C′ is bottom right, with B′ at (1, −5).",
+   "example": "- **Example:** rotate triangle ABC \\(90^\\circ\\) clockwise about \\((0, 0)\\).\n- Where does \\(B(5, 1)\\) go?",
+   "steps": [
+    "- Swap: \\((5, 1)\\) becomes \\((1, 5)\\).\n- Change the sign of the second number.\n\n\\[\\begin{aligned} x &= 1 \\\\ y &= -5 \\end{aligned}\\]\n\n\\(B\\) goes to \\(\\boxed{B'(1, -5)}\\)."
+   ],
+   "practice": {
+    "intro": "Rotate the point \\((2, 4)\\) by \\(90^\\circ\\) clockwise about \\((0, 0)\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     4,
+     -2
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "17.3 Rotation",
+   "title": "Rotation of 90° anticlockwise about (0, 0)",
+   "prompt": "- A quarter turn the **other** way, against the clock.\n- Swap the two numbers, then change the sign of the **first** one.\n- Check with the picture: a corner top right ends up top left.",
+   "figure": "t08-turn-90-anticlockwise.svg",
+   "figure_alt": "A grid with a green dot at (0, 0) and a curved green arrow turning a quarter turn anticlockwise. Orange triangle ABC is top right with B at (5, 1). The dashed blue triangle A′B′C′ is top left, with B′ at (−1, 5).",
+   "example": "- **Example:** rotate triangle ABC \\(90^\\circ\\) anticlockwise about \\((0, 0)\\).\n- Where does \\(B(5, 1)\\) go?",
+   "steps": [
+    "- Swap: \\((5, 1)\\) becomes \\((1, 5)\\).\n- Change the sign of the first number.\n\n\\[\\begin{aligned} x &= -1 \\\\ y &= 5 \\end{aligned}\\]\n\n\\(B\\) goes to \\(\\boxed{B'(-1, 5)}\\)."
+   ],
+   "practice": {
+    "intro": "Rotate the point \\((4, 2)\\) by \\(90^\\circ\\) anticlockwise about \\((0, 0)\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{new } x"
+     ],
+     [
+      "\\text{new } y"
+     ]
+    ],
+    "answers": [
+     -2,
+     4
+    ],
+    "tolerance": 1e-06
+   }
+  }
+ ]
+}
