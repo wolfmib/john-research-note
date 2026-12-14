@@ -196,6 +196,7 @@ Practice quizzes and worked math material by course and topic.
 | [AP Precalculus 3.3 — Sine and Cosine Function Values](topics/basic-math/ap-precalculus-3-3-sine-and-cosine-function-values/content.md) | Use special triangles and quadrant signs to find exact coordinates on a circle. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-3-sine-and-cosine-function-values/quiz.html) |
 | [Malta Year 8 Math Chapter 17 — Transformations](topics/basic-math/malta-year-8-math-chapter-17-transformations/content.md) | Slide, flip and turn a shape on a grid: translation, reflection and rotation. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-17-transformations/material.html) |
 | [Malta Year 8 Math Chapter 17 — Transformations Practice](topics/basic-math/malta-year-8-math-chapter-17-transformations-practice/content.md) | 8 questions, each with a picture: slide, flip or turn a triangle and find where a corner goes. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-17-transformations-practice/quiz.html) |
+| [Malta Year 8 Math Chapter 11 — Perimeter and Area](topics/basic-math/malta-year-8-math-chapter-11-perimeter-and-area/content.md) | Perimeter and area of rectangles, triangles, parallelograms, trapeziums and L-shapes. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-11-perimeter-and-area/material.html) |
 
 ## Animations
 

@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 374' width='520' height='374' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='518' height='372' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='m0' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2328'/></marker><marker id='m1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#0969da'/></marker><marker id='m2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#cf222e'/></marker><marker id='m3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1a7f37'/></marker><marker id='m4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#bc4c00'/></marker><marker id='m5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs>
+<polygon points='90.0,274.0 430.0,274.0 243.0,70.0' fill='#fff8c5' stroke='#bc4c00' stroke-width='3' stroke-linejoin='round'/>
+<text x='260.0' y='307.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>10 cm</text>
+<text x='145.7' y='163.4' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>7.5 cm</text>
+<line x1='243.0' y1='70.0' x2='243.0' y2='274.0' stroke='#0969da' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='8 5'/>
+<text x='253.0' y='179.0' font-size='20' font-weight='700' text-anchor='start' fill='#0969da'>6 cm</text>
+<path d='M257.0,274.0 L257.0,260.0 L243.0,260.0' stroke='#1f2328' stroke-width='1.8' fill='none' stroke-linejoin='round'/>
+<text x='260.0' y='362.0' font-size='18' font-weight='600' text-anchor='middle' fill='#57606a'>use the height, not the sloping side</text>
+</svg>
