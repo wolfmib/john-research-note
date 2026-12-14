@@ -1,0 +1,9 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 330' width='420' height='330' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='418' height='328' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='m0' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2328'/></marker><marker id='m1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#0969da'/></marker><marker id='m2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#cf222e'/></marker><marker id='m3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1a7f37'/></marker><marker id='m4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#bc4c00'/></marker><marker id='m5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs>
+<path d='M210,150 L210.0,35.0 A115,115 0 0 1 277.6,243.0 Z' stroke='#1f2328' stroke-width='2' fill='#dafbe1' stroke-linejoin='round'/>
+<text x='275.6' y='135.7' font-size='18' font-weight='700' text-anchor='middle' fill='#1f2328'>football</text>
+<path d='M210,150 L277.6,243.0 A115,115 0 1 1 210.0,35.0 Z' stroke='#1f2328' stroke-width='2' fill='#ddf4ff' stroke-linejoin='round'/>
+<text x='144.4' y='178.3' font-size='18' font-weight='700' text-anchor='middle' fill='#1f2328'>other</text>
+<text x='210.0' y='316.0' font-size='18' font-weight='600' text-anchor='middle' fill='#57606a'>30 pupils</text>
+</svg>

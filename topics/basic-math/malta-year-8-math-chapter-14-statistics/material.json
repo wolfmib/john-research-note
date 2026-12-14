@@ -1,0 +1,231 @@
+{
+ "slug": "malta-year-8-math-chapter-14-statistics",
+ "title": "Malta Year 8 Math Chapter 14 — Statistics",
+ "course": "Malta Year 8 Math",
+ "unit": "Chapter 14",
+ "root": "chapters",
+ "question": "Mean, median, mode and range; frequency tables, bar charts and pie charts; two dice and expected frequency.",
+ "intro": "**Eight cards, one idea each.**\n\n- Look at the picture and read the example.\n- Tap **Show working**: the working opens right under it.\n- Then try **Your turn** and press **Check**.\n\n**Three averages:** the mean, the median and the mode.",
+ "questions": [
+  {
+   "group": "14.1 Averages and range",
+   "title": "The mean",
+   "prompt": "- The **mean** is one kind of average.\n- Add all the values, then divide by how many values there are.",
+   "figure": "s01-mean.svg",
+   "figure_alt": "Five boxes with the values 3, 5, 8, 6 and 8.",
+   "example": "**Example:** find the mean of 3, 5, 8, 6 and 8.",
+   "steps": [
+    "\\[\\begin{aligned} \\text{sum} &= 3 + 5 + 8 + 6 + 8 \\\\ &= 30 \\\\ \\text{mean} &= 30 \\div 5 \\\\ &= 6 \\end{aligned}\\]\n\nThe mean is \\(\\boxed{6}\\)."
+   ],
+   "practice": {
+    "intro": "Find the mean of 2, 9, 4 and 5.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Mean}"
+     ]
+    ],
+    "answers": [
+     5
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "14.1 Averages and range",
+   "title": "The median",
+   "prompt": "- The **median** is the middle value once the values are in order.\n- With an odd number of values, it is the one in the middle.\n- With an even number of values, there are two in the middle: the median is halfway between them.",
+   "figure": "s02-median.svg",
+   "figure_alt": "Six boxes in order: 2, 4, 6, 7, 9, 12. The two middle boxes, 6 and 7, are highlighted.",
+   "example": "**Example:** find the median of 9, 2, 7, 4, 12 and 6.",
+   "steps": [
+    "\\[\\begin{aligned} \\text{in order} &: 2,\\ 4,\\ 6,\\ 7,\\ 9,\\ 12 \\\\ \\text{median} &= (6 + 7) \\div 2 \\\\ &= 6.5 \\end{aligned}\\]\n\nThe median is \\(\\boxed{6.5}\\)."
+   ],
+   "practice": {
+    "intro": "Find the median of 15, 3, 9 and 6.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Median}"
+     ]
+    ],
+    "answers": [
+     7.5
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "14.1 Averages and range",
+   "title": "The mode and the range",
+   "prompt": "- The **mode** is the value that comes up most often.\n- The **range** shows how spread out the values are: largest − smallest.",
+   "figure": "s03-mode-range.svg",
+   "figure_alt": "Seven boxes: 5, 8, 3, 8, 9, 2, 8. The three boxes with 8 are highlighted.",
+   "example": "**Example:** find the mode and the range of 5, 8, 3, 8, 9, 2 and 8.",
+   "steps": [
+    "\\[\\begin{aligned} \\text{mode} &= 8 \\\\ \\text{range} &= 9 - 2 \\\\ &= 7 \\end{aligned}\\]\n\nThe mode is \\(\\boxed{8}\\) and the range is \\(\\boxed{7}\\)."
+   ],
+   "practice": {
+    "intro": "The values are 4, 6, 6, 11 and 3.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Mode}"
+     ],
+     [
+      "\\text{Range}"
+     ]
+    ],
+    "answers": [
+     6,
+     8
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "14.2 Tables and charts",
+   "title": "The mean from a frequency table",
+   "prompt": "- A frequency table shows each value and how many times it comes up.\n- Multiply each value by its frequency, and add the answers: that is the total.\n- Divide the total by the sum of the frequencies.",
+   "figure": "s04-frequency.svg",
+   "figure_alt": "A table: 1 child in 4 families, 2 children in 6 families, 3 children in 3 families, 4 children in 2 families.",
+   "example": "**Example:** 15 families were asked how many children they have.\n\n4 families have 1 child, 6 have 2, 3 have 3 and 2 have 4.\n\nFind the mean number of children.",
+   "steps": [
+    "\\[\\begin{aligned} \\text{total} &= 1 \\times 4 + 2 \\times 6 + 3 \\times 3 + 4 \\times 2 \\\\ &= 4 + 12 + 9 + 8 \\\\ &= 33 \\\\ \\text{mean} &= 33 \\div 15 \\\\ &= 2.2 \\end{aligned}\\]\n\nThe mean is \\(\\boxed{2.2}\\) children per family."
+   ],
+   "practice": {
+    "intro": "Goals in 10 matches: 0 goals in 3 matches, 1 goal in 4, 2 goals in 2 and 3 goals in 1.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Mean goals}"
+     ]
+    ],
+    "answers": [
+     1.1
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "14.2 Tables and charts",
+   "title": "Reading a bar chart",
+   "prompt": "- The height of each bar shows how many.\n- Read the top of the bar across to the scale on the side.\n- Then add or compare the numbers you read.",
+   "figure": "s05-bars.svg",
+   "figure_alt": "A bar chart of favourite fruit: apple 6, banana 9, orange 4, grapes 5.",
+   "example": "**Example:** the bar chart shows the favourite fruit of a class.\n\nHow many pupils are in the class?",
+   "steps": [
+    "\\[\\begin{aligned} \\text{total} &= 6 + 9 + 4 + 5 \\\\ &= 24 \\end{aligned}\\]\n\nThere are \\(\\boxed{24}\\) pupils."
+   ],
+   "practice": {
+    "intro": "- Use the same bar chart.\n- How many more pupils chose banana than orange?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{More (pupils)}"
+     ]
+    ],
+    "answers": [
+     5
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "14.2 Tables and charts",
+   "title": "Angles in a pie chart",
+   "prompt": "- A pie chart is a circle: the whole circle is 360°.\n- Angle of a slice = (frequency ÷ total) × 360°.",
+   "figure": "s06-pie.svg",
+   "figure_alt": "A pie chart with a green slice for football and a blue slice for the other sports (other).",
+   "example": "**Example:** 30 pupils chose their favourite sport.\n\n12 chose football.\n\nFind the angle of the football slice.",
+   "steps": [
+    "\\[\\begin{aligned} \\text{angle} &= \\tfrac{12}{30} \\times 360^\\circ \\\\ &= 144^\\circ \\end{aligned}\\]\n\nThe football slice is \\(\\boxed{144^\\circ}\\)."
+   ],
+   "practice": {
+    "intro": "- 40 pupils were asked.\n- 10 chose tennis.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Angle (}^\\circ\\text{)}"
+     ]
+    ],
+    "answers": [
+     90
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "14.3 Probability",
+   "title": "Two dice: a table of outcomes",
+   "prompt": "- Roll two dice: there are 6 × 6 = 36 outcomes, all equally likely.\n- A table of the sums shows every outcome.\n- Probability = number of outcomes you want ÷ 36.",
+   "figure": "s07-dice.svg",
+   "figure_alt": "A 6 by 6 table of the sums of two dice; the six cells with the sum 7 are highlighted in green.",
+   "example": "**Example:** you roll two normal dice and add the numbers.\n\nWhat is the probability that the sum is 7?",
+   "steps": [
+    "\\[\\begin{aligned} \\text{ways to make 7} &= 6 \\\\ P(7) &= \\tfrac{6}{36} \\\\ &= \\tfrac{1}{6} \\end{aligned}\\]\n\nThe probability is \\(\\boxed{\\tfrac{1}{6}}\\)."
+   ],
+   "practice": {
+    "intro": "- Use the same table.\n- How many of the 36 outcomes give a sum of 10?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Outcomes}"
+     ]
+    ],
+    "answers": [
+     3
+    ],
+    "tolerance": 1e-06
+   }
+  },
+  {
+   "group": "14.3 Probability",
+   "title": "How many times to expect",
+   "prompt": "- If you do something many times, you can expect an outcome about P × (number of tries) times.\n- This is the **expected frequency**. The real count is usually close to it, not exactly it.",
+   "figure": "s08-spinner.svg",
+   "figure_alt": "A spinner with four equal parts: red, yellow, blue and green.",
+   "example": "**Example:** the spinner has four equal parts.\n\nOne part is red.\n\nYou spin it 80 times.\n\nHow many times do you expect red?",
+   "steps": [
+    "\\[\\begin{aligned} P(\\text{red}) &= \\tfrac{1}{4} \\\\ \\text{expected} &= \\tfrac{1}{4} \\times 80 \\\\ &= 20 \\end{aligned}\\]\n\nExpect red about \\(\\boxed{20}\\) times."
+   ],
+   "practice": {
+    "intro": "You roll a normal dice 60 times.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{Expected sixes}"
+     ]
+    ],
+    "answers": [
+     10
+    ],
+    "tolerance": 1e-06
+   }
+  }
+ ]
+}
