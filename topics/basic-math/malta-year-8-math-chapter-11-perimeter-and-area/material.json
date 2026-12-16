@@ -6,6 +6,10 @@
  "root": "chapters",
  "question": "Perimeter and area of rectangles, triangles, parallelograms, trapeziums and L-shapes.",
  "intro": "**Eight cards, one idea each.**\n\n- Look at the picture and read the example.\n- Tap **Show working**: the working opens right under it.\n- Then try **Your turn** and press **Check**.\n\n- **Perimeter** is the distance around a shape (cm).\n- **Area** is the space inside it (cm²).",
+ "link": [
+  "Practice quiz ›",
+  "../malta-year-8-math-chapter-11-perimeter-and-area-practice/quiz.html"
+ ],
  "questions": [
   {
    "group": "11.1 Perimeter",
