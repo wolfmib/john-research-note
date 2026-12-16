@@ -1,0 +1,177 @@
+{
+ "slug": "malta-year-8-math-chapter-14-statistics-practice",
+ "title": "Malta Year 8 Math Chapter 14 — Statistics Practice",
+ "course": "Malta Year 8 Math",
+ "unit": "Chapter 14",
+ "root": "chapters",
+ "question": "10 questions, each with a picture: the median, the mean from a table, pie chart angles, two dice and expected frequency.",
+ "intro": "**Two questions for each idea.**\n\n- Median: put the numbers in order first.\n- Pie chart: the whole circle is 360°.\n\n**Answers:** pick A, B, C or D.",
+ "questions": [
+  {
+   "group": "14.1 Averages and range",
+   "title": "Middle of six numbers",
+   "prompt": "Find the median of these six numbers.",
+   "type": "mcq",
+   "choices": [
+    "\\(12.5\\)",
+    "\\(13\\)",
+    "\\(9.5\\)",
+    "\\(9\\)"
+   ],
+   "answer": "C",
+   "figure": "q01-median-six.svg",
+   "figure_alt": "Six boxes: 12, 5, 9, 16, 3, 10.",
+   "solution": "\\[\\begin{aligned} \\text{in order} &: 3,\\ 5,\\ 9,\\ 10,\\ 12,\\ 16 \\\\ \\text{median} &= (9 + 10) \\div 2 \\\\ &= 9.5 \\end{aligned}\\]\n\n\\(\\boxed{9.5}\\)\n\n\\(12.5\\) takes the middle before putting the numbers in order."
+  },
+  {
+   "group": "14.1 Averages and range",
+   "title": "Minutes of homework",
+   "prompt": "Eight pupils wrote down how many minutes their homework took.\n\nFind the median.",
+   "type": "mcq",
+   "choices": [
+    "\\(16\\)",
+    "\\(20.5\\)",
+    "\\(26\\)",
+    "\\(16.5\\)"
+   ],
+   "answer": "A",
+   "figure": "q02-median-eight.svg",
+   "figure_alt": "Eight boxes: 21, 8, 15, 30, 11, 26, 4, 17.",
+   "solution": "\\[\\begin{aligned} \\text{in order} &: 4,\\ 8,\\ 11,\\ 15,\\ 17,\\ 21,\\ 26,\\ 30 \\\\ \\text{median} &= (15 + 17) \\div 2 \\\\ &= 16 \\end{aligned}\\]\n\n\\(\\boxed{16}\\)\n\n\\(16.5\\) is the mean (add all, divide by 8), not the median."
+  },
+  {
+   "group": "14.2 Tables and charts",
+   "title": "Goals per match",
+   "prompt": "The table shows the goals a team scored in 20 matches.\n\nFind the mean number of goals.",
+   "type": "mcq",
+   "choices": [
+    "\\(8.2\\)",
+    "\\(41\\)",
+    "\\(2\\)",
+    "\\(2.05\\)"
+   ],
+   "answer": "D",
+   "figure": "q03-goals.svg",
+   "figure_alt": "A table: 0 goals in 2 matches, 1 goal in 5, 2 goals in 6, 3 goals in 4, 4 goals in 3.",
+   "solution": "\\[\\begin{aligned} \\text{total} &= 0 \\times 2 + 1 \\times 5 + 2 \\times 6 + 3 \\times 4 + 4 \\times 3 \\\\ &= 0 + 5 + 12 + 12 + 12 \\\\ &= 41 \\\\ \\text{mean} &= 41 \\div 20 \\\\ &= 2.05 \\end{aligned}\\]\n\n\\(\\boxed{2.05}\\)\n\n\\(8.2\\) divides by the 5 rows: divide by the 20 matches."
+  },
+  {
+   "group": "14.2 Tables and charts",
+   "title": "Books in a month",
+   "prompt": "20 pupils wrote down how many books they read in one month.\n\nFind the mean.",
+   "type": "mcq",
+   "choices": [
+    "\\(12.75\\)",
+    "\\(2.55\\)",
+    "\\(51\\)",
+    "\\(2.5\\)"
+   ],
+   "answer": "B",
+   "figure": "q04-books.svg",
+   "figure_alt": "A table: 1 book for 3 pupils, 2 books for 7, 3 books for 6, 4 books for 4.",
+   "solution": "\\[\\begin{aligned} \\text{total} &= 1 \\times 3 + 2 \\times 7 + 3 \\times 6 + 4 \\times 4 \\\\ &= 3 + 14 + 18 + 16 \\\\ &= 51 \\\\ \\text{mean} &= 51 \\div 20 \\\\ &= 2.55 \\end{aligned}\\]\n\n\\(\\boxed{2.55}\\)\n\n\\(51\\) is the total of all the books: it still has to be divided by the 20 pupils."
+  },
+  {
+   "group": "14.2 Tables and charts",
+   "title": "The swimming slice",
+   "prompt": "24 pupils chose their favourite sport.\n\n7 chose swimming.\n\nFind the angle of the swimming slice.",
+   "type": "mcq",
+   "choices": [
+    "\\(105^\\circ\\)",
+    "\\(15^\\circ\\)",
+    "\\(255^\\circ\\)",
+    "\\(70^\\circ\\)"
+   ],
+   "answer": "A",
+   "figure": "q05-swimming.svg",
+   "figure_alt": "A pie chart: a blue slice marked with a question mark for swimming, and a green slice for the other sports.",
+   "solution": "\\[\\begin{aligned} \\text{angle} &= \\tfrac{7}{24} \\times 360^\\circ \\\\ &= 105^\\circ \\end{aligned}\\]\n\n\\(\\boxed{105^\\circ}\\)\n\n\\(255^\\circ\\) is the other slice: the pupils who did not choose swimming."
+  },
+  {
+   "group": "14.2 Tables and charts",
+   "title": "Coming by bus",
+   "prompt": "60 people were asked how they travel to work.\n\n25 come by bus.\n\nFind the angle of the bus slice.",
+   "type": "mcq",
+   "choices": [
+    "\\(25^\\circ\\)",
+    "\\(210^\\circ\\)",
+    "\\(6^\\circ\\)",
+    "\\(150^\\circ\\)"
+   ],
+   "answer": "D",
+   "figure": "q06-bus.svg",
+   "figure_alt": "A pie chart: a yellow slice marked with a question mark for the bus, and a blue slice for the others.",
+   "solution": "\\[\\begin{aligned} \\text{angle} &= \\tfrac{25}{60} \\times 360^\\circ \\\\ &= 150^\\circ \\end{aligned}\\]\n\n\\(\\boxed{150^\\circ}\\)\n\n\\(6^\\circ\\) is the angle for one person: times it by the 25 people."
+  },
+  {
+   "group": "14.3 Probability",
+   "title": "Two dice: a sum of 9",
+   "prompt": "You roll two normal dice and add the numbers.\n\nWhat is the probability that the sum is 9?",
+   "type": "mcq",
+   "choices": [
+    "\\(\\tfrac{1}{11}\\)",
+    "\\(\\tfrac{4}{12}\\)",
+    "\\(\\tfrac{1}{9}\\)",
+    "\\(\\tfrac{1}{6}\\)"
+   ],
+   "answer": "C",
+   "figure": "q07-dice-nine.svg",
+   "figure_alt": "A 6 by 6 table of the sums of two dice, no cell marked.",
+   "solution": "\\[\\begin{aligned} \\text{ways to make 9} &= 4 \\\\ P(9) &= \\tfrac{4}{36} \\\\ &= \\tfrac{1}{9} \\end{aligned}\\]\n\n\\(\\boxed{\\tfrac{1}{9}}\\)\n\n\\(\\tfrac{1}{11}\\) counts the 11 possible sums (2 to 12), but they are not equally likely: count the 36 outcomes."
+  },
+  {
+   "group": "14.3 Probability",
+   "title": "Two dice: a sum of 11",
+   "prompt": "You roll two normal dice and add the numbers.\n\nWhat is the probability that the sum is 11?",
+   "type": "mcq",
+   "choices": [
+    "\\(\\tfrac{1}{11}\\)",
+    "\\(\\tfrac{1}{18}\\)",
+    "\\(\\tfrac{1}{6}\\)",
+    "\\(\\tfrac{1}{36}\\)"
+   ],
+   "answer": "B",
+   "figure": "q08-dice-eleven.svg",
+   "figure_alt": "A 6 by 6 table of the sums of two dice, no cell marked.",
+   "solution": "\\[\\begin{aligned} \\text{ways to make 11} &= 2 \\\\ P(11) &= \\tfrac{2}{36} \\\\ &= \\tfrac{1}{18} \\end{aligned}\\]\n\n\\(\\boxed{\\tfrac{1}{18}}\\)\n\n\\(\\tfrac{1}{36}\\) counts only \\(5 + 6\\): \\(6 + 5\\) is a second way."
+  },
+  {
+   "group": "14.3 Probability",
+   "title": "A five-part spinner",
+   "prompt": "The spinner has five equal parts.\n\nYou spin it 120 times.\n\nHow many times do you expect blue?",
+   "type": "mcq",
+   "choices": [
+    "\\(600\\)",
+    "\\(115\\)",
+    "\\(24\\)",
+    "\\(30\\)"
+   ],
+   "answer": "C",
+   "figure": "q09-spinner.svg",
+   "figure_alt": "A spinner with five equal parts: red, yellow, blue, green and purple.",
+   "solution": "\\[\\begin{aligned} P(\\text{blue}) &= \\tfrac{1}{5} \\\\ \\text{expected} &= \\tfrac{1}{5} \\times 120 \\\\ &= 24 \\end{aligned}\\]\n\n\\(\\boxed{24}\\)\n\n\\(600\\) multiplies by 5: one part in five means divide by 5."
+  },
+  {
+   "group": "14.3 Probability",
+   "title": "Counters from a bag",
+   "prompt": "A bag has 3 red counters and 6 blue counters.\n\nYou take one, write down its colour and put it back.\n\nYou do this 90 times.\n\nHow many times do you expect red?",
+   "type": "mcq",
+   "choices": [
+    "\\(30\\)",
+    "\\(45\\)",
+    "\\(60\\)",
+    "\\(10\\)"
+   ],
+   "answer": "A",
+   "figure": "q10-counters.svg",
+   "figure_alt": "Nine boxes: three marked R for red and six marked B for blue.",
+   "solution": "\\[\\begin{aligned} P(\\text{red}) &= \\tfrac{3}{9} \\\\ \\text{expected} &= \\tfrac{3}{9} \\times 90 \\\\ &= 30 \\end{aligned}\\]\n\n\\(\\boxed{30}\\)\n\n\\(45\\) uses \\(\\tfrac{3}{6}\\): there are 9 counters in the bag, not 6."
+  }
+ ],
+ "takeaway": "- Mean from a table: multiply each value by its frequency, add, then divide by the total frequency.\n- Two dice: count the outcomes out of 36. Expected frequency: probability × number of tries.",
+ "link": [
+  "Concepts ›",
+  "../malta-year-8-math-chapter-14-statistics/material.html"
+ ],
+ "send_to": "John"
+}
