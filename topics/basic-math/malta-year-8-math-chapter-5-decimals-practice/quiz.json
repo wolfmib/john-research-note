@@ -1,0 +1,177 @@
+{
+ "slug": "malta-year-8-math-chapter-5-decimals-practice",
+ "title": "Malta Year 8 Math Chapter 5 — Decimals Practice",
+ "course": "Malta Year 8 Math",
+ "unit": "Chapter 5",
+ "root": "chapters",
+ "question": "10 questions, each with a picture: times and divide by 10, 100, 1000; add, subtract, multiply and divide decimals; fractions as decimals.",
+ "intro": "**Two questions for each idea.**\n\n- × 10² moves the digits two places left; ÷ 1000 moves them three places right.\n- Without a calculator: write your working on paper first.\n\n**Answers:** pick A, B, C or D.",
+ "questions": [
+  {
+   "group": "5.1 Place value",
+   "title": "Times ten squared",
+   "prompt": "Find the value of \\(4.073 \\times 10^2\\).",
+   "type": "mcq",
+   "choices": [
+    "\\(40.73\\)",
+    "\\(4073\\)",
+    "\\(407.3\\)",
+    "\\(0.04073\\)"
+   ],
+   "answer": "C",
+   "figure": "q01-times-hundred.svg",
+   "figure_alt": "Place-value columns with 4.073 in yellow boxes, and below it: times 10 squared gives a question mark.",
+   "solution": "\\[\\begin{aligned} 10^2 &= 100 \\\\ 4.073 \\times 100 &= 407.3 \\end{aligned}\\]\n\n\\(\\boxed{407.3}\\)\n\n\\(40.73\\) moves only one place: \\(10^2 = 100\\), so the digits move two places."
+  },
+  {
+   "group": "5.1 Place value",
+   "title": "Divide by a thousand",
+   "prompt": "Find the value of \\(72.5 \\div 1000\\).",
+   "type": "mcq",
+   "choices": [
+    "\\(0.0725\\)",
+    "\\(0.725\\)",
+    "\\(72500\\)",
+    "\\(7.25\\)"
+   ],
+   "answer": "A",
+   "figure": "q02-divide-thousand.svg",
+   "figure_alt": "Place-value columns with 72.5 in yellow boxes, and below it: divided by 1000 gives a question mark.",
+   "solution": "\\[\\begin{aligned} \\div 1000 &: \\text{three places to the right} \\\\ 72.5 \\div 1000 &= 0.0725 \\end{aligned}\\]\n\n\\(\\boxed{0.0725}\\)\n\n\\(72500\\) moves the digits the wrong way: dividing makes the number smaller."
+  },
+  {
+   "group": "5.2 Calculating with decimals",
+   "title": "Take a decimal from 15",
+   "prompt": "Find the value of \\(15 - 4.36\\).",
+   "type": "mcq",
+   "choices": [
+    "\\(11.36\\)",
+    "\\(4.21\\)",
+    "\\(10.74\\)",
+    "\\(10.64\\)"
+   ],
+   "answer": "D",
+   "figure": "q03-take-away.svg",
+   "figure_alt": "15.00 minus 4.36 in columns with the decimal points in one line; the answer row shows question marks.",
+   "solution": "\\[\\begin{aligned} 15 &= 15.00 \\\\ 15.00 - 4.36 &= 10.64 \\end{aligned}\\]\n\n\\(\\boxed{10.64}\\)\n\n\\(11.36\\) takes away only the 4 and keeps the .36: write 15 as 15.00 first."
+  },
+  {
+   "group": "5.2 Calculating with decimals",
+   "title": "Add two decimals",
+   "prompt": "Find the value of \\(6.4 + 2.85\\).",
+   "type": "mcq",
+   "choices": [
+    "\\(3.49\\)",
+    "\\(9.25\\)",
+    "\\(8.89\\)",
+    "\\(9.52\\)"
+   ],
+   "answer": "B",
+   "figure": "q04-add.svg",
+   "figure_alt": "6.40 plus 2.85 in columns with the decimal points in one line; the answer row shows question marks.",
+   "solution": "\\[\\begin{aligned} 6.4 &= 6.40 \\\\ 6.40 + 2.85 &= 9.25 \\end{aligned}\\]\n\n\\(\\boxed{9.25}\\)\n\n\\(3.49\\) lines up the last digits instead of the points."
+  },
+  {
+   "group": "5.2 Calculating with decimals",
+   "title": "Tenths times tenths",
+   "prompt": "Find the value of \\(0.3 \\times 0.9\\).",
+   "type": "mcq",
+   "choices": [
+    "\\(0.27\\)",
+    "\\(2.7\\)",
+    "\\(0.027\\)",
+    "\\(1.2\\)"
+   ],
+   "answer": "A",
+   "figure": "q05-grid.svg",
+   "figure_alt": "A 10 by 10 square; a block 3 tenths across and 9 tenths up is shaded.",
+   "solution": "\\[\\begin{aligned} 3 \\times 9 &= 27 \\\\ \\text{decimal places} &= 1 + 1 \\\\ &= 2 \\\\ 0.3 \\times 0.9 &= 0.27 \\end{aligned}\\]\n\n\\(\\boxed{0.27}\\)\n\n\\(2.7\\) has one decimal place: the question has two altogether."
+  },
+  {
+   "group": "5.2 Calculating with decimals",
+   "title": "A decimal times hundredths",
+   "prompt": "Find the value of \\(2.4 \\times 0.03\\) without a calculator.",
+   "type": "mcq",
+   "choices": [
+    "\\(0.72\\)",
+    "\\(7.2\\)",
+    "\\(0.0072\\)",
+    "\\(0.072\\)"
+   ],
+   "answer": "D",
+   "figure": "q06-times.svg",
+   "figure_alt": "The multiplication 2.4 times 0.03 written large.",
+   "solution": "\\[\\begin{aligned} 24 \\times 3 &= 72 \\\\ \\text{decimal places} &= 1 + 2 \\\\ &= 3 \\\\ 2.4 \\times 0.03 &= 0.072 \\end{aligned}\\]\n\n\\(\\boxed{0.072}\\)\n\n\\(0.72\\) has two decimal places: 2.4 has one and 0.03 has two, so three."
+  },
+  {
+   "group": "5.2 Calculating with decimals",
+   "title": "Divide by eight tenths",
+   "prompt": "Find the value of \\(5.6 \\div 0.8\\).",
+   "type": "mcq",
+   "choices": [
+    "\\(0.7\\)",
+    "\\(70\\)",
+    "\\(7\\)",
+    "\\(4.48\\)"
+   ],
+   "answer": "C",
+   "figure": "q07-divide.svg",
+   "figure_alt": "5.6 divided by 0.8, an arrow marked times 10 both, then 56 divided by 8.",
+   "solution": "\\[\\begin{aligned} 5.6 \\div 0.8 &= 56 \\div 8 \\\\ &= 7 \\end{aligned}\\]\n\n\\(\\boxed{7}\\)\n\n\\(0.7\\) multiplies only 0.8 by 10: multiply both numbers by 10 and the answer does not change."
+  },
+  {
+   "group": "5.2 Calculating with decimals",
+   "title": "Divide by hundredths",
+   "prompt": "Find the value of \\(2.73 \\div 0.21\\) without a calculator.",
+   "type": "mcq",
+   "choices": [
+    "\\(1.3\\)",
+    "\\(13\\)",
+    "\\(130\\)",
+    "\\(0.13\\)"
+   ],
+   "answer": "B",
+   "figure": "q08-divide-hundred.svg",
+   "figure_alt": "2.73 divided by 0.21, an arrow marked times 100 both, then 273 divided by 21.",
+   "solution": "\\[\\begin{aligned} 2.73 \\div 0.21 &= 273 \\div 21 \\\\ &= 13 \\end{aligned}\\]\n\n\\(\\boxed{13}\\)\n\n\\(130\\) multiplies 2.73 by 100 but 0.21 only by 10: multiply both by the same number."
+  },
+  {
+   "group": "5.3 Rounding and fractions",
+   "title": "Seven eighths",
+   "prompt": "Write \\(\\tfrac{7}{8}\\) as a decimal.",
+   "type": "mcq",
+   "choices": [
+    "\\(0.78\\)",
+    "\\(1.14\\)",
+    "\\(0.7\\)",
+    "\\(0.875\\)"
+   ],
+   "answer": "D",
+   "figure": "q09-eighths.svg",
+   "figure_alt": "A bar cut into 8 equal parts with 7 parts shaded.",
+   "solution": "\\[\\begin{aligned} \\tfrac{7}{8} &= 7 \\div 8 \\\\ &= 0.875 \\end{aligned}\\]\n\n\\(\\boxed{0.875}\\)\n\n\\(1.14\\) divides 8 by 7: the top is divided by the bottom."
+  },
+  {
+   "group": "5.3 Rounding and fractions",
+   "title": "Nine twentieths",
+   "prompt": "Write \\(\\tfrac{9}{20}\\) as a decimal.",
+   "type": "mcq",
+   "choices": [
+    "\\(0.45\\)",
+    "\\(0.92\\)",
+    "\\(2.22\\)",
+    "\\(0.09\\)"
+   ],
+   "answer": "A",
+   "figure": "q10-twentieths.svg",
+   "figure_alt": "A bar cut into 20 equal parts with 9 parts shaded.",
+   "solution": "\\[\\begin{aligned} \\tfrac{9}{20} &= 9 \\div 20 \\\\ &= 0.45 \\end{aligned}\\]\n\n\\(\\boxed{0.45}\\)\n\n\\(0.92\\) just writes the digits 9 and 2 after a point: divide 9 by 20."
+  }
+ ],
+ "takeaway": "- Add and subtract: points in one line. Multiply: count the decimal places.\n- Divide by a decimal: multiply both numbers by 10 or 100 first. A fraction is top ÷ bottom.",
+ "link": [
+  "Concepts ›",
+  "../malta-year-8-math-chapter-5-decimals/material.html"
+ ],
+ "send_to": "John"
+}
