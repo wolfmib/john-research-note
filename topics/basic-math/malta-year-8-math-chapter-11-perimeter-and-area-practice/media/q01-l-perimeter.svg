@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 488 422' width='488' height='422' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='486' height='420' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='m0' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2328'/></marker><marker id='m1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#0969da'/></marker><marker id='m2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#cf222e'/></marker><marker id='m3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1a7f37'/></marker><marker id='m4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#bc4c00'/></marker><marker id='m5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs>
+<polygon points='90.0,322.0 398.0,322.0 398.0,210.0 230.0,210.0 230.0,70.0 90.0,70.0' fill='#fff8c5' stroke='#bc4c00' stroke-width='3' stroke-linejoin='round'/>
+<text x='244.0' y='355.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>11 cm</text>
+<text x='424.0' y='273.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>4 cm</text>
+<text x='160.0' y='51.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>5 cm</text>
+<text x='64.0' y='203.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>9 cm</text>
+<text x='244.0' y='410.0' font-size='18' font-weight='600' text-anchor='middle' fill='#57606a'>two sides have no number</text>
+</svg>

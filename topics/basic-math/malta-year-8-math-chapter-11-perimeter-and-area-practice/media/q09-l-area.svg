@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 492 430' width='492' height='430' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='490' height='428' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='m0' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2328'/></marker><marker id='m1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#0969da'/></marker><marker id='m2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#cf222e'/></marker><marker id='m3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1a7f37'/></marker><marker id='m4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#bc4c00'/></marker><marker id='m5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs>
+<polygon points='90.0,330.0 402.0,330.0 402.0,226.0 220.0,226.0 220.0,70.0 90.0,70.0' fill='#dafbe1' stroke='#bc4c00' stroke-width='3' stroke-linejoin='round'/>
+<text x='246.0' y='363.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>12 cm</text>
+<text x='428.0' y='285.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>4 cm</text>
+<text x='155.0' y='51.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>5 cm</text>
+<text x='64.0' y='207.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>10 cm</text>
+<text x='246.0' y='418.0' font-size='18' font-weight='600' text-anchor='middle' fill='#57606a'>find the area</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 410' width='460' height='410' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='458' height='408' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='m0' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1f2328'/></marker><marker id='m1' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#0969da'/></marker><marker id='m2' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#cf222e'/></marker><marker id='m3' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#1a7f37'/></marker><marker id='m4' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#bc4c00'/></marker><marker id='m5' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0,0 L10,5 L0,10 z' fill='#57606a'/></marker></defs>
+<polygon points='90.0,310.0 270.0,310.0 370.0,70.0 190.0,70.0' fill='#fff8c5' stroke='#bc4c00' stroke-width='3' stroke-linejoin='round'/>
+<text x='180.0' y='343.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>9 cm</text>
+<text x='116.0' y='187.0' font-size='20' font-weight='700' text-anchor='middle' fill='#1f2328'>13 cm</text>
+<line x1='190.0' y1='70.0' x2='190.0' y2='310.0' stroke='#0969da' stroke-width='2.5' stroke-linecap='round' stroke-dasharray='8 5'/>
+<text x='200.0' y='197.0' font-size='20' font-weight='700' text-anchor='start' fill='#0969da'>12 cm</text>
+<path d='M204.0,310.0 L204.0,296.0 L190.0,296.0' stroke='#1f2328' stroke-width='1.8' fill='none' stroke-linejoin='round'/>
+<text x='230.0' y='398.0' font-size='18' font-weight='600' text-anchor='middle' fill='#57606a'>find the area</text>
+</svg>

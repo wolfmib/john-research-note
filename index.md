@@ -199,6 +199,7 @@ Practice quizzes and worked math material by course and topic.
 | [Malta Year 8 Math Chapter 11 — Perimeter and Area](topics/basic-math/malta-year-8-math-chapter-11-perimeter-and-area/content.md) | Perimeter and area of rectangles, triangles, parallelograms, trapeziums and L-shapes. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-11-perimeter-and-area/material.html) |
 | [Malta Year 8 Math Chapter 14 — Statistics](topics/basic-math/malta-year-8-math-chapter-14-statistics/content.md) | Mean, median, mode and range; frequency tables, bar charts and pie charts; two dice and expected frequency. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-14-statistics/material.html) |
 | [Malta Year 8 Math Chapter 5 — Decimals](topics/basic-math/malta-year-8-math-chapter-5-decimals/content.md) | Decimals: times and divide by 10, 100, 1000; add, subtract, multiply and divide; rounding; fractions as decimals. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-5-decimals/material.html) |
+| [Malta Year 8 Math Chapter 11 — Perimeter and Area Practice](topics/basic-math/malta-year-8-math-chapter-11-perimeter-and-area-practice/content.md) | 12 questions, each with a picture: perimeter with missing sides, triangles, parallelograms, trapeziums, L-shapes and a missing length. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-11-perimeter-and-area-practice/quiz.html) |
 
 ## Animations
 
