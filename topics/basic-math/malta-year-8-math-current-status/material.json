@@ -1,0 +1,179 @@
+{
+ "slug": "malta-year-8-math-current-status",
+ "title": "Malta Year 8 Math — Current Status",
+ "course": "Malta Year 8 Math",
+ "unit": "Current Status",
+ "root": "chapters",
+ "pin": true,
+ "pin_note": "7 done · 7 started · 5 not yet · 16 December 2026",
+ "step_label": [
+  "Show pages",
+  "Hide pages"
+ ],
+ "question": "Which chapters are done, started or not yet, with the pages for each chapter.",
+ "intro": "**All 19 chapters at a glance.** Updated 16 December 2026.\n\n- Each card lists the ideas of one chapter: ✓ done, ◐ started, ○ not yet.\n- Tap **Show pages** for the Material and Practice pages of that chapter.",
+ "questions": [
+  {
+   "group": "Summary",
+   "title": "Where things stand",
+   "prompt": "- **7** of 19 chapters done\n- **7** started\n- **5** not yet\n- Updated 16 December 2026",
+   "figure": "status-strip.svg",
+   "figure_alt": "Nineteen numbered squares, one per chapter: green for done, yellow for started, white for not yet.",
+   "steps": [
+    "- ✓ done\n- ◐ started\n- ○ not yet\n\nA chapter is done when every idea in it is done."
+   ]
+  },
+  {
+   "group": "Done",
+   "title": "Chapter 1 — Directed Numbers",
+   "prompt": "- ✓ Number line and ordering\n- ✓ Adding and subtracting\n- ✓ Multiplying and dividing",
+   "steps": [
+    "- [Directed Numbers](../malta-year-8-math-chapter-1-directed-numbers/material.html), 24 cards\n- [Directed Numbers Practice 1: Adding and Subtracting](../malta-year-8-math-chapter-1-directed-numbers-practice-1-adding-and-subtracting/quiz.html), 18 questions\n- [Directed Numbers Practice 2: Two Signs Together](../malta-year-8-math-chapter-1-directed-numbers-practice-2-two-signs-together/quiz.html), 18 questions\n- [Directed Numbers Practice 3: Multiplying and Dividing](../malta-year-8-math-chapter-1-directed-numbers-practice-3-multiplying-and-dividing/quiz.html), 18 questions\n- [Directed Numbers Recap](../malta-year-8-math-chapter-1-directed-numbers-recap/quiz.html), 14 questions"
+   ]
+  },
+  {
+   "group": "Done",
+   "title": "Chapter 3 — Angles",
+   "prompt": "- ✓ Angles on a line and at a point\n- ✓ Angles in a triangle\n- ✓ Parallel lines",
+   "steps": [
+    "- [Angles](../malta-year-8-math-chapter-3-angles/material.html), 10 cards\n- [Angles Practice](../malta-year-8-math-chapter-3-angles-practice/quiz.html), 12 questions\n- [Angles Recap](../malta-year-8-math-chapter-3-angles-recap/quiz.html), 12 questions"
+   ]
+  },
+  {
+   "group": "Done",
+   "title": "Chapter 6 — Percentages",
+   "prompt": "- ✓ Fractions, decimals, percentages\n- ✓ Percentage of an amount\n- ✓ Increase and decrease",
+   "steps": [
+    "- [Percentages](../malta-year-8-math-chapter-6-percentages/material.html), 9 cards\n- [Percentages Practice](../malta-year-8-math-chapter-6-percentages-practice/quiz.html), 30 questions"
+   ]
+  },
+  {
+   "group": "Done",
+   "title": "Chapter 7 — Ratio",
+   "prompt": "- ✓ Unitary method\n- ✓ Equivalent ratios\n- ✓ Sharing in a ratio\n- ✓ One share known\n- ✓ Map scales",
+   "steps": [
+    "- [Ratio](../malta-year-8-math-chapter-7-ratio/material.html), 6 cards\n- [Ratio Practice](../malta-year-8-math-chapter-7-ratio-practice/quiz.html), 48 questions"
+   ]
+  },
+  {
+   "group": "Done",
+   "title": "Chapter 9 — Sequences",
+   "prompt": "- ✓ Term-to-term rules\n- ✓ The nth term\n- ✓ Patterns (matchsticks, tiles)",
+   "steps": [
+    "- [Sequences](../malta-year-8-math-chapter-9-sequences/material.html), 9 cards\n- [Sequences Practice](../malta-year-8-math-chapter-9-sequences-practice/quiz.html), 30 questions"
+   ]
+  },
+  {
+   "group": "Done",
+   "title": "Chapter 13 — Graphs",
+   "prompt": "- ✓ Coordinates in four quarters\n- ✓ Table of values\n- ✓ Drawing a straight line\n- ✓ Is a point on the line?",
+   "steps": [
+    "- [Graphs](../malta-year-8-math-chapter-13-graphs/material.html), 8 cards\n- [Graphs Practice](../malta-year-8-math-chapter-13-graphs-practice/quiz.html), 15 questions"
+   ]
+  },
+  {
+   "group": "Done",
+   "title": "Chapter 15 — Probability",
+   "prompt": "- ✓ How likely: words and numbers\n- ✓ Probability as a fraction\n- ✓ Not happening\n- ✓ Two events: list the pairs",
+   "steps": [
+    "- [Probability](../malta-year-8-math-chapter-15-probability/material.html), 6 cards\n- [Probability Practice](../malta-year-8-math-chapter-15-probability-practice/quiz.html), 48 questions"
+   ]
+  },
+  {
+   "group": "Started",
+   "title": "Chapter 2 — Number Work",
+   "prompt": "- ✓ BIDMAS\n- ✓ Powers and roots\n- ✓ Prime factors\n- ✓ HCF and LCM\n- ○ Rounding",
+   "steps": [
+    "- [Number Work](../malta-year-8-math-chapter-2-number-work/material.html), 17 cards\n- [Number Work Recap](../malta-year-8-math-chapter-2-number-work-recap/quiz.html), 13 questions"
+   ]
+  },
+  {
+   "group": "Started",
+   "title": "Chapter 4 — Fractions",
+   "prompt": "- ✓ Equivalent and simplest form\n- ✓ Mixed numbers\n- ✓ Adding and subtracting\n- ✓ Multiplying and dividing\n- ◐ Fraction \\(\\div\\) whole number\n- ✓ Fraction of an amount",
+   "steps": [
+    "- [Fractions](../malta-year-8-math-chapter-4-fractions/material.html), 13 cards\n- [Fractions Practice](../malta-year-8-math-chapter-4-fractions-practice/quiz.html), 30 questions"
+   ]
+  },
+  {
+   "group": "Started",
+   "title": "Chapter 5 — Decimals",
+   "prompt": "- ◐ Decimal calculations\n- ○ Fractions and decimals",
+   "steps": [
+    "- [Decimals](../malta-year-8-math-chapter-5-decimals/material.html), 6 cards\n- [Decimals Practice](../malta-year-8-math-chapter-5-decimals-practice/quiz.html), 10 questions"
+   ]
+  },
+  {
+   "group": "Started",
+   "title": "Chapter 8 — Algebra",
+   "prompt": "- ✓ Collecting like terms\n- ✓ One- and two-step equations\n- ✓ Unknowns on both sides\n- ◐ Equations with fractions\n- ◐ Two equations in \\(x\\) and \\(y\\)\n- ○ Word problems",
+   "steps": [
+    "- [Algebra](../malta-year-8-math-chapter-8-algebra/material.html), 10 cards\n- [Algebra Practice](../malta-year-8-math-chapter-8-algebra-practice/quiz.html), 30 questions\n- [Algebra Word Problems](../malta-year-8-math-chapter-8-algebra-word-problems/quiz.html), 10 questions"
+   ]
+  },
+  {
+   "group": "Started",
+   "title": "Chapter 10 — Circles",
+   "prompt": "- ◐ Parts of a circle\n- ◐ Circumference\n- ◐ Area of a circle",
+   "steps": [
+    "- [Circles](../malta-year-8-math-chapter-10-circles/material.html), 8 cards\n- [Circles Practice](../malta-year-8-math-chapter-10-circles-practice/quiz.html), 15 questions"
+   ]
+  },
+  {
+   "group": "Started",
+   "title": "Chapter 11 — Perimeter & Area",
+   "prompt": "- ○ Perimeter\n- ◐ Area of rectangle and triangle",
+   "steps": [
+    "- [Perimeter and Area](../malta-year-8-math-chapter-11-perimeter-and-area/material.html), 8 cards\n- [Perimeter and Area Practice](../malta-year-8-math-chapter-11-perimeter-and-area-practice/quiz.html), 12 questions"
+   ]
+  },
+  {
+   "group": "Started",
+   "title": "Chapter 17 — Transformations",
+   "prompt": "- ◐ Translation\n- ○ Reflection\n- ○ Rotation\n- ○ Enlargement",
+   "steps": [
+    "- [Transformations](../malta-year-8-math-chapter-17-transformations/material.html), 8 cards\n- [Transformations Practice](../malta-year-8-math-chapter-17-transformations-practice/quiz.html), 8 questions"
+   ]
+  },
+  {
+   "group": "Not yet",
+   "title": "Chapter 12 — Surface Area & Nets",
+   "prompt": "- ○ Nets\n- ○ Surface area",
+   "steps": [
+    "No pages yet."
+   ]
+  },
+  {
+   "group": "Not yet",
+   "title": "Chapter 14 — Statistics",
+   "prompt": "- ○ Averages\n- ○ Charts and tables",
+   "steps": [
+    "- [Statistics](../malta-year-8-math-chapter-14-statistics/material.html), 8 cards\n- [Statistics Practice](../malta-year-8-math-chapter-14-statistics-practice/quiz.html), 10 questions"
+   ]
+  },
+  {
+   "group": "Not yet",
+   "title": "Chapter 16 — Constructions",
+   "prompt": "- ○ Constructions with ruler and compasses",
+   "steps": [
+    "No pages yet."
+   ]
+  },
+  {
+   "group": "Not yet",
+   "title": "Chapter 18 — Real-life Problems",
+   "prompt": "- ○ Real-life problems",
+   "steps": [
+    "No pages yet."
+   ]
+  },
+  {
+   "group": "Not yet",
+   "title": "Chapter 19 — Logo",
+   "prompt": "- ○ Logo",
+   "steps": [
+    "No pages yet."
+   ]
+  }
+ ]
+}
