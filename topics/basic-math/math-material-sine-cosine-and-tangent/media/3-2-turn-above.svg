@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 460' width='460' height='460' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='458' height='458' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='a8250df' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#8250df'/></marker><marker id='a1f2328' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#1f2328'/></marker></defs>
+<circle cx='230' cy='230' r='150' fill='#ffffff' stroke='#d0d7de' stroke-width='3'/>
+<line x1='28.0' y1='230.0' x2='428.0' y2='230.0' stroke='#57606a' stroke-width='1.8' stroke-linecap='round'/>
+<line x1='230.0' y1='434.0' x2='230.0' y2='28.0' stroke='#57606a' stroke-width='1.8' stroke-linecap='round'/>
+<text x='442.0' y='237.0' font-size='20' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
+<text x='230.0' y='23.0' font-size='20' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
+<path d='M 266.0 230.0 L 266.2 224.6 L 265.5 219.1 L 264.0 213.8 L 261.7 208.6 L 258.6 203.8 L 254.8 199.4 L 250.3 195.6 L 245.2 192.4 L 239.6 190.0 L 233.6 188.5 L 227.4 187.8 L 221.1 188.1 L 214.8 189.4 L 208.7 191.6 L 202.9 194.7 L 197.6 198.7 L 192.8 203.5 L 188.8 209.0 L 185.7 215.2 L 183.4 221.8 L 182.1 228.7 L 181.9 235.9 L 182.7 243.1 L 184.7 250.2 L 187.7 257.0 L 191.7 263.3 L 196.7 269.0 L 202.5 274.0 L 209.1 278.1 L 216.3 281.2 L 223.9 283.2 L 231.9 284.1 L 240.0 283.8 L 248.0 282.3 L 255.8 279.5 L 263.2 275.6 L 269.9 270.6 L 275.9 264.6 L 281.1 257.7 L 285.1 250.1 L 288.0 241.8 L 289.7 233.1 L 290.1 224.2 L 289.1 215.3 L 286.8 206.5 L 283.2 198.0 L 278.3 190.2 L 272.3 183.0 L 265.2 176.8 L 257.2 171.7 L 248.4 167.8 L 239.1 165.2 L 229.4 164.0 L 219.6 164.2 L 209.8 165.9 L 200.3 169.1 L 191.3 173.7 L 183.0 179.6 L 175.7 186.8 L 169.4 195.0' fill='none' stroke='#8250df' stroke-width='3' marker-end='url(#a8250df)'/>
+<text x='310.0' y='294.6' font-size='19' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>510°</text>
+<line x1='230.0' y1='230.0' x2='100.1' y2='155.0' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
+<circle cx='100.1' cy='155.0' r='6.5' fill='#1f2328'/>
+</svg>

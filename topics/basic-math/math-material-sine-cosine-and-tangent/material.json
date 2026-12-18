@@ -16,7 +16,7 @@
     "90° is a quarter of a full turn. From the right side of the x-axis, a quarter turn ends \\(\\boxed{\\text{straight up}}\\)."
    ],
    "practice": {
-    "intro": "Read the picture. How long is the arc, and how long is the radius?",
+    "intro": "Read the picture. How long is the arc?",
     "head": [
      "Question",
      "Answer"
@@ -24,36 +24,31 @@
     "rows": [
      [
       "\\text{arc (cm)}"
-     ],
-     [
-      "\\text{radius (cm)}"
      ]
     ],
     "answers": [
-     8.0,
-     5.0
+     8.0
     ],
     "tolerance": 0.005,
     "solution": [
      "The arc lies **on** the circle: \\(\\boxed{8}\\) cm.",
-     "The radius goes from the centre to the circle: \\(\\boxed{5}\\) cm."
+     "The 5 cm goes from the centre to the circle. That is the radius."
     ],
     "figure": "3-2-turn-words.svg",
     "figure_alt": "A circle with radius 5 centimetres. The thick piece of the circle is 8 centimetres long."
    }
   },
   {
-   "title": "Radians: arc ÷ radius",
-   "prompt": "- An angle of 1 **radian** has an arc exactly as long as the radius.\n\n\\[\n\\begin{aligned}\n\\theta &= \\frac{\\text{arc}}{\\text{radius}} \\\\\n\\text{arc} &= \\text{radius}\\times\\theta\n\\end{aligned}\n\\]\n\n- A full turn is \\(360^\\circ\\) or \\(2\\pi\\) radians. Half a turn is \\(180^\\circ\\) or \\(\\pi\\).",
+   "title": "Radians: find the angle",
+   "prompt": "- An angle of 1 **radian** has an arc exactly as long as the radius.\n- So the angle in radians is arc ÷ radius.\n\n\\[\n\\begin{aligned}\n\\theta &= \\frac{\\text{arc}}{\\text{radius}}\n\\end{aligned}\n\\]",
    "figure": "3-2-radian.svg",
    "figure_alt": "A circle of radius r. The arc is also r long, so the angle is 1 radian.",
-   "example": "**Example:** the radius is 10 cm and the arc is 4 cm. Find the angle in radians. Then write 60° in radians.",
+   "example": "**Example:** the radius is 10 cm and the arc is 4 cm. Find the angle in radians.",
    "steps": [
-    "\\[\n\\begin{aligned}\n\\theta &= \\frac{4}{10} \\\\\n&= \\boxed{0.4}\n\\end{aligned}\n\\]",
-    "\\(180^\\circ\\) is \\(\\pi\\), and 60° is one third of it.\n\n\\[\n\\begin{aligned}\n60^\\circ &= \\frac{180^\\circ}{3} \\\\\n&= \\boxed{\\frac{\\pi}{3}}\n\\end{aligned}\n\\]"
+    "\\[\n\\begin{aligned}\n\\theta &= \\frac{4}{10} \\\\\n&= \\boxed{0.4}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "The radius is 8 cm and the arc is 12 cm. Find the angle in radians. Then find the arc when the radius is 9 cm and the angle is \\(\\frac23\\) radian.",
+    "intro": "The radius is 8 cm and the arc is 12 cm. Find the angle in radians.",
     "head": [
      "Question",
      "Answer"
@@ -61,59 +56,177 @@
     "rows": [
      [
       "\\theta\\text{ (radians)}"
-     ],
-     [
-      "\\text{arc (cm)}"
      ]
     ],
     "answers": [
-     1.5,
-     6.0
+     1.5
     ],
     "tolerance": 0.005,
     "solution": [
-     "Arc ÷ radius:\n\n\\[\n\\begin{aligned}\n\\theta &= \\frac{12}{8} \\\\\n&= \\boxed{1.5}\n\\end{aligned}\n\\]",
-     "Radius × angle:\n\n\\[\n\\begin{aligned}\n\\text{arc} &= 9\\times\\frac23 \\\\\n&= \\boxed{6}\n\\end{aligned}\n\\]"
+     "Arc ÷ radius:\n\n\\[\n\\begin{aligned}\n\\theta &= \\frac{12}{8} \\\\\n&= \\boxed{1.5}\n\\end{aligned}\n\\]"
     ],
     "figure": "3-2-turn-radian.svg",
     "figure_alt": "A circle of radius 8 centimetres with an arc of 12 centimetres. The angle is marked with a question mark."
    }
   },
   {
-   "title": "Plus turns, minus turns, coterminal angles",
-   "prompt": "- Plus: turn **counterclockwise** (against the clock).\n- Minus: turn **clockwise**.\n- Two angles that stop on the same terminal ray are **coterminal**.\n- Add or take away full turns: \\(360^\\circ\\), or \\(2\\pi\\).",
-   "figure": "3-2-coterminal.svg",
-   "figure_alt": "One line at 135 degrees. A counterclockwise arrow shows 135 degrees and a clockwise arrow shows minus 225 degrees. Both stop on the same line.",
-   "example": "**Example:** find the angle between 0° and 360° that is coterminal with \\(-225^\\circ\\). Then do \\(-\\frac{5\\pi}{4}\\) in radians.",
+   "title": "Radians: find the arc",
+   "prompt": "- Turn the rule around: arc = radius × angle.\n- The angle must be in radians.",
+   "figure": "3-2-arc.svg",
+   "figure_alt": "A circle of radius 10 centimetres and an angle of 0.5 radians. The arc is marked with a question mark.",
+   "example": "**Example:** the radius is 10 cm and the angle is 0.5 radians. Find the arc.",
    "steps": [
-    "Add one full turn.\n\n\\[\n\\begin{aligned}\n-225^\\circ+360^\\circ &= \\boxed{135^\\circ}\n\\end{aligned}\n\\]",
-    "In radians a full turn is \\(2\\pi\\), which is \\(\\frac{8\\pi}{4}\\).\n\n\\[\n\\begin{aligned}\n-\\frac{5\\pi}{4}+\\frac{8\\pi}{4} &= \\boxed{\\frac{3\\pi}{4}}\n\\end{aligned}\n\\]"
+    "\\[\n\\begin{aligned}\n\\text{arc} &= 10\\times0.5 \\\\\n&= \\boxed{5}\n\\end{aligned}\n\\]\n\nThe arc is 5 cm."
    ],
    "practice": {
-    "intro": "Find the coterminal angle between 0° and 360°. The picture shows the first one.",
+    "intro": "The radius is 9 cm and the angle is 2 radians. Find the arc.",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "-110^\\circ"
-     ],
-     [
-      "510^\\circ"
+      "\\text{arc (cm)}"
      ]
     ],
     "answers": [
-     250.0,
+     18.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "Radius × angle:\n\n\\[\n\\begin{aligned}\n\\text{arc} &= 9\\times2 \\\\\n&= \\boxed{18}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-2-turn-arc.svg",
+    "figure_alt": "A circle of radius 9 centimetres and an angle of 2 radians. The arc is marked with a question mark."
+   }
+  },
+  {
+   "title": "Degrees and radians: 180° is π",
+   "prompt": "- Half a turn is \\(180^\\circ\\). In radians it is \\(\\pi\\).\n- A full turn is \\(360^\\circ\\), or \\(2\\pi\\).",
+   "figure": "3-2-half-turn.svg",
+   "figure_alt": "Half a turn: the angle is 180 degrees, or pi.",
+   "example": "**Example:** write 60° in radians.",
+   "steps": [
+    "How many times does 60° fit into 180°?\n\n\\[\n\\begin{aligned}\n180\\div60 &= 3\n\\end{aligned}\n\\]",
+    "So 60° is \\(\\pi\\) divided by 3.\n\n\\[\n\\begin{aligned}\n60^\\circ &= \\boxed{\\frac{\\pi}{3}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "45° is \\(\\pi\\) divided by a number. Which number?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{number}"
+     ]
+    ],
+    "answers": [
+     4.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "How many times does 45° fit into 180°?\n\n\\[\n\\begin{aligned}\n180\\div45 &= \\boxed{4}\n\\end{aligned}\n\\]",
+     "So 45° is \\(\\frac{\\pi}{4}\\)."
+    ],
+    "figure": "3-2-turn-45.svg",
+    "figure_alt": "A line at 45 degrees."
+   }
+  },
+  {
+   "title": "Coterminal angles: below 0°, add 360°",
+   "prompt": "- Plus: turn **counterclockwise** (against the clock). Minus: turn **clockwise**.\n- Two angles that stop on the same terminal ray are **coterminal**.\n- Below 0°? Add a full turn, \\(360^\\circ\\).",
+   "figure": "3-2-coterminal.svg",
+   "figure_alt": "One line at 135 degrees. A counterclockwise arrow shows 135 degrees and a clockwise arrow shows minus 225 degrees. Both stop on the same line.",
+   "example": "**Example:** find the angle between 0° and 360° that is coterminal with \\(-225^\\circ\\).",
+   "steps": [
+    "\\[\n\\begin{aligned}\n-225^\\circ+360^\\circ &= \\boxed{135^\\circ}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Find the angle between 0° and 360° that is coterminal with \\(-110^\\circ\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{angle (degrees)}"
+     ]
+    ],
+    "answers": [
+     250.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "The angle is below 0°, so add a full turn.\n\n\\[\n\\begin{aligned}\n-110^\\circ+360^\\circ &= \\boxed{250^\\circ}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-2-turn-coterminal.svg",
+    "figure_alt": "A clockwise turn of 110 degrees from the right side of the x-axis."
+   }
+  },
+  {
+   "title": "Coterminal angles: above 360°, take away 360°",
+   "prompt": "- Above 360° the turn goes round more than once.\n- Take away a full turn, \\(360^\\circ\\). The terminal ray stays the same.",
+   "figure": "3-2-above.svg",
+   "figure_alt": "A turn of 405 degrees: one full turn and a little more.",
+   "example": "**Example:** find the angle between 0° and 360° that is coterminal with \\(405^\\circ\\).",
+   "steps": [
+    "\\[\n\\begin{aligned}\n405^\\circ-360^\\circ &= \\boxed{45^\\circ}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Find the angle between 0° and 360° that is coterminal with \\(510^\\circ\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{angle (degrees)}"
+     ]
+    ],
+    "answers": [
      150.0
     ],
     "tolerance": 0.005,
     "solution": [
-     "The angle is below 0°, so add a full turn.\n\n\\[\n\\begin{aligned}\n-110^\\circ+360^\\circ &= \\boxed{250^\\circ}\n\\end{aligned}\n\\]",
      "The angle is above 360°, so take away a full turn.\n\n\\[\n\\begin{aligned}\n510^\\circ-360^\\circ &= \\boxed{150^\\circ}\n\\end{aligned}\n\\]"
     ],
-    "figure": "3-2-turn-coterminal.svg",
-    "figure_alt": "A clockwise turn of 110 degrees from the right side of the x-axis."
+    "figure": "3-2-turn-above.svg",
+    "figure_alt": "A turn of 510 degrees: one full turn and more."
+   }
+  },
+  {
+   "title": "Coterminal angles in radians: add 2π",
+   "prompt": "- A full turn is \\(2\\pi\\).\n- Write \\(2\\pi\\) with the same bottom number, so you can add.",
+   "figure": "3-2-coterminal-radians.svg",
+   "figure_alt": "A clockwise turn of five pi over four.",
+   "example": "**Example:** find the angle between 0 and \\(2\\pi\\) that is coterminal with \\(-\\frac{5\\pi}{4}\\).",
+   "steps": [
+    "The bottom number is 4.\n\n\\[\n\\begin{aligned}\n2\\pi &= \\frac{8\\pi}{4}\n\\end{aligned}\n\\]",
+    "Add one full turn.\n\n\\[\n\\begin{aligned}\n-\\frac{5\\pi}{4}+\\frac{8\\pi}{4} &= \\boxed{\\frac{3\\pi}{4}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "The angle between 0 and \\(2\\pi\\) that is coterminal with \\(-\\frac{\\pi}{3}\\) is \\(\\frac{k\\pi}{3}\\). Find \\(k\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "k"
+     ]
+    ],
+    "answers": [
+     5.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "The bottom number is 3.\n\n\\[\n\\begin{aligned}\n2\\pi &= \\frac{6\\pi}{3}\n\\end{aligned}\n\\]",
+     "Add one full turn.\n\n\\[\n\\begin{aligned}\n-\\frac{\\pi}{3}+\\frac{6\\pi}{3} &= \\frac{5\\pi}{3}\n\\end{aligned}\n\\]",
+     "So \\(k\\) is \\(\\boxed{5}\\)."
+    ],
+    "figure": "3-2-turn-coterminal-radians.svg",
+    "figure_alt": "A clockwise turn of pi over three."
    }
   },
   {
@@ -121,12 +234,12 @@
    "prompt": "- The **unit circle** has centre (0, 0) and radius 1.\n- The terminal ray meets it at P.\n- \\(\\cos\\theta\\) is \\(x\\): how far **across** P is.\n- \\(\\sin\\theta\\) is \\(y\\): how far **up** P is.\n- Left is minus. Down is minus.",
    "figure": "3-2-unit-circle.svg",
    "figure_alt": "A circle of radius 1. The line points left and up to P. The side across is cos theta and the side up is sin theta.",
-   "example": "**Example:** P is the point \\(\\left(-\\frac{12}{13},\\frac{5}{13}\\right)\\) on the unit circle. Find \\(\\cos\\theta\\) and \\(\\sin\\theta\\).",
+   "example": "**Example:** P is the point \\(\\left(-\\frac{3}{5},\\frac{4}{5}\\right)\\) on the unit circle. Find \\(\\cos\\theta\\) and \\(\\sin\\theta\\).",
    "steps": [
-    "Across comes first, up comes second.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\boxed{-\\frac{12}{13}} \\\\\n\\sin\\theta &= \\boxed{\\frac{5}{13}}\n\\end{aligned}\n\\]"
+    "Across comes first, up comes second.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\boxed{-\\frac{3}{5}} \\\\\n\\sin\\theta &= \\boxed{\\frac{4}{5}}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "P is the point \\(\\left(\\frac{8}{17},-\\frac{15}{17}\\right)\\) on the unit circle. Type a fraction like 3/5, or a decimal.",
+    "intro": "P is the point \\(\\left(\\frac{4}{5},-\\frac{3}{5}\\right)\\) on the unit circle. Find \\(\\cos\\theta\\) and \\(\\sin\\theta\\). Type a fraction like 1/2, or a decimal.",
     "head": [
      "Question",
      "Answer"
@@ -140,13 +253,13 @@
      ]
     ],
     "answers": [
-     0.470588235294,
-     -0.882352941176
+     0.8,
+     -0.6
     ],
     "tolerance": 0.005,
     "solution": [
-     "cos is the first number, how far across.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\boxed{\\frac{8}{17}}\n\\end{aligned}\n\\]",
-     "sin is the second number, how far up. P is below the centre, so it is minus.\n\n\\[\n\\begin{aligned}\n\\sin\\theta &= \\boxed{-\\frac{15}{17}}\n\\end{aligned}\n\\]"
+     "cos is the first number, how far across.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\boxed{\\frac{4}{5}}\n\\end{aligned}\n\\]",
+     "sin is the second number, how far up. P is below the centre, so it is minus.\n\n\\[\n\\begin{aligned}\n\\sin\\theta &= \\boxed{-\\frac{3}{5}}\n\\end{aligned}\n\\]"
     ],
     "figure": "3-2-turn-point.svg",
     "figure_alt": "A circle of radius 1. The line points right and down to P. The sides are marked cos theta and sin theta."
@@ -154,16 +267,15 @@
   },
   {
    "title": "tan is the slope: up ÷ across",
-   "prompt": "- tan tells how steep the terminal ray is.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{y}{x}\n\\end{aligned}\n\\]\n\n- Uphill from left to right: plus. Downhill: minus.\n- Straight up or straight down: \\(x\\) is 0. You cannot divide by 0, so tan is **undefined**.",
+   "prompt": "- tan tells how steep the terminal ray is.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{y}{x}\n\\end{aligned}\n\\]\n\n- Uphill from left to right: plus. Downhill: minus.",
    "figure": "3-2-tan.svg",
    "figure_alt": "A circle of radius 1. The line points right and up to P. The side across is x and the side up is y.",
-   "example": "**Example:** P is \\(\\left(\\frac{7}{25},-\\frac{24}{25}\\right)\\). Find \\(\\tan\\theta\\). Then find tan of 90°.",
+   "example": "**Example:** P is \\(\\left(\\frac{3}{5},\\frac{4}{5}\\right)\\). Find \\(\\tan\\theta\\).",
    "steps": [
-    "Up ÷ across. Both have 25 at the bottom, so the 25 cancels.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= -\\frac{24}{25}\\div\\frac{7}{25} \\\\\n&= \\boxed{-\\frac{24}{7}}\n\\end{aligned}\n\\]",
-    "At 90° the point is (0, 1). Across is 0, so tan 90° is \\(\\boxed{\\text{undefined}}\\)."
+    "Up ÷ across. Both have 5 at the bottom, so the 5 cancels.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{4}{5}\\div\\frac{3}{5} \\\\\n&= \\boxed{\\frac{4}{3}}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "P is \\(\\left(-\\frac{20}{29},\\frac{21}{29}\\right)\\). Find \\(\\tan\\theta\\). Then find \\(\\tan 180^\\circ\\), where the point is (−1, 0). Type a fraction like 3/5, or a decimal.",
+    "intro": "P is \\(\\left(-\\frac{4}{5},\\frac{3}{5}\\right)\\). Find \\(\\tan\\theta\\). Type a fraction like 1/2, or a decimal.",
     "head": [
      "Question",
      "Answer"
@@ -171,22 +283,49 @@
     "rows": [
      [
       "\\tan\\theta"
-     ],
+     ]
+    ],
+    "answers": [
+     -0.75
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "Up ÷ across. The 5 cancels.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{3}{5}\\div\\left(-\\frac{4}{5}\\right) \\\\\n&= \\boxed{-\\frac{3}{4}}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-2-turn-tan.svg",
+    "figure_alt": "A circle of radius 1. The line points left and up to P. The side across is x and the side up is y."
+   }
+  },
+  {
+   "title": "tan on the axes",
+   "prompt": "- Read the point, and do up ÷ across.\n- If across is 0, you cannot divide. tan is **undefined**.",
+   "figure": "3-2-tan-90.svg",
+   "figure_alt": "A circle of radius 1. The line points straight up to the point (0, 1).",
+   "example": "**Example:** find \\(\\tan 90^\\circ\\).",
+   "steps": [
+    "The point is (0, 1). Up is 1 and across is 0.\n\n\\[\n\\begin{aligned}\n\\tan 90^\\circ &= \\frac{1}{0}\n\\end{aligned}\n\\]",
+    "Nothing can be divided by 0, so tan 90° is \\(\\boxed{\\text{undefined}}\\)."
+   ],
+   "practice": {
+    "intro": "Find \\(\\tan 180^\\circ\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
      [
       "\\tan 180^\\circ"
      ]
     ],
     "answers": [
-     -1.05,
      0.0
     ],
     "tolerance": 0.005,
     "solution": [
-     "Up ÷ across. The 29 cancels.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{21}{29}\\div\\left(-\\frac{20}{29}\\right) \\\\\n&= \\boxed{-\\frac{21}{20}}\n\\end{aligned}\n\\]",
-     "At 180° the point is (−1, 0). Up is 0.\n\n\\[\n\\begin{aligned}\n\\tan 180^\\circ &= \\frac{0}{-1} \\\\\n&= \\boxed{0}\n\\end{aligned}\n\\]"
+     "The point is (−1, 0). Up is 0 and across is −1.\n\n\\[\n\\begin{aligned}\n\\tan 180^\\circ &= \\frac{0}{-1} \\\\\n&= \\boxed{0}\n\\end{aligned}\n\\]"
     ],
-    "figure": "3-2-turn-tan.svg",
-    "figure_alt": "A circle of radius 1. The line points left and up to P. The side across is x and the side up is y."
+    "figure": "3-2-turn-tan-180.svg",
+    "figure_alt": "A circle of radius 1. The line points left to the point (−1, 0)."
    }
   }
  ],
