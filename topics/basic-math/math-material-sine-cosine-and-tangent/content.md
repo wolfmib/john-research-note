@@ -35,20 +35,24 @@ Turn an angle on a circle, then read sin, cos and tan.
 
 **Your turn**
 
-Read the picture. How long is the arc?
+The terminal ray points straight down. How many degrees is the turn?
 
-![A circle with radius 5 centimetres. The thick piece of the circle is 8 centimetres long.](media/3-2-turn-words.svg)
+![The turn starts on the right side of the x-axis, goes against the clock and stops straight down. The angle is marked with a question mark.](media/3-2-turn-words.svg)
 
 | Question | Answer |
 |---:|---:|
-| $\text{arc (cm)}$ | ? |
+| $\text{angle (degrees)}$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
 
-The arc lies **on** the circle: $\boxed{8}$ cm.
+Each quarter turn is 90°. From the start to straight down is three quarter turns.
 
-The 5 cm goes from the centre to the circle. That is the radius.
+$$
+\begin{aligned}
+3\times90^\circ &= \boxed{270^\circ}
+\end{aligned}
+$$
 
 </details>
 
@@ -357,24 +361,30 @@ So $k$ is $\boxed{5}$.
 
 ## 8. cos is across, sin is up
 
-- The **unit circle** has centre (0, 0) and radius 1.
-- The terminal ray meets it at P.
-- $\cos\theta$ is $x$: how far **across** P is.
-- $\sin\theta$ is $y$: how far **up** P is.
+- The **unit circle** has centre (0, 0) and radius 1. The terminal ray meets it at P.
+- $\cos\theta$ is how far **across** P is. $\sin\theta$ is how far **up** P is.
 - Left is minus. Down is minus.
+- The long side of the triangle is 1, so Pythagoras gives across² + up² = 1.
 
-![A circle of radius 1. The line points left and up to P. The side across is cos theta and the side up is sin theta.](media/3-2-unit-circle.svg)
+![A circle of radius 1. The line points right and up to P. The side across is cos theta and the side up is sin theta.](media/3-2-unit-circle.svg)
 
-**Example:** P is the point $\left(-\frac{3}{5},\frac{4}{5}\right)$ on the unit circle. Find $\cos\theta$ and $\sin\theta$.
+**Example:** P is above the x-axis and $\cos\theta=\frac{3}{5}$. Find $\sin\theta$.
 
 <details>
 <summary><b>Working</b></summary>
 
-Across comes first, up comes second.
+$$
+\begin{aligned}
+\sin^2\theta &= 1-\left(\frac{3}{5}\right)^2 \\
+&= 1-\frac{9}{25} \\
+&= \frac{16}{25}
+\end{aligned}
+$$
+
+Take the square root. P is above, so sin is plus.
 
 $$
 \begin{aligned}
-\cos\theta &= \boxed{-\frac{3}{5}} \\
 \sin\theta &= \boxed{\frac{4}{5}}
 \end{aligned}
 $$
@@ -383,31 +393,30 @@ $$
 
 **Your turn**
 
-P is the point $\left(\frac{4}{5},-\frac{3}{5}\right)$ on the unit circle. Find $\cos\theta$ and $\sin\theta$. Type a fraction like 1/2, or a decimal.
+P is above the x-axis and $\cos\theta=-\frac{4}{5}$. Find $\sin\theta$. Type a fraction or a decimal.
 
-![A circle of radius 1. The line points right and down to P. The sides are marked cos theta and sin theta.](media/3-2-turn-point.svg)
+![A circle of radius 1. The line points left and up to P. The side across is minus four fifths. The side up is marked with a question mark.](media/3-2-turn-point.svg)
 
 | Question | Answer |
 |---:|---:|
-| $\cos\theta$ | ? |
 | $\sin\theta$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
 
-cos is the first number, how far across.
-
 $$
 \begin{aligned}
-\cos\theta &= \boxed{\frac{4}{5}}
+\sin^2\theta &= 1-\left(-\frac{4}{5}\right)^2 \\
+&= 1-\frac{16}{25} \\
+&= \frac{9}{25}
 \end{aligned}
 $$
 
-sin is the second number, how far up. P is below the centre, so it is minus.
+Take the square root. P is above, so sin is plus.
 
 $$
 \begin{aligned}
-\sin\theta &= \boxed{-\frac{3}{5}}
+\sin\theta &= \boxed{\frac{3}{5}}
 \end{aligned}
 $$
 
@@ -445,9 +454,9 @@ $$
 
 **Your turn**
 
-P is $\left(-\frac{4}{5},\frac{3}{5}\right)$. Find $\tan\theta$. Type a fraction like 1/2, or a decimal.
+P is $\left(-\frac{4}{5},\frac{3}{5}\right)$. Find $\tan\theta$. Type a fraction or a decimal.
 
-![A circle of radius 1. The line points left and up to P. The side across is x and the side up is y.](media/3-2-turn-tan.svg)
+![A circle of radius 1. The line points left and up to P. The side across is minus four fifths and the side up is three fifths.](media/3-2-turn-tan.svg)
 
 | Question | Answer |
 |---:|---:|
@@ -495,7 +504,7 @@ Nothing can be divided by 0, so tan 90° is $\boxed{\text{undefined}}$.
 
 Find $\tan 180^\circ$.
 
-![A circle of radius 1. The line points left to the point (−1, 0).](media/3-2-turn-tan-180.svg)
+![A circle of radius 1. The line points left to P.](media/3-2-turn-tan-180.svg)
 
 | Question | Answer |
 |---:|---:|

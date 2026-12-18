@@ -9,8 +9,8 @@
 <path d='M 230 230 L 110.0 230 L 110.0 140.0 Z' fill='#f3f8ff'/>
 <line x1='230.0' y1='230.0' x2='110.0' y2='230.0' stroke='#0969da' stroke-width='3.5' stroke-linecap='round'/>
 <line x1='110.0' y1='230.0' x2='110.0' y2='140.0' stroke='#1a7f37' stroke-width='3.5' stroke-linecap='round'/>
-<text x='170.0' y='257.0' font-size='20' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
-<text x='98.0' y='192.0' font-size='20' font-weight='650' text-anchor='end' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
+<text x='170.0' y='257.0' font-size='20' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>−4/5</text>
+<text x='98.0' y='192.0' font-size='20' font-weight='650' text-anchor='end' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>3/5</text>
 <path d='M 266 230 A 36 36 0 0 0 201.2 208.4' fill='none' stroke='#8250df' stroke-width='3' marker-end='url(#a8250df)'/>
 <text x='249.0' y='179.7' font-size='19' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>θ</text>
 <line x1='230.0' y1='230.0' x2='110.0' y2='140.0' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>

@@ -11,5 +11,5 @@
 <line x1='230.0' y1='230.0' x2='80.0' y2='230.0' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
 <text x='137.0' y='217.3' font-size='21' font-weight='650' text-anchor='middle' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>1</text>
 <circle cx='80.0' cy='230.0' r='6.5' fill='#1f2328'/>
-<text x='66.0' y='221.3' font-size='21' font-weight='650' text-anchor='end' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>(−1, 0)</text>
+<text x='66.0' y='221.3' font-size='21' font-weight='650' text-anchor='end' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>P</text>
 </svg>

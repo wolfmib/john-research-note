@@ -16,26 +16,25 @@
     "90° is a quarter of a full turn. From the right side of the x-axis, a quarter turn ends \\(\\boxed{\\text{straight up}}\\)."
    ],
    "practice": {
-    "intro": "Read the picture. How long is the arc?",
+    "intro": "The terminal ray points straight down. How many degrees is the turn?",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "\\text{arc (cm)}"
+      "\\text{angle (degrees)}"
      ]
     ],
     "answers": [
-     8.0
+     270.0
     ],
     "tolerance": 0.005,
     "solution": [
-     "The arc lies **on** the circle: \\(\\boxed{8}\\) cm.",
-     "The 5 cm goes from the centre to the circle. That is the radius."
+     "Each quarter turn is 90°. From the start to straight down is three quarter turns.\n\n\\[\n\\begin{aligned}\n3\\times90^\\circ &= \\boxed{270^\\circ}\n\\end{aligned}\n\\]"
     ],
     "figure": "3-2-turn-words.svg",
-    "figure_alt": "A circle with radius 5 centimetres. The thick piece of the circle is 8 centimetres long."
+    "figure_alt": "The turn starts on the right side of the x-axis, goes against the clock and stops straight down. The angle is marked with a question mark."
    }
   },
   {
@@ -231,38 +230,35 @@
   },
   {
    "title": "cos is across, sin is up",
-   "prompt": "- The **unit circle** has centre (0, 0) and radius 1.\n- The terminal ray meets it at P.\n- \\(\\cos\\theta\\) is \\(x\\): how far **across** P is.\n- \\(\\sin\\theta\\) is \\(y\\): how far **up** P is.\n- Left is minus. Down is minus.",
+   "prompt": "- The **unit circle** has centre (0, 0) and radius 1. The terminal ray meets it at P.\n- \\(\\cos\\theta\\) is how far **across** P is. \\(\\sin\\theta\\) is how far **up** P is.\n- Left is minus. Down is minus.\n- The long side of the triangle is 1, so Pythagoras gives across² + up² = 1.",
    "figure": "3-2-unit-circle.svg",
-   "figure_alt": "A circle of radius 1. The line points left and up to P. The side across is cos theta and the side up is sin theta.",
-   "example": "**Example:** P is the point \\(\\left(-\\frac{3}{5},\\frac{4}{5}\\right)\\) on the unit circle. Find \\(\\cos\\theta\\) and \\(\\sin\\theta\\).",
+   "figure_alt": "A circle of radius 1. The line points right and up to P. The side across is cos theta and the side up is sin theta.",
+   "example": "**Example:** P is above the x-axis and \\(\\cos\\theta=\\frac{3}{5}\\). Find \\(\\sin\\theta\\).",
    "steps": [
-    "Across comes first, up comes second.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\boxed{-\\frac{3}{5}} \\\\\n\\sin\\theta &= \\boxed{\\frac{4}{5}}\n\\end{aligned}\n\\]"
+    "\\[\n\\begin{aligned}\n\\sin^2\\theta &= 1-\\left(\\frac{3}{5}\\right)^2 \\\\\n&= 1-\\frac{9}{25} \\\\\n&= \\frac{16}{25}\n\\end{aligned}\n\\]",
+    "Take the square root. P is above, so sin is plus.\n\n\\[\n\\begin{aligned}\n\\sin\\theta &= \\boxed{\\frac{4}{5}}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "P is the point \\(\\left(\\frac{4}{5},-\\frac{3}{5}\\right)\\) on the unit circle. Find \\(\\cos\\theta\\) and \\(\\sin\\theta\\). Type a fraction like 1/2, or a decimal.",
+    "intro": "P is above the x-axis and \\(\\cos\\theta=-\\frac{4}{5}\\). Find \\(\\sin\\theta\\). Type a fraction or a decimal.",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "\\cos\\theta"
-     ],
-     [
       "\\sin\\theta"
      ]
     ],
     "answers": [
-     0.8,
-     -0.6
+     0.6
     ],
     "tolerance": 0.005,
     "solution": [
-     "cos is the first number, how far across.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\boxed{\\frac{4}{5}}\n\\end{aligned}\n\\]",
-     "sin is the second number, how far up. P is below the centre, so it is minus.\n\n\\[\n\\begin{aligned}\n\\sin\\theta &= \\boxed{-\\frac{3}{5}}\n\\end{aligned}\n\\]"
+     "\\[\n\\begin{aligned}\n\\sin^2\\theta &= 1-\\left(-\\frac{4}{5}\\right)^2 \\\\\n&= 1-\\frac{16}{25} \\\\\n&= \\frac{9}{25}\n\\end{aligned}\n\\]",
+     "Take the square root. P is above, so sin is plus.\n\n\\[\n\\begin{aligned}\n\\sin\\theta &= \\boxed{\\frac{3}{5}}\n\\end{aligned}\n\\]"
     ],
     "figure": "3-2-turn-point.svg",
-    "figure_alt": "A circle of radius 1. The line points right and down to P. The sides are marked cos theta and sin theta."
+    "figure_alt": "A circle of radius 1. The line points left and up to P. The side across is minus four fifths. The side up is marked with a question mark."
    }
   },
   {
@@ -275,7 +271,7 @@
     "Up ÷ across. Both have 5 at the bottom, so the 5 cancels.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{4}{5}\\div\\frac{3}{5} \\\\\n&= \\boxed{\\frac{4}{3}}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "P is \\(\\left(-\\frac{4}{5},\\frac{3}{5}\\right)\\). Find \\(\\tan\\theta\\). Type a fraction like 1/2, or a decimal.",
+    "intro": "P is \\(\\left(-\\frac{4}{5},\\frac{3}{5}\\right)\\). Find \\(\\tan\\theta\\). Type a fraction or a decimal.",
     "head": [
      "Question",
      "Answer"
@@ -293,7 +289,7 @@
      "Up ÷ across. The 5 cancels.\n\n\\[\n\\begin{aligned}\n\\tan\\theta &= \\frac{3}{5}\\div\\left(-\\frac{4}{5}\\right) \\\\\n&= \\boxed{-\\frac{3}{4}}\n\\end{aligned}\n\\]"
     ],
     "figure": "3-2-turn-tan.svg",
-    "figure_alt": "A circle of radius 1. The line points left and up to P. The side across is x and the side up is y."
+    "figure_alt": "A circle of radius 1. The line points left and up to P. The side across is minus four fifths and the side up is three fifths."
    }
   },
   {
@@ -325,7 +321,7 @@
      "The point is (−1, 0). Up is 0 and across is −1.\n\n\\[\n\\begin{aligned}\n\\tan 180^\\circ &= \\frac{0}{-1} \\\\\n&= \\boxed{0}\n\\end{aligned}\n\\]"
     ],
     "figure": "3-2-turn-tan-180.svg",
-    "figure_alt": "A circle of radius 1. The line points left to the point (−1, 0)."
+    "figure_alt": "A circle of radius 1. The line points left to P."
    }
   }
  ],
