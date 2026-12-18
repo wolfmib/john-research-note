@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 460' width='460' height='460' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='458' height='458' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='a8250df' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#8250df'/></marker><marker id='a1f2328' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#1f2328'/></marker></defs>
+<circle cx='230' cy='230' r='150' fill='#ffffff' stroke='#d0d7de' stroke-width='3'/>
+<line x1='28.0' y1='230.0' x2='428.0' y2='230.0' stroke='#57606a' stroke-width='1.8' stroke-linecap='round'/>
+<line x1='230.0' y1='434.0' x2='230.0' y2='28.0' stroke='#57606a' stroke-width='1.8' stroke-linecap='round'/>
+<text x='442.0' y='237.0' font-size='20' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
+<text x='230.0' y='23.0' font-size='20' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
+<text x='412.0' y='47.7' font-size='22' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>I</text>
+<text x='48.0' y='47.7' font-size='22' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>II</text>
+<text x='48.0' y='427.7' font-size='22' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>III</text>
+<text x='412.0' y='427.7' font-size='22' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>IV</text>
+<path d='M 266 230 A 36 36 0 1 0 248.0 261.2' fill='none' stroke='#8250df' stroke-width='3' marker-end='url(#a8250df)'/>
+<text x='178.0' y='206.7' font-size='19' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>300°</text>
+<line x1='230.0' y1='230.0' x2='305.0' y2='359.9' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
+<text x='264.4' y='324.9' font-size='21' font-weight='650' text-anchor='end' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>1</text>
+<circle cx='305.0' cy='359.9' r='6.5' fill='#1f2328'/>
+<text x='319.0' y='383.3' font-size='21' font-weight='650' text-anchor='start' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>P</text>
+</svg>

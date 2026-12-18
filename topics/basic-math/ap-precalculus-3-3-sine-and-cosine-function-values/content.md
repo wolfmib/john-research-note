@@ -11,109 +11,167 @@ author: Wei-Che Hung
 
 # AP Precalculus 3.3 — Sine and Cosine Function Values
 
-Give exact values where possible.
+**Words:**
+
+- **legs**: the two sides that make the right angle
+- **hypotenuse**: the longest side, across from the right angle
+- **unit circle**: the circle with centre (0, 0) and radius 1
+- **quadrants**: the four quarters of the page, I to IV
+- **reference angle**: the small angle between the line and the x-axis
+
+The Material page shows each word in a picture. Give exact values: keep the square root.
 
 ---
 
-## 1. An exact cosine
+## 1. Leg to hypotenuse
 
-Find $\cos(5\pi/4)$ exactly.
+Each leg is 4. Find the hypotenuse $b$.
 
-- **A.** $\frac{\sqrt2}{2}$
-- **B.** $-\frac{\sqrt2}{2}$
+![A right triangle with two 45 degree angles. One leg is 4 and the hypotenuse is b.](media/3-3-q1.svg)
+
+- **A.** $8$
+- **B.** $4\sqrt2$
+- **C.** $4\sqrt3$
+- **D.** $2\sqrt2$
+
+## 2. Hypotenuse to long leg
+
+The hypotenuse is 12. Find the leg $a$.
+
+![A right triangle with a 60 degree angle. The hypotenuse is 12. The upright leg, across from 60 degrees, is a.](media/3-3-q2.svg)
+
+- **A.** $6$
+- **B.** $12\sqrt3$
+- **C.** $6\sqrt2$
+- **D.** $6\sqrt3$
+
+## 3. Cosine in another quadrant
+
+Find $\cos 225^\circ$. In the exam: $\cos\frac{5\pi}{4}$.
+
+![A circle of radius 1. A line at 225 degrees points left and down.](media/3-3-q3.svg)
+
+- **A.** $-\frac{\sqrt2}{2}$
+- **B.** $\frac{\sqrt2}{2}$
 - **C.** $-\frac12$
 - **D.** $-\frac{\sqrt3}{2}$
 
-## 2. Use the taller leg
+## 4. A point on the unit circle
 
-Find $\sin(2\pi/3)$ exactly.
+P is on the unit circle at $300^\circ$. In the exam: $\theta=\frac{5\pi}{3}$. Find P.
 
-- **A.** $-\frac{\sqrt3}{2}$
-- **B.** $\frac12$
-- **C.** $\frac{\sqrt2}{2}$
-- **D.** $\frac{\sqrt3}{2}$
+![A circle of radius 1. A line at 300 degrees points right and down to P.](media/3-3-q4.svg)
 
-## 3. Choose both signs
+- **A.** $\left(-\frac12,\frac{\sqrt3}{2}\right)$
+- **B.** $\left(\frac{\sqrt3}{2},-\frac12\right)$
+- **C.** $\left(\frac12,-\frac{\sqrt3}{2}\right)$
+- **D.** $\left(\frac12,\frac{\sqrt3}{2}\right)$
 
-Which unit-circle point matches $\theta=5\pi/3$?
+## 5. A bigger circle
 
-- **A.** $(\frac12,-\frac{\sqrt3}{2})$
-- **B.** $(-\frac12,\frac{\sqrt3}{2})$
-- **C.** $(\frac{\sqrt3}{2},-\frac12)$
-- **D.** $(\frac12,\frac{\sqrt3}{2})$
+The radius is 12 and the angle is $135^\circ$. In the exam: $\theta=\frac{3\pi}{4}$. Find P.
 
-## 4. Scale the point by the radius
-
-The angle shown is $3\pi/4$ on a circle of radius 12. Find P.
-
-![A circle of radius 12 with the terminal point in quadrant II.](media/3-3-quiz-quadrant-two.svg)
+![A circle of radius 12. A line at 135 degrees points left and up to P.](media/3-3-q5.svg)
 
 - **A.** $(6\sqrt2,6\sqrt2)$
-- **B.** $(-\frac{\sqrt2}{2},\frac{\sqrt2}{2})$
-- **C.** $(-6\sqrt2,6\sqrt2)$
+- **B.** $(-6\sqrt2,6\sqrt2)$
+- **C.** $\left(-\frac{\sqrt2}{2},\frac{\sqrt2}{2}\right)$
 - **D.** $(-6\sqrt2,-6\sqrt2)$
-
-## 5. Read a signed vertical displacement
-
-A point is on a circle of radius 16 centred at the origin. What is its vertical displacement at angle $4\pi/3$?
-
-- **A.** $-8\sqrt3$
-- **B.** $8\sqrt3$
-- **C.** $-8$
-- **D.** $8$
 
 ---
 
 <details>
 <summary><b>Answers</b></summary>
 
-**1. B — Use the reference angle and the quadrant**
+**1. B — 45° triangle: leg × √2**
 
-The reference angle is $\pi/4$. In quadrant III, the horizontal coordinate is negative.
-
-$$
-\begin{aligned}
-\cos\frac{5\pi}{4} &= \boxed{-\frac{\sqrt2}{2}}
-\end{aligned}
-$$
-
-**2. D — Sine is positive in quadrant II**
-
-The reference angle is $\pi/3$, so the sine uses the longer leg of the special triangle.
+The sides are $1:1:\sqrt2$.
 
 $$
 \begin{aligned}
-\sin\frac{2\pi}{3} &= \boxed{\frac{\sqrt3}{2}}
+b &= 4\times\sqrt2 \\
+&= \boxed{4\sqrt2}
 \end{aligned}
 $$
 
-**3. A — The horizontal coordinate is positive**
+8 is the two legs added. The hypotenuse is always shorter than that.
 
-The reference angle is $\pi/3$. The point is to the right and below the origin.
+**2. D — 30°–60° triangle: find the short leg first**
+
+The sides are $1:\sqrt3:2$. The short leg is half of the hypotenuse.
 
 $$
 \begin{aligned}
-P &= \boxed{(\tfrac12,-\tfrac{\sqrt3}{2})}
+\text{short leg} &= 12\div2 \\
+&= 6
 \end{aligned}
 $$
 
-**4. C — Multiply both coordinates by 12**
+The side $a$ is across from 60°, so it is the long leg.
 
 $$
 \begin{aligned}
-P &= 12(-\tfrac{\sqrt2}{2},\tfrac{\sqrt2}{2}) \\
-&= \boxed{(-6\sqrt2,6\sqrt2)}
+a &= 6\times\sqrt3 \\
+&= \boxed{6\sqrt3}
 \end{aligned}
 $$
 
-**5. A — Use the sine for height relative to the centre**
+6 is the short leg, across from 30°.
+
+**3. A — 45° past 180°, pointing left**
 
 $$
 \begin{aligned}
-y &= 16\sin\frac{4\pi}{3} \\
-&= 16\left(-\frac{\sqrt3}{2}\right) \\
-&= \boxed{-8\sqrt3}
+\text{reference angle} &= 225^\circ-180^\circ \\
+&= 45^\circ \\
+\cos 45^\circ &= \frac{\sqrt2}{2}
 \end{aligned}
 $$
+
+The line points left, so cos is minus.
+
+$$
+\begin{aligned}
+\cos 225^\circ &= \boxed{-\frac{\sqrt2}{2}}
+\end{aligned}
+$$
+
+$\frac{\sqrt2}{2}$ forgets the minus sign.
+
+**4. C — Right is plus, down is minus**
+
+$$
+\begin{aligned}
+\text{reference angle} &= 360^\circ-300^\circ \\
+&= 60^\circ
+\end{aligned}
+$$
+
+For 60°: cos is $\frac12$ and sin is $\frac{\sqrt3}{2}$. The line points right and down: cos is plus, sin is minus.
+
+$$
+\begin{aligned}
+P &= \boxed{\left(\frac12,-\frac{\sqrt3}{2}\right)}
+\end{aligned}
+$$
+
+$\left(\frac{\sqrt3}{2},-\frac12\right)$ swaps cos and sin. It is the point for 330°.
+
+**5. B — Unit circle point × 12**
+
+The reference angle is 45°. The line points left and up: cos is minus, sin is plus.
+
+$$
+\begin{aligned}
+x &= 12\times\left(-\frac{\sqrt2}{2}\right) \\
+&= -6\sqrt2 \\
+y &= 12\times\frac{\sqrt2}{2} \\
+&= 6\sqrt2
+\end{aligned}
+$$
+
+$\boxed{P=(-6\sqrt2,6\sqrt2)}$
+
+$\left(-\frac{\sqrt2}{2},\frac{\sqrt2}{2}\right)$ is the point on the unit circle. It still needs × 12.
 
 </details>
