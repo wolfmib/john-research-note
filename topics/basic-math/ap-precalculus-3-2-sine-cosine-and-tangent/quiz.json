@@ -39,20 +39,20 @@
    "solution": "\\[\n\\begin{aligned}\n\\theta &= \\frac{9}{12} \\\\\n&= \\boxed{\\frac34}\n\\end{aligned}\n\\]\n\n\\(\\frac43\\) is radius ÷ arc, the wrong way round. 108 is radius × arc."
   },
   {
-   "title": "Which is sin, which is cos?",
+   "title": "From sin to cos",
    "type": "mcq",
-   "prompt": "P is \\(\\left(\\frac{15}{17},\\frac{8}{17}\\right)\\) on the unit circle. Which pair is \\((\\sin\\theta,\\cos\\theta)\\)?",
+   "prompt": "P is on the unit circle, right of the centre, and \\(\\sin\\theta=-\\frac{3}{5}\\). Find \\(\\cos\\theta\\).",
    "figure": "3-2-q3.svg",
-   "figure_alt": "A circle of radius 1. The line points right and up to P. The side across is x and the side up is y.",
+   "figure_alt": "A circle of radius 1. The line points right and down to P. The side down is minus three fifths. The side across is marked with a question mark.",
    "choices": [
-    "\\(\\left(\\frac{15}{17},\\frac{8}{17}\\right)\\)",
-    "\\(\\left(-\\frac{8}{17},\\frac{15}{17}\\right)\\)",
-    "\\(\\left(\\frac{8}{17},-\\frac{15}{17}\\right)\\)",
-    "\\(\\left(\\frac{8}{17},\\frac{15}{17}\\right)\\)"
+    "\\(-\\frac{4}{5}\\)",
+    "\\(\\frac{2}{5}\\)",
+    "\\(-\\frac{2}{5}\\)",
+    "\\(\\frac{4}{5}\\)"
    ],
    "answer": "D",
-   "solution_title": "sin is up, cos is across",
-   "solution": "\\[\n\\begin{aligned}\n\\sin\\theta &= \\frac{8}{17} \\\\\n\\cos\\theta &= \\frac{15}{17}\n\\end{aligned}\n\\]\n\nThe question asks for sin first.\n\n\\(\\boxed{\\left(\\frac{8}{17},\\frac{15}{17}\\right)}\\)\n\n\\(\\left(\\frac{15}{17},\\frac{8}{17}\\right)\\) is the point P: cos first, then sin."
+   "solution_title": "across² + up² = 1",
+   "solution": "\\[\n\\begin{aligned}\n\\cos^2\\theta &= 1-\\left(-\\frac{3}{5}\\right)^2 \\\\\n&= 1-\\frac{9}{25} \\\\\n&= \\frac{16}{25}\n\\end{aligned}\n\\]\n\nTake the square root. P is on the right, so cos is plus.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\boxed{\\frac{4}{5}}\n\\end{aligned}\n\\]\n\n\\(\\frac{2}{5}\\) comes from 1 − 3/5. Square the numbers first."
   },
   {
    "title": "tan from a point",

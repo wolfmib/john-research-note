@@ -45,16 +45,16 @@ The radius is 12 cm and the arc is 9 cm. Find the angle in radians.
 - **C.** $3$
 - **D.** $108$
 
-## 3. Which is sin, which is cos?
+## 3. From sin to cos
 
-P is $\left(\frac{15}{17},\frac{8}{17}\right)$ on the unit circle. Which pair is $(\sin\theta,\cos\theta)$?
+P is on the unit circle, right of the centre, and $\sin\theta=-\frac{3}{5}$. Find $\cos\theta$.
 
-![A circle of radius 1. The line points right and up to P. The side across is x and the side up is y.](media/3-2-q3.svg)
+![A circle of radius 1. The line points right and down to P. The side down is minus three fifths. The side across is marked with a question mark.](media/3-2-q3.svg)
 
-- **A.** $\left(\frac{15}{17},\frac{8}{17}\right)$
-- **B.** $\left(-\frac{8}{17},\frac{15}{17}\right)$
-- **C.** $\left(\frac{8}{17},-\frac{15}{17}\right)$
-- **D.** $\left(\frac{8}{17},\frac{15}{17}\right)$
+- **A.** $-\frac{4}{5}$
+- **B.** $\frac{2}{5}$
+- **C.** $-\frac{2}{5}$
+- **D.** $\frac{4}{5}$
 
 ## 4. tan from a point
 
@@ -114,20 +114,25 @@ $$
 
 $\frac43$ is radius ÷ arc, the wrong way round. 108 is radius × arc.
 
-**3. D — sin is up, cos is across**
+**3. D — across² + up² = 1**
 
 $$
 \begin{aligned}
-\sin\theta &= \frac{8}{17} \\
-\cos\theta &= \frac{15}{17}
+\cos^2\theta &= 1-\left(-\frac{3}{5}\right)^2 \\
+&= 1-\frac{9}{25} \\
+&= \frac{16}{25}
 \end{aligned}
 $$
 
-The question asks for sin first.
+Take the square root. P is on the right, so cos is plus.
 
-$\boxed{\left(\frac{8}{17},\frac{15}{17}\right)}$
+$$
+\begin{aligned}
+\cos\theta &= \boxed{\frac{4}{5}}
+\end{aligned}
+$$
 
-$\left(\frac{15}{17},\frac{8}{17}\right)$ is the point P: cos first, then sin.
+$\frac{2}{5}$ comes from 1 − 3/5. Square the numbers first.
 
 **4. B — Up ÷ across**
 

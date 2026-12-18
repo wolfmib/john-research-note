@@ -6,13 +6,13 @@
 <line x1='230.0' y1='434.0' x2='230.0' y2='28.0' stroke='#57606a' stroke-width='1.8' stroke-linecap='round'/>
 <text x='442.0' y='237.0' font-size='20' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
 <text x='230.0' y='23.0' font-size='20' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
-<path d='M 230 230 L 362.4 230 L 362.4 159.4 Z' fill='#f3f8ff'/>
-<line x1='230.0' y1='230.0' x2='362.4' y2='230.0' stroke='#0969da' stroke-width='3.5' stroke-linecap='round'/>
-<line x1='362.4' y1='230.0' x2='362.4' y2='159.4' stroke='#1a7f37' stroke-width='3.5' stroke-linecap='round'/>
-<text x='296.2' y='257.0' font-size='20' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
-<text x='374.4' y='201.7' font-size='20' font-weight='650' text-anchor='start' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
-<line x1='230.0' y1='230.0' x2='362.4' y2='159.4' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
-<text x='302.6' y='175.9' font-size='21' font-weight='650' text-anchor='middle' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>1</text>
-<circle cx='362.4' cy='159.4' r='6.5' fill='#1f2328'/>
-<text x='376.4' y='150.8' font-size='21' font-weight='650' text-anchor='start' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>P</text>
+<path d='M 230 230 L 350.0 230 L 350.0 320.0 Z' fill='#f3f8ff'/>
+<line x1='230.0' y1='230.0' x2='350.0' y2='230.0' stroke='#0969da' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='350.0' y1='230.0' x2='350.0' y2='320.0' stroke='#1a7f37' stroke-width='3.5' stroke-linecap='round'/>
+<text x='290.0' y='217.0' font-size='20' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>?</text>
+<text x='362.0' y='282.0' font-size='20' font-weight='650' text-anchor='start' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>−3/5</text>
+<line x1='230.0' y1='230.0' x2='350.0' y2='320.0' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
+<text x='296.0' y='304.4' font-size='21' font-weight='650' text-anchor='end' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>1</text>
+<circle cx='350.0' cy='320.0' r='6.5' fill='#1f2328'/>
+<text x='364.0' y='343.4' font-size='21' font-weight='650' text-anchor='start' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>P</text>
 </svg>
