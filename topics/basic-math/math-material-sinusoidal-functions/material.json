@@ -1,0 +1,269 @@
+{
+ "slug": "math-material-sinusoidal-functions",
+ "title": "Math Material — Sinusoidal Functions",
+ "course": "Math Material",
+ "unit": "AP Precalculus 3.5",
+ "question": "Read the midline, amplitude, period and frequency of a wave.",
+ "intro": "Read the midline, amplitude, period and frequency of a wave.\n\n- Look at the picture, read the example, then tap **Show working**.\n- **Your turn:** type your answer and press **Check**. Then **See answer** opens the full working.",
+ "questions": [
+  {
+   "title": "Midline: halfway between high and low",
+   "prompt": "- A **sinusoidal** function makes a wave with the shape of the sine graph.\n- The **midline** is the line halfway between the highest and the lowest point.\n\n\\[\n\\begin{aligned}\n\\text{midline} &= \\frac{\\text{highest}+\\text{lowest}}{2}\n\\end{aligned}\n\\]",
+   "figure": "3-5-midline.svg",
+   "figure_alt": "A wave with highest height 5 and lowest height 1. The dashed purple midline runs halfway between them.",
+   "example": "**Example:** the highest point is 5 and the lowest is 1. Find the midline.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{midline} &= \\frac{5+1}{2} \\\\\n&= \\frac{6}{2} \\\\\n&= \\boxed{3}\n\\end{aligned}\n\\]\n\nThe midline is the line \\(y=3\\)."
+   ],
+   "practice": {
+    "intro": "The highest point of the wave is 9 and the lowest is 1. Find the midline.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "y"
+     ]
+    ],
+    "answers": [
+     5.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\ny &= \\frac{9+1}{2} \\\\\n&= \\frac{10}{2} \\\\\n&= \\boxed{5}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-5-turn-midline.svg",
+    "figure_alt": "A wave with highest height 9 and lowest height 1."
+   }
+  },
+  {
+   "title": "Amplitude: from the midline to the top",
+   "prompt": "- The **amplitude** is the distance from the midline up to the highest point.\n- It is half of the distance from low to high.\n\n\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{\\text{highest}-\\text{lowest}}{2}\n\\end{aligned}\n\\]\n\n- For \\(y=\\sin\\theta\\) and \\(y=\\cos\\theta\\) the amplitude is 1.",
+   "figure": "3-5-amplitude.svg",
+   "figure_alt": "A wave with highest height 5 and lowest height 1. A red arrow from the midline up to the highest point is labelled amplitude.",
+   "example": "**Example:** the highest point is 5 and the lowest is 1. Find the amplitude.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{5-1}{2} \\\\\n&= \\frac{4}{2} \\\\\n&= \\boxed{2}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "The highest point of the wave is 14 and the lowest is 2. Find the amplitude.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{amplitude}"
+     ]
+    ],
+    "answers": [
+     6.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{14-2}{2} \\\\\n&= \\frac{12}{2} \\\\\n&= \\boxed{6}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-5-turn-amplitude.svg",
+    "figure_alt": "A wave with highest height 14 and lowest height 2."
+   }
+  },
+  {
+   "title": "Period: the length of one wave",
+   "prompt": "- The **period** is the length of one full wave.\n- Measure from one highest point to the next highest point.\n- For \\(y=\\sin\\theta\\) and \\(y=\\cos\\theta\\) the period is \\(2\\pi\\).",
+   "figure": "3-5-period.svg",
+   "figure_alt": "A wave with highest points at x = 1 and x = 5. An arrow between them is labelled period.",
+   "example": "**Example:** the highest points are at \\(x=1\\) and \\(x=5\\). Find the period.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{period} &= 5-1 \\\\\n&= \\boxed{4}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Two highest points next to each other are at \\(x=2\\) and \\(x=10\\). Find the period.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{period}"
+     ]
+    ],
+    "answers": [
+     8.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{period} &= 10-2 \\\\\n&= \\boxed{8}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-5-turn-period.svg",
+    "figure_alt": "A wave with highest points at x = 2 and x = 10. The arrow between them is marked with a question mark."
+   }
+  },
+  {
+   "title": "Frequency: 1 divided by the period",
+   "prompt": "- The **frequency** tells how many waves fit into 1 unit.\n\n\\[\n\\begin{aligned}\n\\text{frequency} &= \\frac{1}{\\text{period}}\n\\end{aligned}\n\\]\n\n- A long period gives a small frequency.\n- For \\(y=\\sin\\theta\\) the frequency is \\(\\frac{1}{2\\pi}\\).",
+   "figure": "3-5-frequency.svg",
+   "figure_alt": "A wave with highest points at 1 second and 3 seconds. The arrow between them is labelled 2 seconds.",
+   "example": "**Example:** a wave has period 2 seconds. Find its frequency.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{frequency} &= \\boxed{\\frac12}\n\\end{aligned}\n\\]\n\nHalf a wave fits into 1 second."
+   ],
+   "practice": {
+    "intro": "A water wave is highest at 1 second and next at 6 seconds. Find its frequency. Type a fraction or a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{frequency}"
+     ]
+    ],
+    "answers": [
+     0.2
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "First the period.\n\n\\[\n\\begin{aligned}\n\\text{period} &= 6-1 \\\\\n&= 5\n\\end{aligned}\n\\]",
+     "\\[\n\\begin{aligned}\n\\text{frequency} &= \\boxed{\\frac15}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-5-turn-frequency.svg",
+    "figure_alt": "A wave with highest points at 1 second and 6 seconds."
+   }
+  },
+  {
+   "title": "Cosine is sine moved to the left",
+   "prompt": "- The highest point of sine is at 90°. The highest point of cosine is at 0°.\n- So the cosine graph is the sine graph moved 90° to the left.\n\n\\[\n\\begin{aligned}\n\\cos\\theta &= \\sin(\\theta+90^\\circ)\n\\end{aligned}\n\\]\n\n- In the exam: \\(\\cos\\theta=\\sin\\left(\\theta+\\frac{\\pi}{2}\\right)\\).",
+   "figure": "3-5-shift.svg",
+   "figure_alt": "The sine graph and the cosine graph. A red arrow moves the highest point of sine 90 degrees to the left, onto the highest point of cosine.",
+   "example": "**Example:** which angle has a sine equal to \\(\\cos 50^\\circ\\)?",
+   "steps": [
+    "Add 90°.\n\n\\[\n\\begin{aligned}\n50^\\circ+90^\\circ &= 140^\\circ\n\\end{aligned}\n\\]",
+    "So \\(\\cos 50^\\circ\\) is the sine of \\(\\boxed{140^\\circ}\\)."
+   ],
+   "practice": {
+    "intro": "\\(\\cos 20^\\circ\\) is the sine of an angle between 90° and 180°. Which angle?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{angle (degrees)}"
+     ]
+    ],
+    "answers": [
+     110.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "Add 90°.\n\n\\[\n\\begin{aligned}\n20^\\circ+90^\\circ &= \\boxed{110^\\circ}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-5-turn-shift.svg",
+    "figure_alt": "The sine graph and the cosine graph. The height of cosine at 20 degrees is also the height of sine at an angle marked with a question mark."
+   }
+  },
+  {
+   "title": "Sine is an odd function",
+   "prompt": "- Change the sign of the angle: the height of sine changes its sign too.\n\n\\[\n\\begin{aligned}\n\\sin(-\\theta) &= -\\sin\\theta\n\\end{aligned}\n\\]\n\n- A function like this is an **odd function**. Turn its graph by half a turn about (0, 0): it looks the same.",
+   "figure": "3-5-odd.svg",
+   "figure_alt": "The sine graph from minus 180 to 180 degrees. The heights at theta and at minus theta are equally big, one up and one down.",
+   "example": "**Example:** find \\(\\sin(-60^\\circ)\\).",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\sin 60^\\circ &= \\frac{\\sqrt3}{2}\n\\end{aligned}\n\\]",
+    "The sign changes.\n\n\\[\n\\begin{aligned}\n\\sin(-60^\\circ) &= \\boxed{-\\frac{\\sqrt3}{2}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Find \\(\\sin(-30^\\circ)\\). Type a fraction or a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\sin(-30^\\circ)"
+     ]
+    ],
+    "answers": [
+     -0.5
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\sin 30^\\circ &= \\frac12\n\\end{aligned}\n\\]",
+     "Sine is odd, so the sign changes.\n\n\\[\n\\begin{aligned}\n\\sin(-30^\\circ) &= \\boxed{-\\frac12}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-5-turn-odd.svg",
+    "figure_alt": "The sine graph. The height at minus 30 degrees is marked with a question mark."
+   }
+  },
+  {
+   "title": "Cosine is an even function",
+   "prompt": "- Change the sign of the angle: the height of cosine stays the same.\n\n\\[\n\\begin{aligned}\n\\cos(-\\theta) &= \\cos\\theta\n\\end{aligned}\n\\]\n\n- A function like this is an **even function**. The y-axis is a mirror of its graph.",
+   "figure": "3-5-even.svg",
+   "figure_alt": "The cosine graph from minus 180 to 180 degrees. The heights at theta and at minus theta are the same.",
+   "example": "**Example:** find \\(\\cos(-45^\\circ)\\).",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\cos 45^\\circ &= \\frac{\\sqrt2}{2}\n\\end{aligned}\n\\]",
+    "The height stays the same.\n\n\\[\n\\begin{aligned}\n\\cos(-45^\\circ) &= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Find \\(\\cos(-60^\\circ)\\). Type a fraction or a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\cos(-60^\\circ)"
+     ]
+    ],
+    "answers": [
+     0.5
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\cos 60^\\circ &= \\frac12\n\\end{aligned}\n\\]",
+     "Cosine is even, so the height stays the same.\n\n\\[\n\\begin{aligned}\n\\cos(-60^\\circ) &= \\boxed{\\frac12}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-5-turn-even.svg",
+    "figure_alt": "The cosine graph. The height at minus 60 degrees is marked with a question mark."
+   }
+  },
+  {
+   "title": "How the graph bends",
+   "prompt": "- **Concave down**: the graph bends like a hill. A wave does this above its midline.\n- **Concave up**: the graph bends like a bowl. A wave does this below its midline.\n- The bend changes each time the wave crosses its midline.",
+   "figure": "3-5-bend.svg",
+   "figure_alt": "The sine graph. The first half, above the axis, bends like a hill. The second half, below the axis, bends like a bowl.",
+   "example": "**Example:** the cosine graph bends like a hill at the start. Where does the bend change for the first time?",
+   "steps": [
+    "The midline is the axis. The cosine graph crosses it for the first time at \\(\\boxed{90^\\circ}\\)."
+   ],
+   "practice": {
+    "intro": "Where does the sine graph change from a hill to a bowl, between 0° and 360°?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{angle (degrees)}"
+     ]
+    ],
+    "answers": [
+     180.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "The bend changes where the graph crosses its midline, the axis.",
+     "The sine graph comes down through the axis after half a turn: \\(\\boxed{180^\\circ}\\)."
+    ],
+    "figure": "3-5-turn-bend.svg",
+    "figure_alt": "The sine graph from 0 to 360 degrees. The point where it comes down through the axis is marked with a question mark."
+   }
+  }
+ ],
+ "link": [
+  "Quiz 3.5 ›",
+  "../ap-precalculus-3-5-sinusoidal-functions/quiz.html"
+ ]
+}
