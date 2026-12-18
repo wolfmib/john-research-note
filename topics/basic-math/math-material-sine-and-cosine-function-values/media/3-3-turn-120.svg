@@ -12,7 +12,7 @@
 <text x='192.5' y='257.0' font-size='20' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
 <text x='143.0' y='172.0' font-size='20' font-weight='650' text-anchor='end' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
 <path d='M 266 230 A 36 36 0 0 0 212.0 198.8' fill='none' stroke='#8250df' stroke-width='3' marker-end='url(#a8250df)'/>
-<text x='260.0' y='184.7' font-size='19' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>120°</text>
+<text x='246.0' y='184.7' font-size='19' font-weight='650' text-anchor='start' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>120°</text>
 <line x1='230.0' y1='230.0' x2='155.0' y2='100.1' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
 <text x='195.6' y='149.8' font-size='21' font-weight='650' text-anchor='start' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>10</text>
 <circle cx='155.0' cy='100.1' r='6.5' fill='#1f2328'/>

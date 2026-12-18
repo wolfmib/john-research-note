@@ -7,16 +7,17 @@
  "intro": "Use two special triangles to find exact sin and cos values.\n\n- Look at the picture, read the example, then tap **Show working**.\n- **Your turn:** type your answers and press **Check**. Then **See answer** opens the full working.",
  "questions": [
   {
-   "title": "Words first: leg, hypotenuse, coefficient",
-   "prompt": "- The two sides that make the right angle are the **legs**. In the picture they are 3 and 4.\n- The side across from the right angle is the **hypotenuse**. It is always the longest side. Here it is 5.\n- The number in front of a square root is its **coefficient**. In \\(5\\sqrt2\\) the coefficient is 5.\n- \\(5\\sqrt2\\) means \\(5\\times\\sqrt2\\).",
+   "title": "Words first: leg and hypotenuse",
+   "prompt": "- The two sides that make the right angle are the **legs**.\n- The side across from the right angle is the **hypotenuse**. It is always the longest side.",
    "figure": "3-3-words.svg",
-   "figure_alt": "A right triangle. The two sides at the right angle are labelled leg 3 and leg 4. The long side is labelled hypotenuse 5. Below, an arrow points to the 5 in 5 root 2: the coefficient.",
-   "example": "**Example:** the legs are 3 and 4. Show that the hypotenuse is 5.",
+   "figure_alt": "A right triangle. The two sides at the right angle are labelled leg 3 and leg 4. The long side is labelled hypotenuse 5.",
+   "example": "**Example:** name the three sides in the picture.",
    "steps": [
-    "Pythagoras: add the squares of the legs, then take the square root.\n\n\\[\n\\begin{aligned}\nc^2 &= 3^2+4^2 \\\\\n&= 9+16 \\\\\n&= 25 \\\\\nc &= \\sqrt{25} \\\\\n&= \\boxed{5}\n\\end{aligned}\n\\]"
+    "3 and 4 make the right angle: they are the legs.",
+    "5 is across from the right angle: it is the hypotenuse."
    ],
    "practice": {
-    "intro": "The three sides of this triangle are 5, 12 and 13. Which one is the hypotenuse, and which is the shorter leg? Then give the coefficient in \\(7\\sqrt3\\).",
+    "intro": "Which side is the hypotenuse? Type its length.",
     "head": [
      "Question",
      "Answer"
@@ -24,27 +25,49 @@
     "rows": [
      [
       "\\text{hypotenuse}"
-     ],
-     [
-      "\\text{shorter leg}"
-     ],
+     ]
+    ],
+    "answers": [
+     10.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "6 and 8 make the right angle, so they are the legs.",
+     "The side across from the right angle is \\(\\boxed{10}\\). It is also the longest side."
+    ],
+    "figure": "3-3-turn-words.svg",
+    "figure_alt": "A right triangle with the right angle at the bottom left. Its sides are 8 along the bottom, 6 upright and 10 for the long side."
+   }
+  },
+  {
+   "title": "Words first: coefficient",
+   "prompt": "- The number in front of a square root is its **coefficient**.\n- \\(5\\sqrt2\\) means \\(5\\times\\sqrt2\\).",
+   "figure": "3-3-coefficient.svg",
+   "figure_alt": "5 root 2. An arrow points to the 5: the coefficient.",
+   "example": "**Example:** what is the coefficient in \\(5\\sqrt2\\)?",
+   "steps": [
+    "The number in front of \\(\\sqrt2\\) is \\(\\boxed{5}\\)."
+   ],
+   "practice": {
+    "intro": "What is the coefficient in \\(7\\sqrt3\\)?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
      [
       "\\text{coefficient}"
      ]
     ],
     "answers": [
-     13.0,
-     5.0,
      7.0
     ],
     "tolerance": 0.005,
     "solution": [
-     "The hypotenuse is across from the right angle. It is the longest side: \\(\\boxed{13}\\).",
-     "The legs make the right angle. They are 5 and 12. The shorter one is \\(\\boxed{5}\\).",
      "The number in front of \\(\\sqrt3\\) is \\(\\boxed{7}\\)."
     ],
-    "figure": "3-3-turn-words.svg",
-    "figure_alt": "A right triangle with the right angle at the bottom left. Its sides are 12 along the bottom, 5 upright and 13 for the long side."
+    "figure": "3-3-turn-coefficient.svg",
+    "figure_alt": "7 root 3. An arrow with a question mark points to the number in front of the root."
    }
   },
   {
@@ -86,17 +109,16 @@
    }
   },
   {
-   "title": "Go back: from the hypotenuse to the leg",
+   "title": "45°: from the hypotenuse back to the leg",
    "prompt": "- From leg to hypotenuse: \\(\\times\\sqrt2\\).\n- Back from hypotenuse to leg: \\(\\div\\sqrt2\\).",
    "figure": "3-3-arrows.svg",
    "figure_alt": "An arrow from leg to hypotenuse says times root 2. An arrow back says divide by root 2.",
-   "example": "**Example:** a 45° triangle has hypotenuse \\(3\\sqrt2\\). Find the leg. Then do it for hypotenuse 1.",
+   "example": "**Example:** a 45° triangle has hypotenuse \\(3\\sqrt2\\). Find the leg.",
    "steps": [
-    "\\[\n\\begin{aligned}\n\\text{leg} &= 3\\sqrt2\\div\\sqrt2 \\\\\n&= \\boxed{3}\n\\end{aligned}\n\\]",
-    "With hypotenuse 1 there is a root at the bottom. Multiply top and bottom by \\(\\sqrt2\\).\n\n\\[\n\\begin{aligned}\n\\text{leg} &= \\frac{1}{\\sqrt2} \\\\\n&= \\frac{1\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+    "\\[\n\\begin{aligned}\n\\text{leg} &= 3\\sqrt2\\div\\sqrt2 \\\\\n&= \\boxed{3}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "The hypotenuse is \\(8\\sqrt2\\). Find the leg \\(a\\). Then find the leg \\(b\\) of a triangle with hypotenuse 10. Use the **√** button for a square root.",
+    "intro": "The hypotenuse is \\(8\\sqrt2\\). Find the leg \\(a\\).",
     "head": [
      "Question",
      "Answer"
@@ -104,23 +126,49 @@
     "rows": [
      [
       "a"
-     ],
-     [
-      "b"
      ]
     ],
     "answers": [
-     8.0,
+     8.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\na &= 8\\sqrt2\\div\\sqrt2 \\\\\n&= \\boxed{8}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-3-turn-back.svg",
+    "figure_alt": "A right triangle with a 45 degree angle. The hypotenuse is 8 root 2 and one leg is a."
+   }
+  },
+  {
+   "title": "45°: when the hypotenuse is 1",
+   "prompt": "- Divide by \\(\\sqrt2\\) as before.\n- Now a root is at the bottom. Multiply top and bottom by \\(\\sqrt2\\).",
+   "figure": "3-3-45-one.svg",
+   "figure_alt": "A right triangle with two 45 degree angles and hypotenuse 1. Both legs are marked with question marks.",
+   "example": "**Example:** the hypotenuse is 1. Find the leg.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{leg} &= \\frac{1}{\\sqrt2} \\\\\n&= \\frac{1\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "The hypotenuse is 10. Find the leg \\(a\\). Use the **√** button for a square root.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "a"
+     ]
+    ],
+    "answers": [
      7.071067811865
     ],
     "tolerance": 0.005,
     "solution": [
-     "\\[\n\\begin{aligned}\na &= 8\\sqrt2\\div\\sqrt2 \\\\\n&= \\boxed{8}\n\\end{aligned}\n\\]",
-     "Hypotenuse 10:\n\n\\[\n\\begin{aligned}\nb &= \\frac{10}{\\sqrt2} \\\\\n&= \\frac{10\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\frac{10\\sqrt2}{2} \\\\\n&= \\boxed{5\\sqrt2}\n\\end{aligned}\n\\]"
+     "\\[\n\\begin{aligned}\na &= \\frac{10}{\\sqrt2} \\\\\n&= \\frac{10\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\frac{10\\sqrt2}{2} \\\\\n&= \\boxed{5\\sqrt2}\n\\end{aligned}\n\\]"
     ],
     "root": true,
-    "figure": "3-3-turn-back.svg",
-    "figure_alt": "A right triangle with a 45 degree angle. The hypotenuse is 8 root 2 and one leg is a."
+    "figure": "3-3-turn-ten.svg",
+    "figure_alt": "A right triangle with a 45 degree angle. The hypotenuse is 10 and one leg is a."
    }
   },
   {
@@ -173,7 +221,7 @@
     "At 60° the side across is the short leg and the side up is the long leg.\n\n\\[\n\\begin{aligned}\n\\cos 60^\\circ &= \\boxed{\\frac12} \\\\\n\\sin 60^\\circ &= \\boxed{\\frac{\\sqrt3}{2}}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "The hypotenuse is 1 and the angle is 30°. Find \\(\\cos 30^\\circ\\) (across) and \\(\\sin 30^\\circ\\) (up). Then find \\(\\cos 45^\\circ\\). Use the **√** button for a square root.",
+    "intro": "The hypotenuse is 1 and the angle is 30°. Find \\(\\cos 30^\\circ\\) (across) and \\(\\sin 30^\\circ\\) (up). Use the **√** button for a square root.",
     "head": [
      "Question",
      "Answer"
@@ -184,20 +232,15 @@
      ],
      [
       "\\sin 30^\\circ"
-     ],
-     [
-      "\\cos 45^\\circ"
      ]
     ],
     "answers": [
      0.866025403784,
-     0.5,
-     0.707106781187
+     0.5
     ],
     "tolerance": 0.005,
     "solution": [
-     "Across from 30° is the short leg. Here it is the side up, so the side across is the long leg.\n\n\\[\n\\begin{aligned}\n\\cos 30^\\circ &= \\boxed{\\frac{\\sqrt3}{2}} \\\\\n\\sin 30^\\circ &= \\boxed{\\frac12}\n\\end{aligned}\n\\]",
-     "For 45° use the triangle with equal legs and hypotenuse 1.\n\n\\[\n\\begin{aligned}\n\\cos 45^\\circ &= \\frac{1}{\\sqrt2} \\\\\n&= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+     "Across from 30° is the short leg. Here it is the side up, so the side across is the long leg.\n\n\\[\n\\begin{aligned}\n\\cos 30^\\circ &= \\boxed{\\frac{\\sqrt3}{2}} \\\\\n\\sin 30^\\circ &= \\boxed{\\frac12}\n\\end{aligned}\n\\]"
     ],
     "root": true,
     "figure": "3-3-turn-unit.svg",
@@ -216,7 +259,7 @@
     "The line points left and down, so both are minus.\n\n\\[\n\\begin{aligned}\n\\cos 210^\\circ &= \\boxed{-\\frac{\\sqrt3}{2}} \\\\\n\\sin 210^\\circ &= \\boxed{-\\frac12}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "The line is at \\(135^\\circ\\), which is \\(\\frac{3\\pi}{4}\\). Find the reference angle in degrees, then cos and sin. Use the **√** button for a square root.",
+    "intro": "The line is at \\(135^\\circ\\), which is \\(\\frac{3\\pi}{4}\\). Find the reference angle in degrees, cos and sin. Use the **√** button for a square root.",
     "head": [
      "Question",
      "Answer"
@@ -240,7 +283,7 @@
     "tolerance": 0.005,
     "solution": [
      "How far is the line from 180°?\n\n\\[\n\\begin{aligned}\n\\text{reference angle} &= 180^\\circ-135^\\circ \\\\\n&= \\boxed{45^\\circ}\n\\end{aligned}\n\\]",
-     "For 45°, cos and sin are both \\(\\frac{\\sqrt2}{2}\\).",
+     "For 45° with hypotenuse 1 both legs are the same: \\(\\frac{\\sqrt2}{2}\\).",
      "The line points left and up: cos is minus, sin is plus.\n\n\\[\n\\begin{aligned}\n\\cos 135^\\circ &= \\boxed{-\\frac{\\sqrt2}{2}} \\\\\n\\sin 135^\\circ &= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
     ],
     "root": true,

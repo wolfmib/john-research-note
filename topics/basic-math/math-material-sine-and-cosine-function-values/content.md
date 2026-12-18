@@ -15,58 +15,77 @@ Use two special triangles to find exact sin and cos values.
 - Look at the picture, read the example, then tap **Show working**.
 - **Your turn:** type your answers and press **Check**. Then **See answer** opens the full working.
 
-## 1. Words first: leg, hypotenuse, coefficient
+## 1. Words first: leg and hypotenuse
 
-- The two sides that make the right angle are the **legs**. In the picture they are 3 and 4.
-- The side across from the right angle is the **hypotenuse**. It is always the longest side. Here it is 5.
-- The number in front of a square root is its **coefficient**. In $5\sqrt2$ the coefficient is 5.
-- $5\sqrt2$ means $5\times\sqrt2$.
+- The two sides that make the right angle are the **legs**.
+- The side across from the right angle is the **hypotenuse**. It is always the longest side.
 
-![A right triangle. The two sides at the right angle are labelled leg 3 and leg 4. The long side is labelled hypotenuse 5. Below, an arrow points to the 5 in 5 root 2: the coefficient.](media/3-3-words.svg)
+![A right triangle. The two sides at the right angle are labelled leg 3 and leg 4. The long side is labelled hypotenuse 5.](media/3-3-words.svg)
 
-**Example:** the legs are 3 and 4. Show that the hypotenuse is 5.
+**Example:** name the three sides in the picture.
 
 <details>
 <summary><b>Working</b></summary>
 
-Pythagoras: add the squares of the legs, then take the square root.
+3 and 4 make the right angle: they are the legs.
 
-$$
-\begin{aligned}
-c^2 &= 3^2+4^2 \\
-&= 9+16 \\
-&= 25 \\
-c &= \sqrt{25} \\
-&= \boxed{5}
-\end{aligned}
-$$
+5 is across from the right angle: it is the hypotenuse.
 
 </details>
 
 **Your turn**
 
-The three sides of this triangle are 5, 12 and 13. Which one is the hypotenuse, and which is the shorter leg? Then give the coefficient in $7\sqrt3$.
+Which side is the hypotenuse? Type its length.
 
-![A right triangle with the right angle at the bottom left. Its sides are 12 along the bottom, 5 upright and 13 for the long side.](media/3-3-turn-words.svg)
+![A right triangle with the right angle at the bottom left. Its sides are 8 along the bottom, 6 upright and 10 for the long side.](media/3-3-turn-words.svg)
 
 | Question | Answer |
 |---:|---:|
 | $\text{hypotenuse}$ | ? |
-| $\text{shorter leg}$ | ? |
+
+<details>
+<summary><b>Answer</b></summary>
+
+6 and 8 make the right angle, so they are the legs.
+
+The side across from the right angle is $\boxed{10}$. It is also the longest side.
+
+</details>
+
+## 2. Words first: coefficient
+
+- The number in front of a square root is its **coefficient**.
+- $5\sqrt2$ means $5\times\sqrt2$.
+
+![5 root 2. An arrow points to the 5: the coefficient.](media/3-3-coefficient.svg)
+
+**Example:** what is the coefficient in $5\sqrt2$?
+
+<details>
+<summary><b>Working</b></summary>
+
+The number in front of $\sqrt2$ is $\boxed{5}$.
+
+</details>
+
+**Your turn**
+
+What is the coefficient in $7\sqrt3$?
+
+![7 root 3. An arrow with a question mark points to the number in front of the root.](media/3-3-turn-coefficient.svg)
+
+| Question | Answer |
+|---:|---:|
 | $\text{coefficient}$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
 
-The hypotenuse is across from the right angle. It is the longest side: $\boxed{13}$.
-
-The legs make the right angle. They are 5 and 12. The shorter one is $\boxed{5}$.
-
 The number in front of $\sqrt3$ is $\boxed{7}$.
 
 </details>
 
-## 2. The 45° triangle: 1 : 1 : √2
+## 3. The 45° triangle: 1 : 1 : √2
 
 - The angles are 45°, 45° and 90°. It is half of a square.
 - The two legs are **equal**.
@@ -133,14 +152,14 @@ $$
 
 </details>
 
-## 3. Go back: from the hypotenuse to the leg
+## 4. 45°: from the hypotenuse back to the leg
 
 - From leg to hypotenuse: $\times\sqrt2$.
 - Back from hypotenuse to leg: $\div\sqrt2$.
 
 ![An arrow from leg to hypotenuse says times root 2. An arrow back says divide by root 2.](media/3-3-arrows.svg)
 
-**Example:** a 45° triangle has hypotenuse $3\sqrt2$. Find the leg. Then do it for hypotenuse 1.
+**Example:** a 45° triangle has hypotenuse $3\sqrt2$. Find the leg.
 
 <details>
 <summary><b>Working</b></summary>
@@ -152,7 +171,41 @@ $$
 \end{aligned}
 $$
 
-With hypotenuse 1 there is a root at the bottom. Multiply top and bottom by $\sqrt2$.
+</details>
+
+**Your turn**
+
+The hypotenuse is $8\sqrt2$. Find the leg $a$.
+
+![A right triangle with a 45 degree angle. The hypotenuse is 8 root 2 and one leg is a.](media/3-3-turn-back.svg)
+
+| Question | Answer |
+|---:|---:|
+| $a$ | ? |
+
+<details>
+<summary><b>Answer</b></summary>
+
+$$
+\begin{aligned}
+a &= 8\sqrt2\div\sqrt2 \\
+&= \boxed{8}
+\end{aligned}
+$$
+
+</details>
+
+## 5. 45°: when the hypotenuse is 1
+
+- Divide by $\sqrt2$ as before.
+- Now a root is at the bottom. Multiply top and bottom by $\sqrt2$.
+
+![A right triangle with two 45 degree angles and hypotenuse 1. Both legs are marked with question marks.](media/3-3-45-one.svg)
+
+**Example:** the hypotenuse is 1. Find the leg.
+
+<details>
+<summary><b>Working</b></summary>
 
 $$
 \begin{aligned}
@@ -166,30 +219,20 @@ $$
 
 **Your turn**
 
-The hypotenuse is $8\sqrt2$. Find the leg $a$. Then find the leg $b$ of a triangle with hypotenuse 10. Use the **√** button for a square root.
+The hypotenuse is 10. Find the leg $a$. Use the **√** button for a square root.
 
-![A right triangle with a 45 degree angle. The hypotenuse is 8 root 2 and one leg is a.](media/3-3-turn-back.svg)
+![A right triangle with a 45 degree angle. The hypotenuse is 10 and one leg is a.](media/3-3-turn-ten.svg)
 
 | Question | Answer |
 |---:|---:|
 | $a$ | ? |
-| $b$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
 
 $$
 \begin{aligned}
-a &= 8\sqrt2\div\sqrt2 \\
-&= \boxed{8}
-\end{aligned}
-$$
-
-Hypotenuse 10:
-
-$$
-\begin{aligned}
-b &= \frac{10}{\sqrt2} \\
+a &= \frac{10}{\sqrt2} \\
 &= \frac{10\times\sqrt2}{\sqrt2\times\sqrt2} \\
 &= \frac{10\sqrt2}{2} \\
 &= \boxed{5\sqrt2}
@@ -198,7 +241,7 @@ $$
 
 </details>
 
-## 4. The 30°–60° triangle: 1 : √3 : 2
+## 6. The 30°–60° triangle: 1 : √3 : 2
 
 - Cut a triangle with three equal sides of 2 in half.
 - The **short** leg is 1. It is across from 30°.
@@ -268,7 +311,7 @@ $$
 
 </details>
 
-## 5. Hypotenuse 1: cos is across, sin is up
+## 7. Hypotenuse 1: cos is across, sin is up
 
 - The **unit circle** has its centre at (0, 0) and radius 1.
 - Turn by the angle $\theta$ from the right side of the x-axis. The line meets the circle at P.
@@ -305,7 +348,7 @@ $$
 
 **Your turn**
 
-The hypotenuse is 1 and the angle is 30°. Find $\cos 30^\circ$ (across) and $\sin 30^\circ$ (up). Then find $\cos 45^\circ$. Use the **√** button for a square root.
+The hypotenuse is 1 and the angle is 30°. Find $\cos 30^\circ$ (across) and $\sin 30^\circ$ (up). Use the **√** button for a square root.
 
 ![A right triangle with a 30 degree angle and hypotenuse 1. The sides across and up are marked with question marks.](media/3-3-turn-unit.svg)
 
@@ -313,7 +356,6 @@ The hypotenuse is 1 and the angle is 30°. Find $\cos 30^\circ$ (across) and $\s
 |---:|---:|
 | $\cos 30^\circ$ | ? |
 | $\sin 30^\circ$ | ? |
-| $\cos 45^\circ$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
@@ -327,18 +369,9 @@ $$
 \end{aligned}
 $$
 
-For 45° use the triangle with equal legs and hypotenuse 1.
-
-$$
-\begin{aligned}
-\cos 45^\circ &= \frac{1}{\sqrt2} \\
-&= \boxed{\frac{\sqrt2}{2}}
-\end{aligned}
-$$
-
 </details>
 
-## 6. Other quadrants: same triangle, then + or −
+## 8. Other quadrants: same triangle, then + or −
 
 - The x-axis and y-axis cut the page into four **quadrants**: I, II, III and IV.
 - The **reference angle** is the small angle between the line and the x-axis. It is drawn in red.
@@ -376,7 +409,7 @@ $$
 
 **Your turn**
 
-The line is at $135^\circ$, which is $\frac{3\pi}{4}$. Find the reference angle in degrees, then cos and sin. Use the **√** button for a square root.
+The line is at $135^\circ$, which is $\frac{3\pi}{4}$. Find the reference angle in degrees, cos and sin. Use the **√** button for a square root.
 
 ![A circle of radius 1. A line at 135 degrees points left and up. The reference angle is marked with a question mark.](media/3-3-turn-135.svg)
 
@@ -398,7 +431,7 @@ $$
 \end{aligned}
 $$
 
-For 45°, cos and sin are both $\frac{\sqrt2}{2}$.
+For 45° with hypotenuse 1 both legs are the same: $\frac{\sqrt2}{2}$.
 
 The line points left and up: cos is minus, sin is plus.
 
@@ -411,7 +444,7 @@ $$
 
 </details>
 
-## 7. A circle of radius r: multiply by r
+## 9. A circle of radius r: multiply by r
 
 - On the unit circle the point is $(\cos\theta,\sin\theta)$.
 - On a circle of radius $r$ everything is $r$ times as big.

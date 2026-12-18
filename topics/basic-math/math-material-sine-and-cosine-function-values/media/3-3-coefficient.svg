@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 124' width='440' height='124' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='438' height='122' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='a8250df' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#8250df'/></marker></defs>
+<text x='262' y='82' font-size='56' font-weight='700' fill='#1f2328'><tspan fill='#8250df'>5</tspan>√2</text>
+<line x1='204.0' y1='64.0' x2='250.0' y2='64.0' stroke='#8250df' stroke-width='3' stroke-linecap='round' marker-end='url(#a8250df)'/>
+<text x='196.0' y='72.4' font-size='24' font-weight='650' text-anchor='end' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>coefficient</text>
+</svg>
