@@ -390,6 +390,14 @@ td.wrong .pin input { border-color: var(--bad); background: var(--bad-soft); }
 .ptag { display: block; margin-top: 3px; font-size: 13px; font-weight: 650; color: var(--muted); }
 .ptag:empty { display: none; }
 .prow { display: flex; gap: 10px; margin-top: 14px; }
+.practice.root th:nth-child(1) { width: 43%; } .practice.root th:nth-child(2) { width: 57%; }
+.pin input { min-width: 0; }
+.seeans { width: 100%; margin-top: 10px; }
+.seeans:disabled { opacity: .5; }
+.plock { margin: 8px 0 0; text-align: center; font-size: 14px; color: var(--muted); }
+.plock[hidden], .psol[hidden] { display: none; }
+.solstep { margin: 12px 0; }
+.psol { margin-top: 14px; padding: 4px 14px; border-radius: 12px; background: var(--soft); }
 .pscore { min-height: 1.3em; margin: 10px 0 0; text-align: center; font-weight: 650; }
 
 
@@ -615,7 +623,7 @@ a.quiz .m { font-size: 14px; color: var(--muted); }
 <a class="quiz" href="math-material-sine-and-cosine-function-values/material.html" data-slug="math-material-sine-and-cosine-function-values">
         <span class="u">AP Precalculus 3.3</span>
         <span class="t">Sine and Cosine Function Values</span>
-        <span class="m">4 questions<span class="lastscore"></span></span></a>
+        <span class="m">7 questions<span class="lastscore"></span></span></a>
 <a class="quiz" href="math-material-sine-cosine-and-tangent/material.html" data-slug="math-material-sine-cosine-and-tangent">
         <span class="u">AP Precalculus 3.2</span>
         <span class="t">Sine, Cosine, and Tangent</span>

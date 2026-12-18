@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 196' width='440' height='196' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='438' height='194' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<path d='M 340.0 146 L 100.0 146 L 100.0 46 Z' fill='#f3f8ff' stroke='none'/>
+<path d='M 118.0 146 v -18 h -18' fill='none' stroke='#57606a' stroke-width='2'/>
+<line x1='340.0' y1='146.0' x2='100.0' y2='146.0' stroke='#1f2328' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='100.0' y1='146.0' x2='100.0' y2='46.0' stroke='#1f2328' stroke-width='3.5' stroke-linecap='round'/>
+<line x1='340.0' y1='146.0' x2='100.0' y2='46.0' stroke='#1f2328' stroke-width='3.5' stroke-linecap='round'/>
+<text x='220.0' y='177.7' font-size='22' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>12</text>
+<text x='86.0' y='103.7' font-size='22' font-weight='650' text-anchor='end' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>5</text>
+<text x='229.2' y='81.5' font-size='22' font-weight='650' text-anchor='start' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>13</text>
+</svg>

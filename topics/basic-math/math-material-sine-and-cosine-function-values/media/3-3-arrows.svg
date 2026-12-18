@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 222' width='440' height='222' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='438' height='220' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='a1f2328' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#1f2328'/></marker><marker id='a8250df' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#8250df'/></marker></defs>
+<rect x='24' y='78' width='140' height='58' rx='12' fill='#ffffff' stroke='#0969da' stroke-width='3'/>
+<text x='94.0' y='114.7' font-size='22' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>leg</text>
+<rect x='276' y='78' width='140' height='58' rx='12' fill='#ffffff' stroke='#cf222e' stroke-width='3'/>
+<text x='346.0' y='114.7' font-size='22' font-weight='650' text-anchor='middle' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>hypotenuse</text>
+<path d='M 100 70 C 150 20 290 20 338 68' fill='none' stroke='#1f2328' stroke-width='3' marker-end='url(#a1f2328)'/>
+<text x='220.0' y='28.4' font-size='24' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>× √2</text>
+<path d='M 340 144 C 290 194 150 194 102 146' fill='none' stroke='#8250df' stroke-width='3' marker-end='url(#a8250df)'/>
+<text x='220.0' y='204.4' font-size='24' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>÷ √2</text>
+</svg>
