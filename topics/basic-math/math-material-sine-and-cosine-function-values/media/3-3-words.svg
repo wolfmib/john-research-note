@@ -5,7 +5,7 @@
 <line x1='110.0' y1='211.0' x2='330.0' y2='211.0' stroke='#0969da' stroke-width='3.5' stroke-linecap='round'/>
 <line x1='330.0' y1='211.0' x2='330.0' y2='46.0' stroke='#1a7f37' stroke-width='3.5' stroke-linecap='round'/>
 <line x1='110.0' y1='211.0' x2='330.0' y2='46.0' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
-<text x='220.0' y='242.7' font-size='22' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>leg 4</text>
-<text x='344.0' y='136.2' font-size='22' font-weight='650' text-anchor='start' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>leg 3</text>
-<text x='205.6' y='117.0' font-size='22' font-weight='650' text-anchor='end' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>hypotenuse 5</text>
+<text x='220.0' y='242.7' font-size='22' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>leg</text>
+<text x='344.0' y='136.2' font-size='22' font-weight='650' text-anchor='start' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>leg</text>
+<text x='205.6' y='117.0' font-size='22' font-weight='650' text-anchor='end' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>hypotenuse</text>
 </svg>

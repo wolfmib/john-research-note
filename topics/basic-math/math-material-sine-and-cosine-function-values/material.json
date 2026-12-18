@@ -8,23 +8,23 @@
  "questions": [
   {
    "title": "Words first: leg and hypotenuse",
-   "prompt": "- The two sides that make the right angle are the **legs**.\n- The side across from the right angle is the **hypotenuse**. It is always the longest side.",
+   "prompt": "- The two sides that make the right angle are the **legs**.\n- The side across from the right angle is the **hypotenuse**. It is always the longest side.\n- Pythagoras: leg² + leg² = hypotenuse².",
    "figure": "3-3-words.svg",
-   "figure_alt": "A right triangle. The two sides at the right angle are labelled leg 3 and leg 4. The long side is labelled hypotenuse 5.",
-   "example": "**Example:** name the three sides in the picture.",
+   "figure_alt": "A right triangle. The two sides at the right angle are labelled leg. The long side is labelled hypotenuse.",
+   "example": "**Example:** the legs are 3 and 4. Find the hypotenuse \\(c\\).",
    "steps": [
-    "3 and 4 make the right angle: they are the legs.",
-    "5 is across from the right angle: it is the hypotenuse."
+    "\\[\n\\begin{aligned}\nc^2 &= 3^2+4^2 \\\\\n&= 9+16 \\\\\n&= 25\n\\end{aligned}\n\\]",
+    "Take the square root.\n\n\\[\n\\begin{aligned}\nc &= \\sqrt{25} \\\\\n&= \\boxed{5}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "Which side is the hypotenuse? Type its length.",
+    "intro": "The legs are 6 and 8. Find the hypotenuse \\(c\\).",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "\\text{hypotenuse}"
+      "c"
      ]
     ],
     "answers": [
@@ -32,42 +32,43 @@
     ],
     "tolerance": 0.005,
     "solution": [
-     "6 and 8 make the right angle, so they are the legs.",
-     "The side across from the right angle is \\(\\boxed{10}\\). It is also the longest side."
+     "\\[\n\\begin{aligned}\nc^2 &= 6^2+8^2 \\\\\n&= 36+64 \\\\\n&= 100\n\\end{aligned}\n\\]",
+     "Take the square root.\n\n\\[\n\\begin{aligned}\nc &= \\sqrt{100} \\\\\n&= \\boxed{10}\n\\end{aligned}\n\\]"
     ],
     "figure": "3-3-turn-words.svg",
-    "figure_alt": "A right triangle with the right angle at the bottom left. Its sides are 8 along the bottom, 6 upright and 10 for the long side."
+    "figure_alt": "A right triangle with the right angle at the bottom left. The legs are 8 and 6. The hypotenuse is marked with a question mark."
    }
   },
   {
    "title": "Words first: coefficient",
-   "prompt": "- The number in front of a square root is its **coefficient**.\n- \\(5\\sqrt2\\) means \\(5\\times\\sqrt2\\).",
+   "prompt": "- The number in front of a square root is its **coefficient**.\n- \\(5\\sqrt2\\) means \\(5\\times\\sqrt2\\).\n- To multiply by a number, multiply only the coefficient.",
    "figure": "3-3-coefficient.svg",
    "figure_alt": "5 root 2. An arrow points to the 5: the coefficient.",
-   "example": "**Example:** what is the coefficient in \\(5\\sqrt2\\)?",
+   "example": "**Example:** find \\(2\\times5\\sqrt2\\).",
    "steps": [
-    "The number in front of \\(\\sqrt2\\) is \\(\\boxed{5}\\)."
+    "Multiply the coefficient. The root stays.\n\n\\[\n\\begin{aligned}\n2\\times5\\sqrt2 &= \\boxed{10\\sqrt2}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "What is the coefficient in \\(7\\sqrt3\\)?",
+    "intro": "Every side of the triangle is \\(4\\sqrt2\\). Find the distance all the way around. Use the **√** button for a square root.",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "\\text{coefficient}"
+      "\\text{around}"
      ]
     ],
     "answers": [
-     7.0
+     16.970562748477
     ],
     "tolerance": 0.005,
     "solution": [
-     "The number in front of \\(\\sqrt3\\) is \\(\\boxed{7}\\)."
+     "Three equal sides:\n\n\\[\n\\begin{aligned}\n\\text{around} &= 3\\times4\\sqrt2 \\\\\n&= \\boxed{12\\sqrt2}\n\\end{aligned}\n\\]"
     ],
-    "figure": "3-3-turn-coefficient.svg",
-    "figure_alt": "7 root 3. An arrow with a question mark points to the number in front of the root."
+    "root": true,
+    "figure": "3-3-turn-around.svg",
+    "figure_alt": "A triangle with three equal sides. Each side is 4 root 2."
    }
   },
   {
@@ -81,31 +82,26 @@
     "Now the legs are 3, so everything is 3 times as big.\n\n\\[\n\\begin{aligned}\n\\text{hypotenuse} &= 3\\times\\sqrt2 \\\\\n&= \\boxed{3\\sqrt2}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "One leg is 5. Find the other leg \\(a\\) and the hypotenuse \\(b\\). Use the **√** button for a square root.",
+    "intro": "One leg is 5. Find the hypotenuse \\(c\\). Use the **√** button for a square root.",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "a"
-     ],
-     [
-      "b"
+      "c"
      ]
     ],
     "answers": [
-     5.0,
      7.071067811865
     ],
     "tolerance": 0.005,
     "solution": [
-     "The two legs are equal.\n\n\\[\n\\begin{aligned}\na &= \\boxed{5}\n\\end{aligned}\n\\]",
-     "The hypotenuse is the leg times \\(\\sqrt2\\).\n\n\\[\n\\begin{aligned}\nb &= 5\\times\\sqrt2 \\\\\n&= \\boxed{5\\sqrt2}\n\\end{aligned}\n\\]"
+     "The hypotenuse is the leg times \\(\\sqrt2\\).\n\n\\[\n\\begin{aligned}\nc &= 5\\times\\sqrt2 \\\\\n&= \\boxed{5\\sqrt2}\n\\end{aligned}\n\\]"
     ],
     "root": true,
     "figure": "3-3-turn-45.svg",
-    "figure_alt": "A right triangle with a 45 degree angle. One leg is 5, the other leg is a and the hypotenuse is b."
+    "figure_alt": "A right triangle with a 45 degree angle. One leg is 5 and the hypotenuse is marked with a question mark."
    }
   },
   {

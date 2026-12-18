@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 236' width='440' height='236' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='438' height='234' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<path d='M 125 190 L 315 190 L 220.0 25.5 Z' fill='#f3f8ff' stroke='#1f2328' stroke-width='3.5' stroke-linejoin='round'/>
+<text x='220.0' y='221.7' font-size='22' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>4√2</text>
+<text x='156.5' y='107.4' font-size='22' font-weight='650' text-anchor='end' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>4√2</text>
+<text x='283.5' y='107.4' font-size='22' font-weight='650' text-anchor='start' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>4√2</text>
+</svg>

@@ -19,36 +19,63 @@ Use two special triangles to find exact sin and cos values.
 
 - The two sides that make the right angle are the **legs**.
 - The side across from the right angle is the **hypotenuse**. It is always the longest side.
+- Pythagoras: leg² + leg² = hypotenuse².
 
-![A right triangle. The two sides at the right angle are labelled leg 3 and leg 4. The long side is labelled hypotenuse 5.](media/3-3-words.svg)
+![A right triangle. The two sides at the right angle are labelled leg. The long side is labelled hypotenuse.](media/3-3-words.svg)
 
-**Example:** name the three sides in the picture.
+**Example:** the legs are 3 and 4. Find the hypotenuse $c$.
 
 <details>
 <summary><b>Working</b></summary>
 
-3 and 4 make the right angle: they are the legs.
+$$
+\begin{aligned}
+c^2 &= 3^2+4^2 \\
+&= 9+16 \\
+&= 25
+\end{aligned}
+$$
 
-5 is across from the right angle: it is the hypotenuse.
+Take the square root.
+
+$$
+\begin{aligned}
+c &= \sqrt{25} \\
+&= \boxed{5}
+\end{aligned}
+$$
 
 </details>
 
 **Your turn**
 
-Which side is the hypotenuse? Type its length.
+The legs are 6 and 8. Find the hypotenuse $c$.
 
-![A right triangle with the right angle at the bottom left. Its sides are 8 along the bottom, 6 upright and 10 for the long side.](media/3-3-turn-words.svg)
+![A right triangle with the right angle at the bottom left. The legs are 8 and 6. The hypotenuse is marked with a question mark.](media/3-3-turn-words.svg)
 
 | Question | Answer |
 |---:|---:|
-| $\text{hypotenuse}$ | ? |
+| $c$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
 
-6 and 8 make the right angle, so they are the legs.
+$$
+\begin{aligned}
+c^2 &= 6^2+8^2 \\
+&= 36+64 \\
+&= 100
+\end{aligned}
+$$
 
-The side across from the right angle is $\boxed{10}$. It is also the longest side.
+Take the square root.
+
+$$
+\begin{aligned}
+c &= \sqrt{100} \\
+&= \boxed{10}
+\end{aligned}
+$$
 
 </details>
 
@@ -56,32 +83,46 @@ The side across from the right angle is $\boxed{10}$. It is also the longest sid
 
 - The number in front of a square root is its **coefficient**.
 - $5\sqrt2$ means $5\times\sqrt2$.
+- To multiply by a number, multiply only the coefficient.
 
 ![5 root 2. An arrow points to the 5: the coefficient.](media/3-3-coefficient.svg)
 
-**Example:** what is the coefficient in $5\sqrt2$?
+**Example:** find $2\times5\sqrt2$.
 
 <details>
 <summary><b>Working</b></summary>
 
-The number in front of $\sqrt2$ is $\boxed{5}$.
+Multiply the coefficient. The root stays.
+
+$$
+\begin{aligned}
+2\times5\sqrt2 &= \boxed{10\sqrt2}
+\end{aligned}
+$$
 
 </details>
 
 **Your turn**
 
-What is the coefficient in $7\sqrt3$?
+Every side of the triangle is $4\sqrt2$. Find the distance all the way around. Use the **√** button for a square root.
 
-![7 root 3. An arrow with a question mark points to the number in front of the root.](media/3-3-turn-coefficient.svg)
+![A triangle with three equal sides. Each side is 4 root 2.](media/3-3-turn-around.svg)
 
 | Question | Answer |
 |---:|---:|
-| $\text{coefficient}$ | ? |
+| $\text{around}$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
 
-The number in front of $\sqrt3$ is $\boxed{7}$.
+Three equal sides:
+
+$$
+\begin{aligned}
+\text{around} &= 3\times4\sqrt2 \\
+&= \boxed{12\sqrt2}
+\end{aligned}
+$$
 
 </details>
 
@@ -121,31 +162,22 @@ $$
 
 **Your turn**
 
-One leg is 5. Find the other leg $a$ and the hypotenuse $b$. Use the **√** button for a square root.
+One leg is 5. Find the hypotenuse $c$. Use the **√** button for a square root.
 
-![A right triangle with a 45 degree angle. One leg is 5, the other leg is a and the hypotenuse is b.](media/3-3-turn-45.svg)
+![A right triangle with a 45 degree angle. One leg is 5 and the hypotenuse is marked with a question mark.](media/3-3-turn-45.svg)
 
 | Question | Answer |
 |---:|---:|
-| $a$ | ? |
-| $b$ | ? |
+| $c$ | ? |
 
 <details>
 <summary><b>Answer</b></summary>
-
-The two legs are equal.
-
-$$
-\begin{aligned}
-a &= \boxed{5}
-\end{aligned}
-$$
 
 The hypotenuse is the leg times $\sqrt2$.
 
 $$
 \begin{aligned}
-b &= 5\times\sqrt2 \\
+c &= 5\times\sqrt2 \\
 &= \boxed{5\sqrt2}
 \end{aligned}
 $$

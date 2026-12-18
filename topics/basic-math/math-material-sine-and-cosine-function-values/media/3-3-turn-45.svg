@@ -6,7 +6,7 @@
 <line x1='315.0' y1='236.0' x2='315.0' y2='46.0' stroke='#1a7f37' stroke-width='3.5' stroke-linecap='round'/>
 <line x1='125.0' y1='236.0' x2='315.0' y2='46.0' stroke='#cf222e' stroke-width='3.5' stroke-linecap='round'/>
 <text x='220.0' y='267.7' font-size='22' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>5</text>
-<text x='329.0' y='148.7' font-size='22' font-weight='650' text-anchor='start' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>a</text>
-<text x='203.0' y='131.7' font-size='22' font-weight='650' text-anchor='end' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>b</text>
+<text x='329.0' y='148.7' font-size='22' font-weight='650' text-anchor='start' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'></text>
+<text x='203.0' y='131.7' font-size='22' font-weight='650' text-anchor='end' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>c = ?</text>
 <text x='182.3' y='218.6' font-size='18' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>45°</text>
 </svg>
