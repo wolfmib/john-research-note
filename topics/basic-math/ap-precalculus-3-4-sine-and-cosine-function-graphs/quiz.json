@@ -1,0 +1,95 @@
+{
+ "slug": "ap-precalculus-3-4-sine-and-cosine-function-graphs",
+ "title": "AP Precalculus 3.4 — Sine and Cosine Function Graphs",
+ "course": "AP Precalculus",
+ "unit": "3.4",
+ "question": "Draw the sine graph and the cosine graph from the circle.",
+ "intro": "**Words:**\n\n- **unit circle**: the circle with centre (0, 0) and radius 1. The line meets it at P\n- \\(\\sin\\theta\\) is the height of P, \\(\\cos\\theta\\) is how far across P is\n- **oscillate**: go up and down again and again\n\nThe Material page shows each word in a picture.",
+ "questions": [
+  {
+   "title": "Name the graph",
+   "type": "mcq",
+   "prompt": "Which function is drawn?",
+   "figure": "3-4-q1.svg",
+   "figure_alt": "A graph that starts at height 0, goes up, comes back to the axis at pi, goes down and comes back at 2 pi.",
+   "choices": [
+    "\\(y=\\cos\\theta\\)",
+    "\\(y=\\sin\\theta\\)",
+    "\\(y=-\\cos\\theta\\)",
+    "\\(y=-\\sin\\theta\\)"
+   ],
+   "answer": "B",
+   "solution_title": "Look at the start",
+   "solution": "The graph starts at height 0 and goes **up**.\n\nSine starts at 0, because P starts with no height. Then P moves up, so sine goes up: \\(\\boxed{y=\\sin\\theta}\\).\n\n\\(y=-\\sin\\theta\\) also starts at 0, but it goes down first."
+  },
+  {
+   "title": "Height of the sine graph",
+   "type": "mcq",
+   "prompt": "How high is the sine graph at \\(150^\\circ\\), which is \\(\\frac{5\\pi}{6}\\)?",
+   "figure": "3-4-q2.svg",
+   "figure_alt": "The sine graph. A point is marked at 150 degrees; its height is a question mark.",
+   "choices": [
+    "\\(\\frac12\\)",
+    "\\(\\frac{\\sqrt3}{2}\\)",
+    "\\(-\\frac12\\)",
+    "\\(-\\frac{\\sqrt3}{2}\\)"
+   ],
+   "answer": "A",
+   "solution_title": "30° before the end of the hill",
+   "solution": "150° is 30° before 180°, so P is as high as at 30°.\n\n\\[\n\\begin{aligned}\n\\sin 150^\\circ &= \\sin 30^\\circ \\\\\n&= \\boxed{\\frac12}\n\\end{aligned}\n\\]\n\nThe graph is above the axis, so a minus sign is wrong. \\(\\frac{\\sqrt3}{2}\\) is the height at 120°."
+  },
+  {
+   "title": "Height of the cosine graph",
+   "type": "mcq",
+   "prompt": "How high is the cosine graph at \\(240^\\circ\\), which is \\(\\frac{4\\pi}{3}\\)?",
+   "figure": "3-4-q3.svg",
+   "figure_alt": "The cosine graph. A point is marked at 240 degrees, below the axis; its height is a question mark.",
+   "choices": [
+    "\\(\\frac{\\sqrt3}{2}\\)",
+    "\\(\\frac12\\)",
+    "\\(-\\frac{\\sqrt3}{2}\\)",
+    "\\(-\\frac12\\)"
+   ],
+   "answer": "D",
+   "solution_title": "60° past 180°, P on the left",
+   "solution": "\\[\n\\begin{aligned}\n240^\\circ-180^\\circ &= 60^\\circ \\\\\n\\cos 60^\\circ &= \\frac12\n\\end{aligned}\n\\]\n\nP is on the left, so cos is minus.\n\n\\[\n\\begin{aligned}\n\\cos 240^\\circ &= \\boxed{-\\frac12}\n\\end{aligned}\n\\]\n\n\\(-\\frac{\\sqrt3}{2}\\) is the sine of 240°, the height of P."
+  },
+  {
+   "title": "The third crossing",
+   "type": "mcq",
+   "prompt": "The cosine graph crosses the axis for the first time at 90°. Where does it cross the axis for the third time?",
+   "figure": "3-4-q4.svg",
+   "figure_alt": "The cosine graph over one and a half turns. It crosses the axis three times. The first crossing is at 90 degrees, the third is marked with a question mark.",
+   "choices": [
+    "\\(270^\\circ\\)",
+    "\\(360^\\circ\\)",
+    "\\(450^\\circ\\)",
+    "\\(540^\\circ\\)"
+   ],
+   "answer": "C",
+   "solution_title": "One full turn later",
+   "solution": "The first and the third crossing both go down. Between them lies one full turn.\n\n\\[\n\\begin{aligned}\n90^\\circ+360^\\circ &= \\boxed{450^\\circ}\n\\end{aligned}\n\\]\n\n270° is the second crossing, where the graph goes up."
+  },
+  {
+   "title": "Two angles, one height",
+   "type": "mcq",
+   "prompt": "Which angle has the same sine as \\(70^\\circ\\)?",
+   "figure": "3-4-q5.svg",
+   "figure_alt": "The sine graph with two points at the same height. One is at 70 degrees, the other is marked with a question mark.",
+   "choices": [
+    "\\(160^\\circ\\)",
+    "\\(110^\\circ\\)",
+    "\\(250^\\circ\\)",
+    "\\(290^\\circ\\)"
+   ],
+   "answer": "B",
+   "solution_title": "Equally far from 90°",
+   "solution": "\\[\n\\begin{aligned}\n90^\\circ-70^\\circ &= 20^\\circ \\\\\n90^\\circ+20^\\circ &= \\boxed{110^\\circ}\n\\end{aligned}\n\\]\n\nAt 250° and 290° the graph is below the axis. 160° goes with 20°."
+  }
+ ],
+ "link": [
+  "Material 3.4 ›",
+  "../math-material-sine-and-cosine-function-graphs/material.html"
+ ],
+ "send_to": "John"
+}

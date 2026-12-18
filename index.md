@@ -204,6 +204,7 @@ Practice quizzes and worked math material by course and topic.
 | [Malta Year 8 Math Chapter 5 — Decimals Practice](topics/basic-math/malta-year-8-math-chapter-5-decimals-practice/content.md) | 10 questions, each with a picture: times and divide by 10, 100, 1000; add, subtract, multiply and divide decimals; fractions as decimals. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-chapter-5-decimals-practice/quiz.html) |
 | [Malta Year 8 Math — Current Status](topics/basic-math/malta-year-8-math-current-status/content.md) | Which chapters are done, started or not yet, with the pages for each chapter. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/malta-year-8-math-current-status/material.html) |
 | [Math Material — Sine and Cosine Function Graphs](topics/basic-math/math-material-sine-and-cosine-function-graphs/content.md) | Draw the sine graph and the cosine graph from the circle. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sine-and-cosine-function-graphs/material.html) |
+| [AP Precalculus 3.4 — Sine and Cosine Function Graphs](topics/basic-math/ap-precalculus-3-4-sine-and-cosine-function-graphs/content.md) | Draw the sine graph and the cosine graph from the circle. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-4-sine-and-cosine-function-graphs/quiz.html) |
 
 ## Animations
 
