@@ -1,0 +1,174 @@
+{
+ "slug": "math-material-sine-and-cosine-function-graphs",
+ "title": "Math Material — Sine and Cosine Function Graphs",
+ "course": "Math Material",
+ "unit": "AP Precalculus 3.4",
+ "question": "Draw the sine graph and the cosine graph from the circle.",
+ "intro": "Draw the sine graph and the cosine graph from the circle.\n\n- Look at the picture, read the example, then tap **Show working**.\n- **Your turn:** type your answer and press **Check**. Then **See answer** opens the full working.",
+ "questions": [
+  {
+   "title": "The height of P draws the sine graph",
+   "prompt": "- The **unit circle** has centre (0, 0) and radius 1. The line turns and meets it at P.\n- The height of P is \\(\\sin\\theta\\).\n- Write this height above each angle. The heights draw the graph of \\(y=\\sin\\theta\\).",
+   "figure": "3-4-unroll.svg",
+   "figure_alt": "On the left a circle of radius 1 with the line at 60 degrees. On the right the sine graph. A dashed line shows that the height of P equals the height of the graph at 60 degrees.",
+   "example": "**Example:** how high is the sine graph at 60°?",
+   "steps": [
+    "Look at the triangle under the line. Its angles are 30°, 60° and 90°, and its long side is 1.\n\n\\[\n\\begin{aligned}\n\\sin 60^\\circ &= \\boxed{\\frac{\\sqrt3}{2}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "How high is the sine graph at 30°, which is \\(\\frac{\\pi}{6}\\)? Type a fraction or a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{height}"
+     ]
+    ],
+    "answers": [
+     0.5
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "The height of the graph is the height of P.\n\n\\[\n\\begin{aligned}\n\\sin 30^\\circ &= \\boxed{\\frac12}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-4-turn-30.svg",
+    "figure_alt": "The sine graph from 0 to 360 degrees. A point is marked at 30 degrees; its height is a question mark."
+   }
+  },
+  {
+   "title": "Five points draw the sine graph",
+   "prompt": "- Start at 0, go up to 1, back to 0, down to −1, back to 0.\n- This takes one full turn: 360°, or \\(2\\pi\\).\n- After a full turn the same piece comes again.",
+   "figure": "3-4-five-sine.svg",
+   "figure_alt": "The sine graph from 0 to 360 degrees with five points: 0 at 0 degrees, 1 at 90, 0 at 180, minus 1 at 270, 0 at 360.",
+   "example": "**Example:** where is the second lowest point of the sine graph?",
+   "steps": [
+    "The first lowest point is at 270°. Go on by one full turn.\n\n\\[\n\\begin{aligned}\n270^\\circ+360^\\circ &= \\boxed{630^\\circ}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "The first highest point of the sine graph is at 90°. Find the angle of the second highest point.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{angle (degrees)}"
+     ]
+    ],
+    "answers": [
+     450.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "One full turn later the same height comes again.\n\n\\[\n\\begin{aligned}\n90^\\circ+360^\\circ &= \\boxed{450^\\circ}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-4-turn-second-high.svg",
+    "figure_alt": "The sine graph over one and a half turns. The first highest point is at 90 degrees. The second one is marked with a question mark."
+   }
+  },
+  {
+   "title": "The distance across draws the cosine graph",
+   "prompt": "- \\(\\cos\\theta\\) is how far **across** P is.\n- At 0° P is on the right, 1 across. So the cosine graph starts at its highest point.\n- When P is on the left, cos is minus and the graph is below the axis.",
+   "figure": "3-4-cosine.svg",
+   "figure_alt": "The cosine graph from 0 to 360 degrees: 1 at 0 degrees, 0 at 90, minus 1 at 180, 0 at 270, 1 at 360.",
+   "example": "**Example:** how high is the cosine graph at 60°?",
+   "steps": [
+    "In the triangle with angles 30°, 60° and 90° and long side 1, the side across is the short one.\n\n\\[\n\\begin{aligned}\n\\cos 60^\\circ &= \\boxed{\\frac12}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "How high is the cosine graph at 120°, which is \\(\\frac{2\\pi}{3}\\)? Type a fraction or a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{height}"
+     ]
+    ],
+    "answers": [
+     -0.5
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "The line at 120° is 60° away from the left side of the x-axis.\n\n\\[\n\\begin{aligned}\n\\cos 60^\\circ &= \\frac12\n\\end{aligned}\n\\]",
+     "P is on the left, so cos is minus.\n\n\\[\n\\begin{aligned}\n\\cos 120^\\circ &= \\boxed{-\\frac12}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-4-turn-120.svg",
+    "figure_alt": "The cosine graph from 0 to 360 degrees. A point is marked at 120 degrees, below the axis; its height is a question mark."
+   }
+  },
+  {
+   "title": "Up and down between −1 and 1",
+   "prompt": "- Both graphs go up and down again and again. They **oscillate** between −1 and 1.\n- They take every height in between.\n- The angle can be any number: you may turn as far as you like, forwards or backwards.",
+   "figure": "3-4-both.svg",
+   "figure_alt": "The sine graph and the cosine graph together, going up and down between minus 1 and 1.",
+   "example": "**Example:** how many times does the sine graph reach its lowest point from 0 to \\(4\\pi\\)?",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{full turns} &= 4\\pi\\div2\\pi \\\\\n&= 2\n\\end{aligned}\n\\]",
+    "There is one lowest point in each full turn, so \\(\\boxed{2}\\) times."
+   ],
+   "practice": {
+    "intro": "How many highest points does the sine graph have from 0 to \\(6\\pi\\)? The picture shows the first full turn.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{highest points}"
+     ]
+    ],
+    "answers": [
+     3.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{full turns} &= 6\\pi\\div2\\pi \\\\\n&= 3\n\\end{aligned}\n\\]",
+     "There is one highest point in each full turn, so the answer is \\(\\boxed{3}\\)."
+    ],
+    "figure": "3-4-turn-count.svg",
+    "figure_alt": "An axis from 0 to 6 pi. Only the first wave of the sine graph is drawn, with its highest point marked."
+   }
+  },
+  {
+   "title": "The same height twice",
+   "prompt": "- The hill of the sine graph is the same on both sides of 90°.\n- So two angles between 0° and 180° have the same height.\n- They are equally far from 90°.",
+   "figure": "3-4-same-height.svg",
+   "figure_alt": "The sine graph. The points at 20 and 160 degrees have the same height, on both sides of 90 degrees.",
+   "example": "**Example:** which other angle has the same sine as 20°?",
+   "steps": [
+    "20° is 70° before the top.\n\n\\[\n\\begin{aligned}\n90^\\circ-20^\\circ &= 70^\\circ\n\\end{aligned}\n\\]",
+    "Go 70° past the top.\n\n\\[\n\\begin{aligned}\n90^\\circ+70^\\circ &= \\boxed{160^\\circ}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Which other angle between 0° and 180° has the same sine as 50°?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{angle (degrees)}"
+     ]
+    ],
+    "answers": [
+     130.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "How far is 50° before the top?\n\n\\[\n\\begin{aligned}\n90^\\circ-50^\\circ &= 40^\\circ\n\\end{aligned}\n\\]",
+     "Go just as far past the top.\n\n\\[\n\\begin{aligned}\n90^\\circ+40^\\circ &= \\boxed{130^\\circ}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-4-turn-same.svg",
+    "figure_alt": "The sine graph with two points at the same height. One is at 50 degrees, the other is marked with a question mark."
+   }
+  }
+ ],
+ "link": [
+  "Quiz 3.4 ›",
+  "../ap-precalculus-3-4-sine-and-cosine-function-graphs/quiz.html"
+ ]
+}
