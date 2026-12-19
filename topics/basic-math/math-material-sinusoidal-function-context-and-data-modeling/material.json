@@ -1,0 +1,231 @@
+{
+ "slug": "math-material-sinusoidal-function-context-and-data-modeling",
+ "title": "Math Material — Sinusoidal Function Context and Data Modeling",
+ "course": "Math Material",
+ "unit": "AP Precalculus 3.7",
+ "question": "Construct and use sinusoidal models of periodic contexts.",
+ "intro": "Construct and use sinusoidal models of periodic contexts.\n\n- Read the graph and example, then tap **Show working**.\n- **Your turn:** enter one answer and press **Check**. Then **See answer** opens the full working.",
+ "questions": [
+  {
+   "title": "Words first: read the wave",
+   "prompt": "- A **sinusoidal** function models a repeating rise and fall.\n- The **midline** is the average of the highest and lowest outputs.\n- The **amplitude** is half their difference.\n- A **contextual domain** keeps only input values that make sense in the situation.",
+   "figure": "3-7-words.svg",
+   "figure_alt": "A contextual wave with high and low outputs, a midline, and a shaded valid input interval.",
+   "example": "**Example:** the highest output is 16 and the lowest is 4. Find the midline.",
+   "steps": [
+    "\\[\n\\begin{aligned}\nd &= \\frac{16+4}{2} \\\\\n&= \\boxed{10}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A periodic quantity has highest output 20 and lowest output 6. Find its amplitude.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{amplitude}"
+     ]
+    ],
+    "answers": [
+     7.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{20-6}{2} \\\\\n&= \\frac{14}{2} \\\\\n&= \\boxed{7}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-7-turn-words.svg",
+    "figure_alt": "A contextual wave with highest output 20 and lowest output 6. Its amplitude is marked with a question mark."
+   }
+  },
+  {
+   "title": "Period and frequency from repeats",
+   "prompt": "- The **period** is the input distance between consecutive highest points or consecutive lowest points.\n- The **frequency** is \\(1/\\text{period}\\): the number of cycles per input unit.",
+   "figure": "3-7-period.svg",
+   "figure_alt": "A contextual wave with consecutive highest points at t equals 1 and t equals 5.",
+   "example": "**Example:** consecutive highest points are at \\(t=1\\) and \\(t=5\\). Find the frequency.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{period} &= 5-1 \\\\\n&= 4 \\\\\n\\text{frequency} &= \\frac14\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Consecutive lowest points occur at \\(t=2\\) and \\(t=12\\). Find the frequency. Type a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{frequency}"
+     ]
+    ],
+    "answers": [
+     0.1
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{period} &= 12-2 \\\\\n&= 10 \\\\\n\\text{frequency} &= \\frac{1}{10} \\\\\n&= \\boxed{0.1}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-7-turn-period.svg",
+    "figure_alt": "A contextual wave with consecutive lowest points at t equals 2 and t equals 12. The frequency is marked with a question mark."
+   }
+  },
+  {
+   "title": "Choose sine or cosine from the start",
+   "prompt": "- Cosine is convenient when the model starts at a highest or lowest point.\n- Sine is convenient when it starts on the midline.\n- A lowest-point cosine model uses a negative amplitude.",
+   "figure": "3-7-start.svg",
+   "figure_alt": "Four small wave starts: highest, lowest, midline rising and midline falling.",
+   "example": "**Example:** a wave ranges from 4 to 14 and starts at its lowest point. Find \\(a\\) in \\(d+a\\cos(bt)\\).",
+   "steps": [
+    "\\[\n\\begin{aligned}\n|a| &= \\frac{14-4}{2} \\\\\n&= 5 \\\\\na &= \\boxed{-5}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A model ranges from 8 to 20 and starts at its lowest point. Find \\(a\\) in \\(d+a\\cos(bt)\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "a"
+     ]
+    ],
+    "answers": [
+     -6.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n|a| &= \\frac{20-8}{2} \\\\\n&= 6 \\\\\na &= \\boxed{-6}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-7-turn-start.svg",
+    "figure_alt": "A wave starts at its lowest output 8 and rises toward 20. The cosine amplitude a is marked with a question mark."
+   }
+  },
+  {
+   "title": "Construct a model from context",
+   "prompt": "Use the outputs and the timing in this order:\n\n- midline \\(d=(\\text{high}+\\text{low})/2\\)\n- amplitude \\(|a|=(\\text{high}-\\text{low})/2\\)\n- \\(b=2\\pi/\\text{period}\\)\n- choose the wave and its starting point",
+   "figure": "3-7-model.svg",
+   "figure_alt": "A Ferris-wheel height graph from a lowest point through a highest point and back.",
+   "example": "**Example:** a cycle has period 12. Find the positive value of \\(b\\), to two decimal places.",
+   "steps": [
+    "\\[\n\\begin{aligned}\nb &= \\frac{2\\pi}{12} \\\\\n&= \\frac{\\pi}{6} \\\\\n&\\approx \\boxed{0.52}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A cycle has period 10. Find the positive value of \\(b\\), to two decimal places. Type a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "b"
+     ]
+    ],
+    "answers": [
+     0.63
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\nb &= \\frac{2\\pi}{10} \\\\\n&= \\frac{\\pi}{5} \\\\\n&\\approx \\boxed{0.63}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-7-turn-model.svg",
+    "figure_alt": "A repeating contextual wave with one full period marked as 10 input units and b marked with a question mark."
+   }
+  },
+  {
+   "title": "Predict an output inside the domain",
+   "prompt": "- Substitute the input into the model.\n- Check that the input lies in the contextual domain.\n- State the output with its unit.",
+   "figure": "3-7-predict.svg",
+   "figure_alt": "A height model over one cycle with t equals 3 marked and its output shown as a question mark.",
+   "example": "**Example:** for \\(H(t)=15+5\\cos(\\pi(t-3)/6)\\), find \\(H(3)\\).",
+   "steps": [
+    "\\[\n\\begin{aligned}\nH(3) &= 15+5\\cos 0 \\\\\n&= 15+5 \\\\\n&= \\boxed{20}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "For \\(H(t)=18+6\\sin(\\pi(t-4)/12)\\), find \\(H(6)\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "H(6)"
+     ]
+    ],
+    "answers": [
+     21.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\nH(6) &= 18+6\\sin\\left(\\frac{\\pi(6-4)}{12}\\right) \\\\\n&= 18+6\\sin\\left(\\frac{\\pi}{6}\\right) \\\\\n&= 18+3 \\\\\n&= \\boxed{21}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-7-turn-predict.svg",
+    "figure_alt": "A daily temperature wave with t equals 6 marked and its temperature shown as a question mark."
+   }
+  },
+  {
+   "title": "Find an input inside the domain",
+   "prompt": "- Set the model equal to the required output.\n- Solve for every input in the contextual domain.\n- A repeating equation may have more than one valid input.",
+   "figure": "3-7-input.svg",
+   "figure_alt": "A Ferris-wheel graph crossing its midline twice in one cycle.",
+   "example": "**Example:** for \\(h(t)=22-20\\cos(\\pi t/4)\\), find the first time after \\(t=0\\) when \\(h=22\\).",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\cos\\left(\\frac{\\pi t}{4}\\right) &= 0 \\\\\n\\frac{\\pi t}{4} &= \\frac{\\pi}{2} \\\\\nt &= \\boxed{2}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "For \\(h(t)=10-4\\cos(\\pi t/6)\\), find the first positive time when \\(h=10\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "t"
+     ]
+    ],
+    "answers": [
+     3.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\cos\\left(\\frac{\\pi t}{6}\\right) &= 0 \\\\\n\\frac{\\pi t}{6} &= \\frac{\\pi}{2} \\\\\nt &= \\boxed{3}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-7-turn-input.svg",
+    "figure_alt": "A contextual wave crosses its midline for the first time at an unknown positive t."
+   }
+  },
+  {
+   "title": "Regression and contextual domain",
+   "prompt": "- A **sinusoidal regression** estimates a wave from data.\n- Check that the period and output range make sense.\n- Use the model only on its stated contextual domain unless the context supports extrapolation.",
+   "figure": "3-7-regression.svg",
+   "figure_alt": "Data points scattered close to a sinusoidal regression curve over a contextual domain.",
+   "example": "**Example:** a model has period 8 and domain \\(0\\leq t\\leq24\\). How many complete cycles fit in the domain?",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{cycles} &= \\frac{24}{8} \\\\\n&= \\boxed{3}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A model has period 6 and domain \\(0\\leq t\\leq24\\). How many complete cycles fit in the domain?",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{cycles}"
+     ]
+    ],
+    "answers": [
+     4.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{cycles} &= \\frac{24}{6} \\\\\n&= \\boxed{4}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-7-turn-regression.svg",
+    "figure_alt": "A regression wave over a domain of 24 input units. Its period is 6 and the number of complete cycles is marked with a question mark."
+   }
+  }
+ ],
+ "link": [
+  "Quiz 3.7 ›",
+  "../ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/quiz.html"
+ ]
+}

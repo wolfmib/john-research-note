@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Basic Math">
+<meta name="description" content="Math Material: Sinusoidal Function Context and Data Modeling — 7 worked questions">
+<title>Math Material — Sinusoidal Function Context and Data Modeling</title>
+<link rel="stylesheet" href="../assets/katex/katex.min.css">
+<style>
+:root {
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --ink: #161a23;
+  --muted: #5b6375;
+  --line: #dde2ec;
+  --soft: #eef1f7;
+  --accent: #2f5bea;
+  --accent-ink: #ffffff;
+  --accent-soft: #e7edfd;
+  --ok: #1d7f47;
+  --ok-soft: #e4f4eb;
+  --bad: #c3303b;
+  --bad-soft: #fcebed;
+  --shadow: 0 1px 2px rgba(20, 28, 45, .05), 0 6px 18px rgba(20, 28, 45, .06);
+  --radius: 16px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1117;
+    --card: #171b23;
+    --ink: #e7eaf1;
+    --muted: #9ba3b4;
+    --line: #2a303b;
+    --soft: #1f242e;
+    --accent: #7c98ff;
+    --accent-ink: #0b0e14;
+    --accent-soft: #1c2542;
+    --ok: #52c98f;
+    --ok-soft: #12291f;
+    --bad: #ff7d87;
+    --bad-soft: #341a1f;
+    --shadow: none;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); }
+button { font: inherit; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: calc(12px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right))
+           calc(112px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+}
+
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px 18px;
+  margin-top: 12px;
+}
+.card > :last-child { margin-bottom: 0; }
+.eyebrow {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+h1 { font-size: 26px; line-height: 1.2; letter-spacing: -.01em; margin: 6px 0 8px; }
+.meta { color: var(--muted); margin: 0 0 18px; }
+.foot { text-align: center; margin: 22px 0 0; font-size: 15px; color: var(--muted); }
+
+
+.field label { display: block; font-size: 14px; font-weight: 650; color: var(--muted); margin-bottom: 6px; }
+.field input, .numeric input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--ink);
+  font: 500 18px/1.3 inherit;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.numeric input { font-size: 22px; font-weight: 650; }
+.field input:focus, .numeric input:focus { outline: none; border-color: var(--accent); }
+.modes { display: grid; gap: 10px; margin-top: 16px; }
+.btn.mode { display: block; width: 100%; min-height: 64px; padding: 12px 16px; text-align: left; }
+.btn.mode strong { display: block; font-size: 18px; }
+.btn.mode span { display: block; font-size: 14px; font-weight: 500; opacity: .85; margin-top: 2px; }
+.last { margin: 16px 0 0; font-size: 15px; color: var(--muted); }
+
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  margin: calc(-12px - env(safe-area-inset-top)) -16px 0;
+  padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.topbar .row { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--muted); }
+.quit {
+  flex: none;
+  width: 36px; height: 36px;
+  margin-left: -6px;
+  border: 0; border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 20px; line-height: 1;
+  cursor: pointer;
+}
+.count { font-weight: 650; color: var(--ink); font-variant-numeric: tabular-nums; }
+.pill {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+}
+.timer { margin-left: auto; font-variant-numeric: tabular-nums; }
+.bar { height: 6px; margin-top: 8px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; border-radius: inherit; background: var(--accent); transition: width .25s ease; }
+.dots { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.dot {
+  min-width: 36px; height: 36px;
+  border: 1px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--muted);
+  font-size: 15px; font-weight: 650; font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.dot.answered { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
+.dot.current { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+
+.qtitle { display: flex; align-items: flex-start; gap: 10px; margin: 0 0 14px; font-size: 19px; line-height: 1.3; }
+.qnum {
+  flex: none;
+  display: inline-grid; place-items: center;
+  min-width: 28px; height: 28px; padding: 0 5px; box-sizing: border-box;
+  border-radius: 8px;
+  background: var(--accent); color: var(--accent-ink);
+  font-size: 15px;
+}
+.prose p { margin: 0 0 12px; }
+.prose p:last-child { margin-bottom: 0; }
+.prose li:has(.mfrac) + li, .prose li + li:has(.mfrac) { margin-top: 10px; }   
+.prose strong { font-weight: 700; }
+.tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 4px 0 14px; }
+.prose table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.prose th, .prose td { border: 1px solid var(--line); padding: 8px 16px; }
+.prose th { background: var(--soft); font-weight: 650; }
+.katex { font-size: 1.08em; }
+.katex-display, .katex-block { margin: 10px 0; padding: 2px 0; overflow-x: auto; overflow-y: hidden; }
+.katex-block .katex-display { margin: 0; }
+
+.choices > *, .review > li, .modes > *, .quizlist > *, .stack > * { min-width: 0; }
+.prose { min-width: 0; }
+.m-stack { display: none; }
+.mw.stacked .m-wide { display: none; }
+.mw.stacked .m-stack { display: block; }
+
+.choices { display: grid; gap: 10px; margin-top: 18px; }
+.choice {
+  display: flex; align-items: flex-start; gap: 12px;
+  width: 100%; min-height: 54px;
+  padding: 12px 14px;
+  border: 1.5px solid var(--line); border-radius: 14px;
+  background: var(--card); color: var(--ink);
+  text-align: left; line-height: 1.45;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+.choice:disabled { cursor: default; opacity: 1; color: var(--ink); }
+.choice:focus-visible, .btn:focus-visible, .dot:focus-visible, .quit:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--accent); outline-offset: 2px;
+}
+.letter {
+  flex: none;
+  display: grid; place-items: center;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: var(--soft); color: var(--muted);
+  font-size: 15px; font-weight: 750;
+}
+.ctext { padding-top: 3px; min-width: 0; }
+.choice[aria-checked="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.choice[aria-checked="true"] .letter { background: var(--accent); color: var(--accent-ink); }
+.choice.correct { border-color: var(--ok); background: var(--ok-soft); }
+.choice.correct .letter { background: var(--ok); color: var(--card); }
+.choice.wrong { border-color: var(--bad); background: var(--bad-soft); }
+.choice.wrong .letter { background: var(--bad); color: var(--card); }
+.crow { display: block; }
+.crow + .crow { margin-top: 2px; }
+.ck { color: var(--muted); font-size: 14px; font-weight: 600; margin-right: 4px; }
+.intro { margin: 0 0 18px; padding: 14px; border-radius: 14px; background: var(--soft); font-size: 16px; }
+.stitle { font-weight: 700; }
+.numeric { margin-top: 18px; }
+.numeric.correct input { border-color: var(--ok); background: var(--ok-soft); }
+.numeric.wrong input { border-color: var(--bad); background: var(--bad-soft); }
+.numeric input:disabled { opacity: 1; color: var(--ink); -webkit-text-fill-color: var(--ink); }
+.numrow { display: flex; gap: 8px; }
+.numrow input { flex: 1; min-width: 0; }
+.sign { flex: none; width: 56px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--soft); color: var(--ink); font: 650 24px/1 inherit; }
+.sign:disabled { opacity: .5; }
+.fracbox { flex: none; width: 140px; display: flex; flex-direction: column; }
+.fracbox input { text-align: center; padding: 8px 10px; }
+.fracbar { display: block; height: 3px; margin: 7px 4px; border-radius: 2px; background: var(--ink); }
+.frachint { margin: 8px 0 0; font-size: 14px; color: var(--muted); }
+
+#fb { scroll-margin-top: 110px; scroll-margin-bottom: 110px; }
+.feedback { margin-top: 18px; padding: 14px; border-radius: 14px; }
+.feedback.ok { background: var(--ok-soft); }
+.feedback.bad { background: var(--bad-soft); }
+.verdict { margin: 0; font-weight: 750; }
+.feedback.ok .verdict { color: var(--ok); }
+.feedback.bad .verdict { color: var(--bad); }
+.solution { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.notice { margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--bad-soft); font-size: 15px; }
+
+
+.speed-badge { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 12px 0 4px; padding: 10px 14px; border-radius: 12px; background: var(--soft); font-weight: 700; }
+.speed-badge .stime { font-size: 28px; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.speed-badge .srank { font-size: 16px; }
+.sp-expert .srank { color: var(--ok); }
+.sp-mhigh .srank { color: #0969da; }
+.sp-mid .srank { color: #bf8700; }
+.sp-mlow .srank { color: #cf5300; }
+.sp-npract .srank { color: var(--bad); }
+@media (prefers-color-scheme: dark) {
+  .sp-mhigh .srank { color: #79b8ff; }
+  .sp-mid .srank { color: #f0c239; }
+  .sp-mlow .srank { color: #ff9b5e; }
+}
+
+
+.actions {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 6;
+  padding: 10px calc(16px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+.actions .inner { display: flex; gap: 10px; max-width: 640px; margin: 0 auto; }
+.btn {
+  flex: 1;
+  min-height: 52px;
+  padding: 0 18px;
+  border: 1px solid transparent; border-radius: 14px;
+  font-size: 17px; font-weight: 650;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.btn.secondary { background: var(--soft); border-color: var(--line); color: var(--ink); }
+.btn.ghost { background: transparent; color: var(--accent); }
+.btn.narrow { flex: 0 0 auto; }
+.btn:disabled { opacity: .4; cursor: default; }
+
+
+.score { margin: 8px 0 2px; font-size: 64px; font-weight: 800; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.score small { font-size: 28px; font-weight: 700; color: var(--muted); }
+.review { display: grid; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+.review details { border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.review summary {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 50px; padding: 10px 14px;
+  list-style: none; cursor: pointer;
+}
+.review summary::-webkit-details-marker { display: none; }
+.rq { min-width: 0; }
+.chev { flex: none; margin-left: auto; color: var(--muted); transition: transform .2s ease; }
+.review details[open] .chev { transform: rotate(90deg); }
+.review .body { padding: 0 14px 14px; }
+.ya { margin: 0 0 10px; font-size: 15px; color: var(--muted); }
+.mark {
+  flex: none;
+  display: grid; place-items: center;
+  width: 26px; height: 26px;
+  border-radius: 50%;
+  color: var(--card); font-size: 14px; font-weight: 800;
+}
+.mark.ok { background: var(--ok); }
+.mark.bad { background: var(--bad); }
+.mark.skip { background: var(--muted); }
+
+.picklist { list-style: none; margin: 16px 0 0; padding: 0; display: grid; gap: 8px; }
+.picklist > li { min-width: 0; }
+.picklist > li.phead { margin: 10px 0 -2px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.picklist > li.phead:first-child { margin-top: 0; }
+.pickq {
+  display: flex; align-items: center; gap: 12px;
+  width: 100%; min-height: 52px;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line); border-radius: 14px;
+  background: var(--card); color: var(--ink);
+  font: inherit; font-size: 15px; line-height: 1.35; text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.pickq .ptitle { flex: 1; min-width: 0; }
+.pickq .pmeta { display: block; margin-top: 2px; font-size: 13px; color: var(--muted); }
+.more { margin: 14px 0 0; }
+.morelink {
+  display: inline-block; padding: 10px 14px;
+  border: 1.5px solid var(--accent); border-radius: 12px;
+  color: var(--accent); font-weight: 700; text-decoration: none;
+}
+.pickq.ok { border-color: var(--ok); background: var(--ok-soft); }
+.pickq.bad { border-color: var(--bad); background: var(--bad-soft); }
+.pickq:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.takeaway { margin-top: 16px; padding: 14px; border-radius: 14px; background: var(--accent-soft); }
+.takeaway h3 { margin: 0 0 6px; font-size: 13px; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); }
+.stack { display: grid; gap: 10px; margin-top: 16px; }
+
+.toast {
+  position: fixed;
+  left: 50%; bottom: calc(86px + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 7;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--ink); color: var(--bg);
+  font-size: 15px;
+  opacity: 0; pointer-events: none;
+  transition: opacity .2s ease;
+}
+.toast.show { opacity: 1; }
+
+
+.material .topbar .row { justify-content: space-between; }
+.back { font-size: 16px; font-weight: 650; text-decoration: none; }
+.btn.showall { min-height: 40px; padding: 0 12px; font-size: 15px; }
+.figure { margin: 16px 0 0; text-align: center; }
+.figure img { max-width: 100%; height: auto; border-radius: 12px; }
+.steps { margin-top: 4px; }
+.step { margin-top: 14px; padding: 2px 0 2px 14px; border-left: 3px solid var(--accent); }
+.btn.reveal { width: 100%; margin-top: 16px; }
+
+.example { margin-top: 14px; padding: 10px 14px; border-radius: 12px; background: var(--soft, #f6f8fa); }
+.practice.yourturn { margin-top: 22px; padding-top: 14px; border-top: 1.5px dashed var(--line); }
+.practice .yt { margin: 0 0 8px; font-size: 17px; font-weight: 700; color: var(--accent); }
+.mq h2.qtitle { margin-bottom: 12px; }
+
+.practice { margin-top: 16px; }
+.practice table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 18px; }
+.practice th:nth-child(1) { width: 14%; } .practice th:nth-child(2) { width: 26%; } .practice th:nth-child(3) { width: 60%; }
+.practice th { padding: 6px 4px; border-bottom: 1.5px solid var(--line); font-size: 14px; font-weight: 650; color: var(--muted); text-align: center; }
+.practice td { padding: 7px 4px; border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
+.practice.two-column th:nth-child(1) { width: 55%; text-align: left; }
+.practice.two-column th:nth-child(2) { width: 45%; }
+.practice.two-column td:first-child { text-align: left; padding-right: 10px; }
+.pin { display: flex; gap: 6px; }
+.pin .sign { width: 44px; height: 44px; border-radius: 10px; font-size: 20px; }
+.pin input {
+  flex: 1; width: 0; min-width: 0; height: 44px; padding: 0 8px;
+  border: 1.5px solid var(--line); border-radius: 10px;
+  background: var(--card); color: var(--ink);
+  font-family: inherit; font-size: 20px; font-weight: 650; line-height: 1; text-align: center;
+  -webkit-appearance: none; appearance: none;
+}
+.pin input:focus { outline: none; border-color: var(--accent); }
+td.correct .pin input { border-color: var(--ok); background: var(--ok-soft); }
+td.wrong .pin input { border-color: var(--bad); background: var(--bad-soft); }
+.ptag { display: block; margin-top: 3px; font-size: 13px; font-weight: 650; color: var(--muted); }
+.ptag:empty { display: none; }
+.prow { display: flex; gap: 10px; margin-top: 14px; }
+.pscore { min-height: 1.3em; margin: 10px 0 0; text-align: center; font-weight: 650; }
+
+
+.tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: 16px; padding: 4px; border-radius: 13px; background: var(--soft); }
+.tab {
+  min-height: 44px;
+  border: 0; border-radius: 10px;
+  background: transparent; color: var(--muted);
+  font-size: 16px; font-weight: 650;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.tab[aria-selected="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 3px rgba(20, 28, 45, .12); }
+.tab:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.quizlist.first { margin-top: 14px; }
+.course { margin: 26px 0 0; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.quizlist { display: grid; gap: 10px; margin-top: 10px; }
+a.quiz {
+  display: block;
+  padding: 16px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--card); box-shadow: var(--shadow);
+  color: inherit; text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+a.quiz .u { font-size: 13px; font-weight: 700; color: var(--accent); }
+a.quiz .t { display: block; margin: 2px 0; font-size: 17px; font-weight: 650; line-height: 1.3; }
+a.quiz .m { font-size: 14px; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<main class="wrap material" id="app"></main>
+<script type="application/json" id="material-data">{"slug":"math-material-sinusoidal-function-context-and-data-modeling","title":"Math Material — Sinusoidal Function Context and Data Modeling","heading":"Sinusoidal Function Context and Data Modeling","course":"Math Material","intro":"\u003cp>Construct and use sinusoidal models of periodic contexts.\u003c/p>\n\u003cul>\n\u003cli>Read the graph and example, then tap \u003cstrong>Show working\u003c/strong>.\u003c/li>\n\u003cli>\u003cstrong>Your turn:\u003c/strong> enter one answer and press \u003cstrong>Check\u003c/strong>. Then \u003cstrong>See answer\u003c/strong> opens the full working.\u003c/li>\n\u003c/ul>\n","figure":"","figureAlt":"Sinusoidal Function Context and Data Modeling","hubHref":"../index.html#ap/material","link":["Quiz 3.7 ›","../ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/quiz.html"],"questions":[{"title":"Words first: read the wave","prompt":"\u003cul>\n\u003cli>A \u003cstrong>sinusoidal\u003c/strong> function models a repeating rise and fall.\u003c/li>\n\u003cli>The \u003cstrong>midline\u003c/strong> is the average of the highest and lowest outputs.\u003c/li>\n\u003cli>The \u003cstrong>amplitude\u003c/strong> is half their difference.\u003c/li>\n\u003cli>A \u003cstrong>contextual domain\u003c/strong> keeps only input values that make sense in the situation.\u003c/li>\n\u003c/ul>\n","figure":"media/3-7-words.svg","figureAlt":"A contextual wave with high and low outputs, a midline, and a shaded valid input interval.","example":"\u003cp>\u003cstrong>Example:\u003c/strong> the highest output is 16 and the lowest is 4. Find the midline.\u003c/p>\n","practice":{"head":["Question","Answer"],"intro":"\u003cp>A periodic quantity has highest output 20 and lowest output 6. Find its amplitude.\u003c/p>\n","rows":[["\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmtext>amplitude\u003c/mtext>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">\\text{amplitude}\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.8889em;vertical-align:-0.1944em;\">\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">amplitude\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>"]],"answers":[7],"tolerance":0.005},"steps":["\u003cp class=\"katex-block\">\u003cspan class=\"katex-display\">\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\u003csemantics>\u003cmtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\">\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmi>d\u003c/mi>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmfrac>\u003cmrow>\u003cmn>16\u003c/mn>\u003cmo>+\u003c/mo>\u003cmn>4\u003c/mn>\u003c/mrow>\u003cmn>2\u003c/mn>\u003c/mfrac>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmenclose notation=\"box\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmn>10\u003c/mn>\u003c/mstyle>\u003c/mstyle>\u003c/mstyle>\u003c/menclose>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003c/mtable>\u003cannotation encoding=\"application/x-tex\">\\begin{aligned}\nd &amp;= \\frac{16+4}{2} \\\\\n&amp;= \\boxed{10}\n\\end{aligned}\n\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:3.6519em;vertical-align:-1.5759em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mtable\">\u003cspan class=\"col-align-r\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.0759em;\">\u003cspan style=\"top:-4.0759em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\">d\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.1055em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.5759em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"col-align-l\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.0759em;\">\u003cspan style=\"top:-4.0759em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.3214em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">2\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">16\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mord\">4\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.1055em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.9844em;\">\u003cspan style=\"top:-3.3244em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"boxpad\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">10\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.9844em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"stretchy fbox\" style=\"height:1.3244em;border-style:solid;border-width:0.04em;\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.34em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.5759em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/p>\n"]},{"title":"Period and frequency from repeats","prompt":"\u003cul>\n\u003cli>The \u003cstrong>period\u003c/strong> is the input distance between consecutive highest points or consecutive lowest points.\u003c/li>\n\u003cli>The \u003cstrong>frequency\u003c/strong> is \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmn>1\u003c/mn>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmtext>period\u003c/mtext>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">1/\\text{period}\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">1/\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">period\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>: the number of cycles per input unit.\u003c/li>\n\u003c/ul>\n","figure":"media/3-7-period.svg","figureAlt":"A contextual wave with consecutive highest points at t equals 1 and t equals 5.","example":"\u003cp>\u003cstrong>Example:\u003c/strong> consecutive highest points are at \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>t\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>1\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">t=1\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6151em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">1\u003c/span>\u003c/span>\u003c/span>\u003c/span> and \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>t\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>5\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">t=5\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6151em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">5\u003c/span>\u003c/span>\u003c/span>\u003c/span>. Find the frequency.\u003c/p>\n","practice":{"head":["Question","Answer"],"intro":"\u003cp>Consecutive lowest points occur at \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>t\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>2\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">t=2\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6151em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">2\u003c/span>\u003c/span>\u003c/span>\u003c/span> and \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>t\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>12\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">t=12\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6151em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">12\u003c/span>\u003c/span>\u003c/span>\u003c/span>. Find the frequency. Type a decimal.\u003c/p>\n","rows":[["\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmtext>frequency\u003c/mtext>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">\\text{frequency}\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.8889em;vertical-align:-0.1944em;\">\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">frequency\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>"]],"answers":[0.1],"tolerance":0.005},"steps":["\u003cp class=\"katex-block\">\u003cspan class=\"katex-display\">\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\u003csemantics>\u003cmtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\">\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmtext>period\u003c/mtext>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmn>5\u003c/mn>\u003cmo>−\u003c/mo>\u003cmn>1\u003c/mn>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmn>4\u003c/mn>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmtext>frequency\u003c/mtext>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmfrac>\u003cmn>1\u003c/mn>\u003cmn>4\u003c/mn>\u003c/mfrac>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003c/mtable>\u003cannotation encoding=\"application/x-tex\">\\begin{aligned}\n\\text{period} &amp;= 5-1 \\\\\n&amp;= 4 \\\\\n\\text{frequency} &amp;= \\frac14\n\\end{aligned}\n\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:5.0074em;vertical-align:-2.2537em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mtable\">\u003cspan class=\"col-align-r\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.7537em;\">\u003cspan style=\"top:-5.2352em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord text\">\u003cspan class=\"mord\">period\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.7352em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003cspan style=\"top:-1.7537em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord text\">\u003cspan class=\"mord\">frequency\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.2537em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"col-align-l\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.7537em;\">\u003cspan style=\"top:-5.2352em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">5\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">−\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mord\">1\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.7352em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">4\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-1.7537em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.3214em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">4\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">1\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.2537em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/p>\n"]},{"title":"Choose sine or cosine from the start","prompt":"\u003cul>\n\u003cli>Cosine is convenient when the model starts at a highest or lowest point.\u003c/li>\n\u003cli>Sine is convenient when it starts on the midline.\u003c/li>\n\u003cli>A lowest-point cosine model uses a negative amplitude.\u003c/li>\n\u003c/ul>\n","figure":"media/3-7-start.svg","figureAlt":"Four small wave starts: highest, lowest, midline rising and midline falling.","example":"\u003cp>\u003cstrong>Example:\u003c/strong> a wave ranges from 4 to 14 and starts at its lowest point. Find \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>a\u003c/mi>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">a\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.4306em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003c/span>\u003c/span>\u003c/span> in \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>d\u003c/mi>\u003cmo>+\u003c/mo>\u003cmi>a\u003c/mi>\u003cmi>cos\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>b\u003c/mi>\u003cmi>t\u003c/mi>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">d+a\\cos(bt)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7778em;vertical-align:-0.0833em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">d\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mop\">cos\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">b\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>.\u003c/p>\n","practice":{"head":["Question","Answer"],"intro":"\u003cp>A model ranges from 8 to 20 and starts at its lowest point. Find \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>a\u003c/mi>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">a\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.4306em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003c/span>\u003c/span>\u003c/span> in \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>d\u003c/mi>\u003cmo>+\u003c/mo>\u003cmi>a\u003c/mi>\u003cmi>cos\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>b\u003c/mi>\u003cmi>t\u003c/mi>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">d+a\\cos(bt)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7778em;vertical-align:-0.0833em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">d\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mop\">cos\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">b\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>.\u003c/p>\n","rows":[["\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>a\u003c/mi>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">a\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.4306em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003c/span>\u003c/span>\u003c/span>"]],"answers":[-6],"tolerance":0.005},"steps":["\u003cp class=\"katex-block\">\u003cspan class=\"katex-display\">\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\u003csemantics>\u003cmtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\">\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmi mathvariant=\"normal\">∣\u003c/mi>\u003cmi>a\u003c/mi>\u003cmi mathvariant=\"normal\">∣\u003c/mi>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmfrac>\u003cmrow>\u003cmn>14\u003c/mn>\u003cmo>−\u003c/mo>\u003cmn>4\u003c/mn>\u003c/mrow>\u003cmn>2\u003c/mn>\u003c/mfrac>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmn>5\u003c/mn>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmi>a\u003c/mi>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmenclose notation=\"box\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmo>−\u003c/mo>\u003cmn>5\u003c/mn>\u003c/mrow>\u003c/mstyle>\u003c/mstyle>\u003c/mstyle>\u003c/menclose>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003c/mtable>\u003cannotation encoding=\"application/x-tex\">\\begin{aligned}\n|a| &amp;= \\frac{14-4}{2} \\\\\n&amp;= 5 \\\\\na &amp;= \\boxed{-5}\n\\end{aligned}\n\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:5.2152em;vertical-align:-2.3576em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mtable\">\u003cspan class=\"col-align-r\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.8576em;\">\u003cspan style=\"top:-4.8576em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">∣\u003c/span>\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003cspan class=\"mord\">∣\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.0316em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003cspan style=\"top:-1.3872em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.3576em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"col-align-l\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.8576em;\">\u003cspan style=\"top:-4.8576em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.3214em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">2\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">14\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">−\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mord\">4\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.0316em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">5\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-1.3872em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.9844em;\">\u003cspan style=\"top:-3.4078em;\">\u003cspan class=\"pstrut\" style=\"height:3.4078em;\">\u003c/span>\u003cspan class=\"boxpad\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">−\u003c/span>\u003cspan class=\"mord\">5\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.9844em;\">\u003cspan class=\"pstrut\" style=\"height:3.4078em;\">\u003c/span>\u003cspan class=\"stretchy fbox\" style=\"height:1.4078em;border-style:solid;border-width:0.04em;\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.4233em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.3576em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/p>\n"]},{"title":"Construct a model from context","prompt":"\u003cp>Use the outputs and the timing in this order:\u003c/p>\n\u003cul>\n\u003cli>midline \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>d\u003c/mi>\u003cmo>=\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmtext>high\u003c/mtext>\u003cmo>+\u003c/mo>\u003cmtext>low\u003c/mtext>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmn>2\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">d=(\\text{high}+\\text{low})/2\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6944em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">d\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">high\u003c/span>\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">low\u003c/span>\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mord\">/2\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/li>\n\u003cli>amplitude \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi mathvariant=\"normal\">∣\u003c/mi>\u003cmi>a\u003c/mi>\u003cmi mathvariant=\"normal\">∣\u003c/mi>\u003cmo>=\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmtext>high\u003c/mtext>\u003cmo>−\u003c/mo>\u003cmtext>low\u003c/mtext>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmn>2\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">|a|=(\\text{high}-\\text{low})/2\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">∣\u003c/span>\u003cspan class=\"mord mathnormal\">a\u003c/span>\u003cspan class=\"mord\">∣\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">high\u003c/span>\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">−\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">low\u003c/span>\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mord\">/2\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/li>\n\u003cli>\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>b\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>2\u003c/mn>\u003cmi>π\u003c/mi>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmtext>period\u003c/mtext>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">b=2\\pi/\\text{period}\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6944em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">b\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">2\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003cspan class=\"mord\">/\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">period\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/li>\n\u003cli>choose the wave and its starting point\u003c/li>\n\u003c/ul>\n","figure":"media/3-7-model.svg","figureAlt":"A Ferris-wheel height graph from a lowest point through a highest point and back.","example":"\u003cp>\u003cstrong>Example:\u003c/strong> a cycle has period 12. Find the positive value of \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>b\u003c/mi>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">b\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6944em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">b\u003c/span>\u003c/span>\u003c/span>\u003c/span>, to two decimal places.\u003c/p>\n","practice":{"head":["Question","Answer"],"intro":"\u003cp>A cycle has period 10. Find the positive value of \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>b\u003c/mi>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">b\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6944em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">b\u003c/span>\u003c/span>\u003c/span>\u003c/span>, to two decimal places. Type a decimal.\u003c/p>\n","rows":[["\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>b\u003c/mi>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">b\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6944em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">b\u003c/span>\u003c/span>\u003c/span>\u003c/span>"]],"answers":[0.63],"tolerance":0.005},"steps":["\u003cp class=\"katex-block\">\u003cspan class=\"katex-display\">\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\u003csemantics>\u003cmtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\">\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmi>b\u003c/mi>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmfrac>\u003cmrow>\u003cmn>2\u003c/mn>\u003cmi>π\u003c/mi>\u003c/mrow>\u003cmn>12\u003c/mn>\u003c/mfrac>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmfrac>\u003cmi>π\u003c/mi>\u003cmn>6\u003c/mn>\u003c/mfrac>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>≈\u003c/mo>\u003cmenclose notation=\"box\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmn>0.52\u003c/mn>\u003c/mstyle>\u003c/mstyle>\u003c/mstyle>\u003c/menclose>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003c/mtable>\u003cannotation encoding=\"application/x-tex\">\\begin{aligned}\nb &amp;= \\frac{2\\pi}{12} \\\\\n&amp;= \\frac{\\pi}{6} \\\\\n&amp;\\approx \\boxed{0.52}\n\\end{aligned}\n\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:5.7454em;vertical-align:-2.6227em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mtable\">\u003cspan class=\"col-align-r\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:3.1227em;\">\u003cspan style=\"top:-5.1227em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\">b\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.0292em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003cspan style=\"top:-1.0587em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.6227em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"col-align-l\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:3.1227em;\">\u003cspan style=\"top:-5.1227em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.3214em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">12\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">2\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.0292em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.1076em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">6\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-1.0587em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">≈\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.9844em;\">\u003cspan style=\"top:-3.3244em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"boxpad\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">0.52\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.9844em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"stretchy fbox\" style=\"height:1.3244em;border-style:solid;border-width:0.04em;\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.34em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.6227em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/p>\n"]},{"title":"Predict an output inside the domain","prompt":"\u003cul>\n\u003cli>Substitute the input into the model.\u003c/li>\n\u003cli>Check that the input lies in the contextual domain.\u003c/li>\n\u003cli>State the output with its unit.\u003c/li>\n\u003c/ul>\n","figure":"media/3-7-predict.svg","figureAlt":"A height model over one cycle with t equals 3 marked and its output shown as a question mark.","example":"\u003cp>\u003cstrong>Example:\u003c/strong> for \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>H\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmo>=\u003c/mo>\u003cmn>15\u003c/mn>\u003cmo>+\u003c/mo>\u003cmn>5\u003c/mn>\u003cmi>cos\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>π\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo>−\u003c/mo>\u003cmn>3\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmn>6\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">H(t)=15+5\\cos(\\pi(t-3)/6)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\">\u003c/span>\u003cspan class=\"mord\">15\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">5\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mop\">cos\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">−\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">3\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mord\">/6\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>, find \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>H\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmn>3\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">H(3)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord\">3\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>.\u003c/p>\n","practice":{"head":["Question","Answer"],"intro":"\u003cp>For \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>H\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmo>=\u003c/mo>\u003cmn>18\u003c/mn>\u003cmo>+\u003c/mo>\u003cmn>6\u003c/mn>\u003cmi>sin\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>π\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo>−\u003c/mo>\u003cmn>4\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmn>12\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">H(t)=18+6\\sin(\\pi(t-4)/12)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\">\u003c/span>\u003cspan class=\"mord\">18\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">6\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mop\">sin\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">−\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">4\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mord\">/12\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>, find \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>H\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmn>6\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">H(6)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord\">6\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>.\u003c/p>\n","rows":[["\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>H\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmn>6\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">H(6)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord\">6\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>"]],"answers":[21],"tolerance":0.005},"steps":["\u003cp class=\"katex-block\">\u003cspan class=\"katex-display\">\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\u003csemantics>\u003cmtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\">\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmi>H\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmn>3\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmn>15\u003c/mn>\u003cmo>+\u003c/mo>\u003cmn>5\u003c/mn>\u003cmi>cos\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmn>0\u003c/mn>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmn>15\u003c/mn>\u003cmo>+\u003c/mo>\u003cmn>5\u003c/mn>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmenclose notation=\"box\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmn>20\u003c/mn>\u003c/mstyle>\u003c/mstyle>\u003c/mstyle>\u003c/menclose>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003c/mtable>\u003cannotation encoding=\"application/x-tex\">\\begin{aligned}\nH(3) &amp;= 15+5\\cos 0 \\\\\n&amp;= 15+5 \\\\\n&amp;= \\boxed{20}\n\\end{aligned}\n\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:4.3444em;vertical-align:-1.9222em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mtable\">\u003cspan class=\"col-align-r\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.4222em;\">\u003cspan style=\"top:-4.5822em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0813em;\">H\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord\">3\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.0822em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003cspan style=\"top:-1.4378em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.9222em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"col-align-l\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.4222em;\">\u003cspan style=\"top:-4.5822em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">15\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mord\">5\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mop\">cos\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mord\">0\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.0822em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">15\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">+\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mord\">5\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-1.4378em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.9844em;\">\u003cspan style=\"top:-3.3244em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"boxpad\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">20\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.9844em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"stretchy fbox\" style=\"height:1.3244em;border-style:solid;border-width:0.04em;\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.34em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.9222em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/p>\n"]},{"title":"Find an input inside the domain","prompt":"\u003cul>\n\u003cli>Set the model equal to the required output.\u003c/li>\n\u003cli>Solve for every input in the contextual domain.\u003c/li>\n\u003cli>A repeating equation may have more than one valid input.\u003c/li>\n\u003c/ul>\n","figure":"media/3-7-input.svg","figureAlt":"A Ferris-wheel graph crossing its midline twice in one cycle.","example":"\u003cp>\u003cstrong>Example:\u003c/strong> for \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>h\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmo>=\u003c/mo>\u003cmn>22\u003c/mn>\u003cmo>−\u003c/mo>\u003cmn>20\u003c/mn>\u003cmi>cos\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>π\u003c/mi>\u003cmi>t\u003c/mi>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmn>4\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">h(t)=22-20\\cos(\\pi t/4)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">h\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\">\u003c/span>\u003cspan class=\"mord\">22\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">−\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">20\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mop\">cos\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mord\">/4\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>, find the first time after \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>t\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>0\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">t=0\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6151em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">0\u003c/span>\u003c/span>\u003c/span>\u003c/span> when \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>h\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>22\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">h=22\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6944em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">h\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">22\u003c/span>\u003c/span>\u003c/span>\u003c/span>.\u003c/p>\n","practice":{"head":["Question","Answer"],"intro":"\u003cp>For \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>h\u003c/mi>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo stretchy=\"false\">)\u003c/mo>\u003cmo>=\u003c/mo>\u003cmn>10\u003c/mn>\u003cmo>−\u003c/mo>\u003cmn>4\u003c/mn>\u003cmi>cos\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmo stretchy=\"false\">(\u003c/mo>\u003cmi>π\u003c/mi>\u003cmi>t\u003c/mi>\u003cmi mathvariant=\"normal\">/\u003c/mi>\u003cmn>6\u003c/mn>\u003cmo stretchy=\"false\">)\u003c/mo>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">h(t)=10-4\\cos(\\pi t/6)\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">h\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7278em;vertical-align:-0.0833em;\">\u003c/span>\u003cspan class=\"mord\">10\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003cspan class=\"mbin\">−\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2222em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:1em;vertical-align:-0.25em;\">\u003c/span>\u003cspan class=\"mord\">4\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"mop\">cos\u003c/span>\u003cspan class=\"mopen\">(\u003c/span>\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mord\">/6\u003c/span>\u003cspan class=\"mclose\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>, find the first positive time when \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>h\u003c/mi>\u003cmo>=\u003c/mo>\u003cmn>10\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">h=10\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6944em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">h\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">10\u003c/span>\u003c/span>\u003c/span>\u003c/span>.\u003c/p>\n","rows":[["\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmi>t\u003c/mi>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">t\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6151em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003c/span>\u003c/span>\u003c/span>"]],"answers":[3],"tolerance":0.005},"steps":["\u003cp class=\"katex-block\">\u003cspan class=\"katex-display\">\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\u003csemantics>\u003cmtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\">\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmi>cos\u003c/mi>\u003cmo>⁡\u003c/mo>\u003cmrow>\u003cmo fence=\"true\">(\u003c/mo>\u003cmfrac>\u003cmrow>\u003cmi>π\u003c/mi>\u003cmi>t\u003c/mi>\u003c/mrow>\u003cmn>4\u003c/mn>\u003c/mfrac>\u003cmo fence=\"true\">)\u003c/mo>\u003c/mrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmn>0\u003c/mn>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmfrac>\u003cmrow>\u003cmi>π\u003c/mi>\u003cmi>t\u003c/mi>\u003c/mrow>\u003cmn>4\u003c/mn>\u003c/mfrac>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmfrac>\u003cmi>π\u003c/mi>\u003cmn>2\u003c/mn>\u003c/mfrac>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmi>t\u003c/mi>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmenclose notation=\"box\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmn>2\u003c/mn>\u003c/mstyle>\u003c/mstyle>\u003c/mstyle>\u003c/menclose>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003c/mtable>\u003cannotation encoding=\"application/x-tex\">\\begin{aligned}\n\\cos\\left(\\frac{\\pi t}{4}\\right) &amp;= 0 \\\\\n\\frac{\\pi t}{4} &amp;= \\frac{\\pi}{2} \\\\\nt &amp;= \\boxed{2}\n\\end{aligned}\n\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:6.3225em;vertical-align:-2.9113em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mtable\">\u003cspan class=\"col-align-r\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:3.4113em;\">\u003cspan style=\"top:-5.4113em;\">\u003cspan class=\"pstrut\" style=\"height:3.45em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mop\">cos\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.1667em;\">\u003c/span>\u003cspan class=\"minner\">\u003cspan class=\"mopen delimcenter\" style=\"top:0em;\">\u003cspan class=\"delimsizing size3\">(\u003c/span>\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.2921em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">4\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003cspan class=\"mclose delimcenter\" style=\"top:0em;\">\u003cspan class=\"delimsizing size3\">)\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.8692em;\">\u003cspan class=\"pstrut\" style=\"height:3.45em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.2921em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">4\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-0.8987em;\">\u003cspan class=\"pstrut\" style=\"height:3.45em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.9113em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"col-align-l\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:3.4113em;\">\u003cspan style=\"top:-5.4113em;\">\u003cspan class=\"pstrut\" style=\"height:3.45em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">0\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.8692em;\">\u003cspan class=\"pstrut\" style=\"height:3.45em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.1076em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">2\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord mathnormal\" style=\"margin-right:0.0359em;\">π\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-0.8987em;\">\u003cspan class=\"pstrut\" style=\"height:3.45em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.9844em;\">\u003cspan style=\"top:-3.3244em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"boxpad\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">2\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.9844em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"stretchy fbox\" style=\"height:1.3244em;border-style:solid;border-width:0.04em;\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.34em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.9113em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/p>\n"]},{"title":"Regression and contextual domain","prompt":"\u003cul>\n\u003cli>A \u003cstrong>sinusoidal regression\u003c/strong> estimates a wave from data.\u003c/li>\n\u003cli>Check that the period and output range make sense.\u003c/li>\n\u003cli>Use the model only on its stated contextual domain unless the context supports extrapolation.\u003c/li>\n\u003c/ul>\n","figure":"media/3-7-regression.svg","figureAlt":"Data points scattered close to a sinusoidal regression curve over a contextual domain.","example":"\u003cp>\u003cstrong>Example:\u003c/strong> a model has period 8 and domain \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmn>0\u003c/mn>\u003cmo>≤\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo>≤\u003c/mo>\u003cmn>24\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">0\\leq t\\leq24\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7804em;vertical-align:-0.136em;\">\u003c/span>\u003cspan class=\"mord\">0\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">≤\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7719em;vertical-align:-0.136em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">≤\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">24\u003c/span>\u003c/span>\u003c/span>\u003c/span>. How many complete cycles fit in the domain?\u003c/p>\n","practice":{"head":["Question","Answer"],"intro":"\u003cp>A model has period 6 and domain \u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmn>0\u003c/mn>\u003cmo>≤\u003c/mo>\u003cmi>t\u003c/mi>\u003cmo>≤\u003c/mo>\u003cmn>24\u003c/mn>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">0\\leq t\\leq24\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7804em;vertical-align:-0.136em;\">\u003c/span>\u003cspan class=\"mord\">0\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">≤\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.7719em;vertical-align:-0.136em;\">\u003c/span>\u003cspan class=\"mord mathnormal\">t\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">≤\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003c/span>\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.6444em;\">\u003c/span>\u003cspan class=\"mord\">24\u003c/span>\u003c/span>\u003c/span>\u003c/span>. How many complete cycles fit in the domain?\u003c/p>\n","rows":[["\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\">\u003csemantics>\u003cmrow>\u003cmtext>cycles\u003c/mtext>\u003c/mrow>\u003cannotation encoding=\"application/x-tex\">\\text{cycles}\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:0.8889em;vertical-align:-0.1944em;\">\u003c/span>\u003cspan class=\"mord text\">\u003cspan class=\"mord\">cycles\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>"]],"answers":[4],"tolerance":0.005},"steps":["\u003cp class=\"katex-block\">\u003cspan class=\"katex-display\">\u003cspan class=\"katex\">\u003cspan class=\"katex-mathml\">\u003cmath xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">\u003csemantics>\u003cmtable rowspacing=\"0.25em\" columnalign=\"right left\" columnspacing=\"0em\">\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmtext>cycles\u003c/mtext>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmfrac>\u003cmn>24\u003c/mn>\u003cmn>8\u003c/mn>\u003c/mfrac>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003cmtr>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003cmtd>\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmrow>\u003cmrow>\u003c/mrow>\u003cmo>=\u003c/mo>\u003cmenclose notation=\"box\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"false\">\u003cmstyle scriptlevel=\"0\" displaystyle=\"true\">\u003cmn>3\u003c/mn>\u003c/mstyle>\u003c/mstyle>\u003c/mstyle>\u003c/menclose>\u003c/mrow>\u003c/mstyle>\u003c/mtd>\u003c/mtr>\u003c/mtable>\u003cannotation encoding=\"application/x-tex\">\\begin{aligned}\n\\text{cycles} &amp;= \\frac{24}{8} \\\\\n&amp;= \\boxed{3}\n\\end{aligned}\n\u003c/annotation>\u003c/semantics>\u003c/math>\u003c/span>\u003cspan class=\"katex-html\" aria-hidden=\"true\">\u003cspan class=\"base\">\u003cspan class=\"strut\" style=\"height:3.6519em;vertical-align:-1.5759em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mtable\">\u003cspan class=\"col-align-r\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.0759em;\">\u003cspan style=\"top:-4.0759em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord text\">\u003cspan class=\"mord\">cycles\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.1055em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.5759em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"col-align-l\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:2.0759em;\">\u003cspan style=\"top:-4.0759em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mopen nulldelimiter\">\u003c/span>\u003cspan class=\"mfrac\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.3214em;\">\u003cspan style=\"top:-2.314em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">8\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-3.23em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"frac-line\" style=\"border-bottom-width:0.04em;\">\u003c/span>\u003c/span>\u003cspan style=\"top:-3.677em;\">\u003cspan class=\"pstrut\" style=\"height:3em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">24\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.686em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"mclose nulldelimiter\">\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.1055em;\">\u003cspan class=\"pstrut\" style=\"height:3.3214em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mrel\">=\u003c/span>\u003cspan class=\"mspace\" style=\"margin-right:0.2778em;\">\u003c/span>\u003cspan class=\"mord\">\u003cspan class=\"vlist-t vlist-t2\">\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.9844em;\">\u003cspan style=\"top:-3.3244em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"boxpad\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">\u003cspan class=\"mord\">3\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan style=\"top:-2.9844em;\">\u003cspan class=\"pstrut\" style=\"height:3.3244em;\">\u003c/span>\u003cspan class=\"stretchy fbox\" style=\"height:1.3244em;border-style:solid;border-width:0.04em;\">\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:0.34em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003cspan class=\"vlist-s\">​\u003c/span>\u003c/span>\u003cspan class=\"vlist-r\">\u003cspan class=\"vlist\" style=\"height:1.5759em;\">\u003cspan>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/span>\u003c/p>\n"]}]}</script>
+<script>
+(() => {
+  'use strict';
+  const D = JSON.parse(document.getElementById('material-data').textContent);
+  const app = document.getElementById('app');
+  const shown = D.questions.map(() => 0);     // steps revealed per question
+  const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const HUB = D.hubHref || '../index.html#material';   // this note's root, Material tab
+
+  // Fit display math to the phone: use the stacked version of a wide line, then shrink what still overflows.
+  function fitMath(root) {
+    (root || app).querySelectorAll('.mw').forEach(w => {
+      w.classList.remove('stacked');
+      const d = w.querySelector('.m-wide .katex-display');
+      if (d && d.offsetParent && d.scrollWidth > d.clientWidth * 1.12) w.classList.add('stacked');
+    });
+    (root || app).querySelectorAll('.katex-display').forEach(d => {
+      d.style.fontSize = '';
+      if (!d.offsetParent) return;
+      let s = 1;
+      for (let k = 0; k < 5 && d.scrollWidth > d.clientWidth + 1 && s > 0.7; k++) {
+        s = Math.max(0.7, s * (d.clientWidth / d.scrollWidth) * 0.97);
+        d.style.fontSize = s + 'em';
+      }
+    });
+  }
+
+  function label(i) {
+    const n = D.questions[i].steps.length, k = shown[i];
+    if (k === 0) return 'Show working';
+    if (k < n) return `Next step (${k + 1}/${n})`;
+    return 'Hide working';
+  }
+
+  function update(i) {
+    const card = document.getElementById('q' + i);
+    card.querySelectorAll('.step').forEach((s, k) => { s.hidden = k >= shown[i]; });
+    const b = card.querySelector('[data-act="step"]');
+    b.textContent = label(i);
+    b.classList.toggle('primary', shown[i] < D.questions[i].steps.length);
+    b.classList.toggle('secondary', shown[i] === D.questions[i].steps.length);
+    b.setAttribute('aria-expanded', String(shown[i] > 0));
+    fitMath(card);
+  }
+
+  // Practice table: short question(s) + one numeric answer per row.
+  function parseNum(s) {
+    s = String(s).trim().replace(/\s+/g, '').replace(/−/g, '-').replace(',', '.');
+    const f = s.match(/^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/);
+    if (f) { const b = parseFloat(f[2]); return b ? parseFloat(f[1]) / b : null; }
+    return /^-?(\d+\.?\d*|\.\d+)$/.test(s) ? parseFloat(s) : null;
+  }
+  function practiceHtml(q, i) {
+    const p = q.practice;
+    return `<div class="practice${p.head.length === 2 ? ' two-column' : ''}${q.example ? ' yourturn' : ''}" id="p${i}">
+      ${q.example ? '<h3 class="yt">Your turn</h3>' : ''}
+      ${p.intro ? `<div class="prose">${p.intro}</div>` : ''}
+      <table><thead><tr>${p.head.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>
+      ${p.rows.map((r, k) => `<tr>${r.map(cell => `<td>${cell}</td>`).join('')}<td>
+        <div class="pin"><button type="button" class="sign" data-act="psign" data-i="${i}" data-k="${k}" aria-label="Change sign">±</button>
+        <input id="p${i}-${k}" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="${k < p.rows.length - 1 ? 'next' : 'done'}" aria-label="Answer, row ${k + 1}"></div>
+        <span class="ptag" id="p${i}-${k}-tag"></span></td></tr>`).join('')}
+      </tbody></table>
+      <div class="prow"><button class="btn primary" data-act="pcheck" data-i="${i}">Check</button><button class="btn secondary" data-act="pclear" data-i="${i}">Clear</button></div>
+      <p class="pscore" id="p${i}-score" aria-live="polite"></p>
+    </div>`;
+  }
+  function checkPractice(i) {
+    const p = D.questions[i].practice; let right = 0;
+    p.answers.forEach((ans, k) => {
+      const inp = document.getElementById(`p${i}-${k}`), td = inp.closest('td'), tag = document.getElementById(`p${i}-${k}-tag`);
+      const v = parseNum(inp.value), typed = inp.value.trim() !== '', ok = v !== null && Math.abs(v - ans) <= p.tolerance + 1e-12;
+      td.classList.toggle('correct', ok); td.classList.toggle('wrong', typed && !ok);
+      tag.textContent = ok && p.tags ? p.tags[k] : '';
+      if (ok) right++;
+    });
+    document.getElementById(`p${i}-score`).textContent = `${right}/${p.answers.length} correct`;
+  }
+  function clearPractice(i) {
+    document.querySelectorAll(`#p${i} input`).forEach(x => { x.value = ''; });
+    document.querySelectorAll(`#p${i} td`).forEach(td => td.classList.remove('correct', 'wrong'));
+    document.querySelectorAll(`#p${i} .ptag`).forEach(t => { t.textContent = ''; });
+    document.getElementById(`p${i}-score`).textContent = '';
+  }
+
+  function allOpen() { return D.questions.every((q, i) => shown[i] === q.steps.length); }
+  function updateAll() {
+    D.questions.forEach((_, i) => update(i));
+    document.querySelector('[data-act="all"]').textContent = allOpen() ? 'Hide all' : 'Show all';
+  }
+
+  app.innerHTML = `
+    <div class="topbar"><div class="row">
+      <a class="back" href="${esc(HUB)}">‹ Material</a>
+      <button class="btn ghost narrow showall" data-act="all">Show all</button>
+    </div></div>
+    <section class="card">
+      <p class="eyebrow">${esc(D.course)}</p>
+      <h1>${esc(D.heading)}</h1>
+      ${D.intro ? `<div class="prose">${D.intro}</div>` : ''}
+      ${D.figure ? `<figure class="figure"><img src="${esc(D.figure)}" alt="${esc(D.figureAlt)}"></figure>` : ''}
+    </section>
+    ${D.questions.map((q, i) => `${q.group && q.group !== (D.questions[i - 1] || {}).group ? `
+    <h2 class="course">${esc(q.group)}</h2>` : ''}
+    <section class="card mq" id="q${i}">
+      <h2 class="qtitle"><span class="qnum" aria-hidden="true">${i + 1}</span><span>${esc(q.title)}</span></h2>
+      <div class="prose">${q.prompt}</div>
+      ${q.figure ? `<figure class="figure"><img src="${esc(q.figure)}" alt="${esc(q.figureAlt)}"></figure>` : ''}
+      ${q.example ? `<div class="example prose">${q.example}</div>` : ''}
+      <div class="steps" id="steps${i}">${q.steps.map(s => `<div class="step prose" hidden>${s}</div>`).join('')}</div>
+      <button class="btn primary reveal" data-act="step" data-i="${i}" aria-controls="steps${i}" aria-expanded="false">Show working</button>
+      ${q.practice ? practiceHtml(q, i) : ''}
+    </section>`).join('')}
+    <p class="foot"><a href="${esc(HUB)}">All material</a>${D.link ? ` · <a href="${esc(D.link[1])}">${esc(D.link[0])}</a>` : ''}</p>`;
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-act]');
+    if (!b) return;
+    if (b.dataset.act === 'step') {
+      const i = +b.dataset.i, n = D.questions[i].steps.length;
+      shown[i] = shown[i] < n ? shown[i] + 1 : 0;
+      update(i);
+      document.querySelector('[data-act="all"]').textContent = allOpen() ? 'Hide all' : 'Show all';
+      if (shown[i] > 0) {
+        const s = document.querySelectorAll(`#q${i} .step`)[shown[i] - 1];
+        s.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
+      }
+    } else if (b.dataset.act === 'all') {
+      const open = !allOpen();
+      D.questions.forEach((q, i) => { shown[i] = open ? q.steps.length : 0; });
+      updateAll();
+    } else if (b.dataset.act === 'psign') {  // the iPhone decimal keypad has no minus key
+      const inp = document.getElementById(`p${b.dataset.i}-${b.dataset.k}`);
+      const v = inp.value.trim().replace(/^−/, '-');
+      inp.value = v.startsWith('-') ? v.slice(1) : '-' + v;
+      inp.focus({ preventScroll: true });
+    } else if (b.dataset.act === 'pcheck') {
+      checkPractice(+b.dataset.i);
+    } else if (b.dataset.act === 'pclear') {
+      clearPractice(+b.dataset.i);
+    }
+  });
+  document.addEventListener('keydown', e => {   // Enter moves to the next field, and checks the table after the last one
+    const m = e.key === 'Enter' && e.target.id && e.target.id.match(/^p(\d+)-(\d+)$/);
+    if (!m) return;
+    e.preventDefault();
+    const next = document.getElementById(`p${m[1]}-${+m[2] + 1}`);
+    if (next) next.focus(); else { e.target.blur(); checkPractice(+m[1]); }
+  });
+  window.addEventListener('resize', () => fitMath(app));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fitMath(app));
+  updateAll();
+})();
+</script>
+</body>
+</html>
