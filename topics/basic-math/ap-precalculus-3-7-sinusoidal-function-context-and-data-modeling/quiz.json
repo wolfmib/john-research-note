@@ -1,0 +1,95 @@
+{
+ "slug": "ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling",
+ "title": "AP Precalculus 3.7 — Sinusoidal Function Context and Data Modeling",
+ "course": "AP Precalculus",
+ "unit": "3.7",
+ "question": "Construct and use sinusoidal models of periodic contexts.",
+ "intro": "**Words:**\n\n- **sinusoidal** function: a repeating sine- or cosine-shaped model\n- **midline**: average of the highest and lowest outputs\n- **amplitude**: half the difference between the highest and lowest outputs\n- **period**: input distance for one cycle\n- **frequency**: one divided by the period\n- **phase shift**: horizontal placement of the wave\n- **contextual domain**: input interval for which the model makes sense\n\nEvery question has its own graph.",
+ "questions": [
+  {
+   "title": "Find the amplitude",
+   "type": "mcq",
+   "prompt": "A periodic quantity has highest output 20 and lowest output 6. What is its amplitude?",
+   "figure": "3-7-q1.svg",
+   "figure_alt": "A contextual wave with highest output 20 and lowest output 6. Its amplitude is marked with a question mark.",
+   "choices": [
+    "\\(13\\)",
+    "\\(7\\)",
+    "\\(14\\)",
+    "\\(26\\)"
+   ],
+   "answer": "B",
+   "solution_title": "Half the high-to-low distance",
+   "solution": "\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{20-6}{2} \\\\\n&= \\frac{14}{2} \\\\\n&= \\boxed{7}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Find b from the period",
+   "type": "mcq",
+   "prompt": "Consecutive lowest points occur at \\(t=2\\) and \\(t=12\\). In \\(d+a\\cos(b(t-h))\\), what is the positive value of \\(b\\)?",
+   "figure": "3-7-q2.svg",
+   "figure_alt": "A contextual wave with consecutive lowest points at t equals 2 and t equals 12. The value of b is marked with a question mark.",
+   "choices": [
+    "\\(\\frac{\\pi}{10}\\)",
+    "\\(10\\pi\\)",
+    "\\(\\frac{2}{5}\\)",
+    "\\(\\frac{\\pi}{5}\\)"
+   ],
+   "answer": "D",
+   "solution_title": "The period is ten",
+   "solution": "\\[\n\\begin{aligned}\n\\text{period} &= 12-2 \\\\\n&= 10 \\\\\nb &= \\frac{2\\pi}{10} \\\\\n&= \\boxed{\\frac{\\pi}{5}}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Choose the aquarium model",
+   "type": "mcq",
+   "prompt": "An aquarium is warmest at 28°C when \\(t=3\\) and coolest at 20°C when \\(t=9\\). The period is 12 hours. Which model fits?",
+   "figure": "3-7-q3.svg",
+   "figure_alt": "An aquarium-temperature wave with a high of 28 at t equals 3 and a low of 20 at t equals 9.",
+   "choices": [
+    "\\(24+4\\cos\\left(\\frac{\\pi(t-3)}6\\right)\\)",
+    "\\(24-4\\cos\\left(\\frac{\\pi(t-3)}6\\right)\\)",
+    "\\(20+8\\cos\\left(\\frac{\\pi(t-3)}{12}\\right)\\)",
+    "\\(24+4\\sin\\left(\\frac{\\pi(t-3)}6\\right)\\)"
+   ],
+   "answer": "A",
+   "solution_title": "Start at the highest point",
+   "solution": "\\[\n\\begin{aligned}\nd &= \\frac{28+20}{2} \\\\\n&= 24 \\\\\n|a| &= \\frac{28-20}{2} \\\\\n&= 4 \\\\\nb &= \\frac{2\\pi}{12} \\\\\n&= \\frac{\\pi}{6}\n\\end{aligned}\n\\]\n\nThe model is \\(\\boxed{24+4\\cos\\left(\\frac{\\pi(t-3)}6\\right)}\\)."
+  },
+  {
+   "title": "Predict the height",
+   "type": "mcq",
+   "prompt": "For \\(h(t)=15+6\\sin(\\pi t/6)\\), what is \\(h(1)\\)?",
+   "figure": "3-7-q4.svg",
+   "figure_alt": "A contextual wave with t equals 1 marked and the output shown as a question mark.",
+   "choices": [
+    "\\(18\\)",
+    "\\(15\\)",
+    "\\(21\\)",
+    "\\(12\\)"
+   ],
+   "answer": "A",
+   "solution_title": "Substitute t equals one",
+   "solution": "\\[\n\\begin{aligned}\nh(1) &= 15+6\\sin\\left(\\frac{\\pi}{6}\\right) \\\\\n&= 15+3 \\\\\n&= \\boxed{18}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Find both times",
+   "type": "mcq",
+   "prompt": "For \\(0\\leq t\\leq12\\), \\(h(t)=10-4\\cos(\\pi t/6)\\). When is \\(h(t)=10\\)?",
+   "figure": "3-7-q5.svg",
+   "figure_alt": "A contextual wave crosses its midline twice between t equals 0 and t equals 12. Both times are marked with question marks.",
+   "choices": [
+    "\\(t=0,12\\)",
+    "\\(t=3,9\\)",
+    "\\(t=2,10\\)",
+    "\\(t=6\\)"
+   ],
+   "answer": "B",
+   "solution_title": "Cosine is zero twice",
+   "solution": "\\[\n\\begin{aligned}\n\\cos\\left(\\frac{\\pi t}{6}\\right) &= 0\n\\end{aligned}\n\\]\n\nWithin the domain, this happens at \\(\\boxed{t=3\\text{ and }t=9}\\)."
+  }
+ ],
+ "send_to": "John",
+ "link": [
+  "Material 3.7 ›",
+  "../math-material-sinusoidal-function-context-and-data-modeling/material.html"
+ ]
+}
