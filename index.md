@@ -207,6 +207,7 @@ Practice quizzes and worked math material by course and topic.
 | [AP Precalculus 3.4 — Sine and Cosine Function Graphs](topics/basic-math/ap-precalculus-3-4-sine-and-cosine-function-graphs/content.md) | Draw the sine graph and the cosine graph from the circle. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-4-sine-and-cosine-function-graphs/quiz.html) |
 | [Math Material — Sinusoidal Functions](topics/basic-math/math-material-sinusoidal-functions/content.md) | Read the midline, amplitude, period and frequency of a wave. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sinusoidal-functions/material.html) |
 | [AP Precalculus 3.5 — Sinusoidal Functions](topics/basic-math/ap-precalculus-3-5-sinusoidal-functions/content.md) | Read the midline, amplitude, period and frequency of a wave. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-5-sinusoidal-functions/quiz.html) |
+| [Math Material — Sinusoidal Function Transformations](topics/basic-math/math-material-sinusoidal-function-transformations/content.md) | Identify amplitude, vertical shift, period and phase shift. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sinusoidal-function-transformations/material.html) |
 
 ## Animations
 

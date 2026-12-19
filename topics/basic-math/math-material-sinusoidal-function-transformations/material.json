@@ -1,0 +1,200 @@
+{
+ "slug": "math-material-sinusoidal-function-transformations",
+ "title": "Math Material — Sinusoidal Function Transformations",
+ "course": "Math Material",
+ "unit": "AP Precalculus 3.6",
+ "question": "Identify amplitude, vertical shift, period and phase shift.",
+ "intro": "Identify amplitude, vertical shift, period and phase shift.\n\n- Read the graph and example, then tap **Show working**.\n- **Your turn:** enter one answer and press **Check**. Then **See answer** opens the full working.",
+ "questions": [
+  {
+   "title": "Words first: the four changes",
+   "prompt": "- A **sinusoidal** function has the repeating wave shape of sine or cosine.\n- The **amplitude** is the distance from the midline to a highest point.\n- The **midline** lies halfway between the highest and lowest values.\n- The **period** is the horizontal length of one full wave.\n- A **phase shift** moves the wave left or right.\n- A **radian** is an angle unit used in formulas such as \\(2\\pi\\).",
+   "figure": "3-6-words.svg",
+   "figure_alt": "A wave with its high and low values, purple midline, amplitude arrow, period arrow and horizontal shift arrow.",
+   "example": "**Example:** the highest value is 5 and the lowest is 1. Find the amplitude.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{5-1}{2} \\\\\n&= \\boxed{2}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A wave has highest value 9 and lowest value 1. Find its amplitude.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{amplitude}"
+     ]
+    ],
+    "answers": [
+     4.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{9-1}{2} \\\\\n&= \\frac{8}{2} \\\\\n&= \\boxed{4}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-6-turn-words.svg",
+    "figure_alt": "A wave with highest value 9 and lowest value 1. The amplitude is marked with a question mark."
+   }
+  },
+  {
+   "title": "Vertical shift: move the midline",
+   "prompt": "- In \\(y=a\\sin(b(x-h))+d\\), the graph's midline is \\(y=d\\).\n- Moving the graph up or down moves every point and its midline by the same amount.",
+   "figure": "3-6-midline.svg",
+   "figure_alt": "A wave with highest value 5 and lowest value minus 1. A purple line marks the midline.",
+   "example": "**Example:** the highest value is 5 and the lowest is −1. Find the midline.",
+   "steps": [
+    "\\[\n\\begin{aligned}\nd &= \\frac{5+(-1)}{2} \\\\\n&= \\frac{4}{2} \\\\\n&= \\boxed{2}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A wave has highest value 11 and lowest value 3. Find its midline \\(y=d\\).",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "d"
+     ]
+    ],
+    "answers": [
+     7.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\nd &= \\frac{11+3}{2} \\\\\n&= \\frac{14}{2} \\\\\n&= \\boxed{7}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-6-turn-midline.svg",
+    "figure_alt": "A wave with highest value 11 and lowest value 3. Its midline is marked with a question mark."
+   }
+  },
+  {
+   "title": "Amplitude and a negative sign",
+   "prompt": "- In \\(y=a\\sin(b(x-h))+d\\), the amplitude is \\(|a|\\).\n- A negative \\(a\\) reflects the wave across its midline, but the amplitude stays positive.",
+   "figure": "3-6-reflect.svg",
+   "figure_alt": "Two waves with the same midline and amplitude; one is the reflection of the other.",
+   "example": "**Example:** for \\(y=-3\\sin x+2\\), find the amplitude.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{amplitude} &= |-3| \\\\\n&= \\boxed{3}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A reflected wave has highest value 8 and lowest value −2. Find its amplitude.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{amplitude}"
+     ]
+    ],
+    "answers": [
+     5.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{amplitude} &= \\frac{8-(-2)}{2} \\\\\n&= \\frac{10}{2} \\\\\n&= \\boxed{5}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-6-turn-reflect.svg",
+    "figure_alt": "A reflected wave with highest value 8 and lowest value minus 2. Its amplitude is marked with a question mark."
+   }
+  },
+  {
+   "title": "Period: horizontal scale",
+   "prompt": "- In \\(y=a\\sin(b(x-h))+d\\), \\(b\\) changes the horizontal scale.\n- In radians, \\(\\text{period}=2\\pi/|b|\\).\n- On a graph, measure between consecutive highest points or consecutive lowest points.",
+   "figure": "3-6-period.svg",
+   "figure_alt": "A wave with consecutive highest points joined by an arrow of length 4.",
+   "example": "**Example:** the value of \\(b\\) is \\(\\pi/2\\). Find the period.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{period} &= \\frac{2\\pi}{\\pi/2} \\\\\n&= \\boxed{4}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "Consecutive highest points are at \\(x=2\\) and \\(x=10\\). Find the period.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{period}"
+     ]
+    ],
+    "answers": [
+     8.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{period} &= 10-2 \\\\\n&= \\boxed{8}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-6-turn-period.svg",
+    "figure_alt": "A wave with consecutive highest points at x equals 2 and x equals 10; the distance between them is marked with a question mark."
+   }
+  },
+  {
+   "title": "Phase shift: compare matching points",
+   "prompt": "- The **phase shift** is the horizontal move of a wave.\n- In \\(y=a\\sin(b(x-h))+d\\), a positive \\(h\\) moves the graph right.\n- Compare corresponding highest points, lowest points, or matching midline crossings.",
+   "figure": "3-6-shift.svg",
+   "figure_alt": "A gray cosine wave with a highest point at 90 degrees and a blue copy with its highest point at 150 degrees.",
+   "example": "**Example:** a highest point moves from 90° to 150°. Find the phase shift.",
+   "steps": [
+    "\\[\n\\begin{aligned}\n\\text{shift} &= 150^\\circ-90^\\circ \\\\\n&= \\boxed{60^\\circ\\text{ right}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A highest point moves from 90° to 210°. Find the phase shift in degrees.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "\\text{shift right}"
+     ]
+    ],
+    "answers": [
+     120.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\n\\text{shift} &= 210^\\circ-90^\\circ \\\\\n&= \\boxed{120^\\circ\\text{ right}}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-6-turn-shift.svg",
+    "figure_alt": "A gray wave has a highest point at 90 degrees. A shifted blue wave has an unknown highest-point angle to the right."
+   }
+  },
+  {
+   "title": "Put the four characteristics together",
+   "prompt": "For \\(y=a\\cos(b(x-h))+d\\):\n\n- amplitude \\(=|a|\\)\n- midline \\(y=d\\)\n- period \\(=2\\pi/|b|\\)\n- phase shift \\(=h\\)",
+   "figure": "3-6-together.svg",
+   "figure_alt": "A transformed cosine wave with its midline, highest point, lowest point and one full period shown.",
+   "example": "**Example:** a wave has period 4. Find \\(b\\) to two decimal places.",
+   "steps": [
+    "\\[\n\\begin{aligned}\nb &= \\frac{2\\pi}{4} \\\\\n&= \\frac{\\pi}{2} \\\\\n&\\approx \\boxed{1.57}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "A wave has period 6. Find the positive value of \\(b\\) to two decimal places. Type a decimal.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "b"
+     ]
+    ],
+    "answers": [
+     1.05
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\nb &= \\frac{2\\pi}{6} \\\\\n&= \\frac{\\pi}{3} \\\\\n&\\approx \\boxed{1.05}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-6-turn-together.svg",
+    "figure_alt": "A transformed cosine wave. An arrow spans one full period of 6, while b is marked with a question mark."
+   }
+  }
+ ],
+ "link": [
+  "Quiz 3.6 ›",
+  "../ap-precalculus-3-6-sinusoidal-function-transformations/quiz.html"
+ ]
+}
