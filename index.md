@@ -208,6 +208,7 @@ Practice quizzes and worked math material by course and topic.
 | [Math Material — Sinusoidal Functions](topics/basic-math/math-material-sinusoidal-functions/content.md) | Read the midline, amplitude, period and frequency of a wave. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sinusoidal-functions/material.html) |
 | [AP Precalculus 3.5 — Sinusoidal Functions](topics/basic-math/ap-precalculus-3-5-sinusoidal-functions/content.md) | Read the midline, amplitude, period and frequency of a wave. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-5-sinusoidal-functions/quiz.html) |
 | [Math Material — Sinusoidal Function Transformations](topics/basic-math/math-material-sinusoidal-function-transformations/content.md) | Identify amplitude, vertical shift, period and phase shift. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sinusoidal-function-transformations/material.html) |
+| [AP Precalculus 3.6 — Sinusoidal Function Transformations](topics/basic-math/ap-precalculus-3-6-sinusoidal-function-transformations/content.md) | Identify amplitude, vertical shift, period and phase shift. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-6-sinusoidal-function-transformations/quiz.html) |
 
 ## Animations
 

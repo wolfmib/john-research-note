@@ -1,0 +1,95 @@
+{
+ "slug": "ap-precalculus-3-6-sinusoidal-function-transformations",
+ "title": "AP Precalculus 3.6 — Sinusoidal Function Transformations",
+ "course": "AP Precalculus",
+ "unit": "3.6",
+ "question": "Identify amplitude, vertical shift, period and phase shift.",
+ "intro": "**Words:**\n\n- **sinusoidal** function: a repeating sine- or cosine-shaped wave\n- **amplitude**: distance from the midline to a highest point\n- **midline**: halfway between the highest and lowest values\n- **period**: horizontal length of one full wave\n- **phase shift**: horizontal move of the wave\n- **radian**: an angle unit used in formulas such as \\(2\\pi\\)\n\nEvery question has its own graph.",
+ "questions": [
+  {
+   "title": "Find the amplitude",
+   "type": "mcq",
+   "prompt": "For \\(y=-4\\sin(3(x-\\pi/6))+2\\), what is the amplitude?",
+   "figure": "3-6-q1.svg",
+   "figure_alt": "A transformed wave with its midline shown but its amplitude marked with a question mark.",
+   "choices": [
+    "\\(2\\)",
+    "\\(3\\)",
+    "\\(4\\)",
+    "\\(-4\\)"
+   ],
+   "answer": "C",
+   "solution_title": "Use the absolute value of a",
+   "solution": "\\[\n\\begin{aligned}\n\\text{amplitude} &= |-4| \\\\\n&= \\boxed{4}\n\\end{aligned}\n\\]\n\nAmplitude is a positive distance."
+  },
+  {
+   "title": "Find the period",
+   "type": "mcq",
+   "prompt": "For \\(y=2\\cos(x/3)-1\\), what is the period?",
+   "figure": "3-6-q2.svg",
+   "figure_alt": "A horizontally stretched cosine wave. One period is marked with a question mark.",
+   "choices": [
+    "\\(2\\pi\\)",
+    "\\(6\\pi\\)",
+    "\\(\\frac{2\\pi}{3}\\)",
+    "\\(3\\pi\\)"
+   ],
+   "answer": "B",
+   "solution_title": "Here b is one third",
+   "solution": "\\[\n\\begin{aligned}\nb &= \\frac13 \\\\\n\\text{period} &= \\frac{2\\pi}{1/3} \\\\\n&= \\boxed{6\\pi}\n\\end{aligned}\n\\]"
+  },
+  {
+   "title": "Find the phase shift",
+   "type": "mcq",
+   "prompt": "For \\(y=\\sin(x+\\pi/4)\\), what is the phase shift?",
+   "figure": "3-6-q3.svg",
+   "figure_alt": "A gray base wave and a blue wave shifted left. The horizontal move is marked with a question mark.",
+   "choices": [
+    "\\(\\frac{\\pi}{4}\\text{ left}\\)",
+    "\\(\\frac{\\pi}{4}\\text{ right}\\)",
+    "\\(\\frac{\\pi}{2}\\text{ left}\\)",
+    "\\(\\pi\\text{ right}\\)"
+   ],
+   "answer": "A",
+   "solution_title": "Plus inside moves left",
+   "solution": "\\[\n\\begin{aligned}\nx+\\frac{\\pi}{4} &= x-\\left(-\\frac{\\pi}{4}\\right)\n\\end{aligned}\n\\]\n\nThe phase shift is \\(\\boxed{\\frac{\\pi}{4}\\text{ left}}\\)."
+  },
+  {
+   "title": "Find the midline",
+   "type": "mcq",
+   "prompt": "A wave has highest value 7 and lowest value −1. What is its midline?",
+   "figure": "3-6-q4.svg",
+   "figure_alt": "A wave with highest value 7 and lowest value minus 1. Its midline is marked with a question mark.",
+   "choices": [
+    "\\(y=-1\\)",
+    "\\(y=4\\)",
+    "\\(y=7\\)",
+    "\\(y=3\\)"
+   ],
+   "answer": "D",
+   "solution_title": "Halfway between high and low",
+   "solution": "\\[\n\\begin{aligned}\nd &= \\frac{7+(-1)}{2} \\\\\n&= \\frac{6}{2} \\\\\n&= \\boxed{3}\n\\end{aligned}\n\\]\n\nThe midline is \\(y=3\\)."
+  },
+  {
+   "title": "Choose the equation",
+   "type": "mcq",
+   "prompt": "The graph has amplitude 2, midline \\(y=1\\), period \\(\\pi\\), and starts at a lowest point. Which equation fits?",
+   "figure": "3-6-q5.svg",
+   "figure_alt": "A wave with highest value 3, lowest value minus 1, period pi, and a lowest point at x equals zero.",
+   "choices": [
+    "\\(y=2\\cos(2x)+1\\)",
+    "\\(y=-2\\cos x+1\\)",
+    "\\(y=1-2\\cos(2x)\\)",
+    "\\(y=2\\sin(2x)+1\\)"
+   ],
+   "answer": "C",
+   "solution_title": "Negative cosine starts low",
+   "solution": "\\[\n\\begin{aligned}\nb &= \\frac{2\\pi}{\\pi} \\\\\n&= 2\n\\end{aligned}\n\\]\n\nThe required equation is \\(\\boxed{y=1-2\\cos(2x)}\\)."
+  }
+ ],
+ "send_to": "John",
+ "link": [
+  "Material 3.6 ›",
+  "../math-material-sinusoidal-function-transformations/material.html"
+ ]
+}
