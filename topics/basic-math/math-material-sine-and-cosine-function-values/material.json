@@ -3,8 +3,8 @@
  "title": "Math Material — Sine and Cosine Function Values",
  "course": "Math Material",
  "unit": "AP Precalculus 3.3",
- "question": "Use two special triangles to find exact sin and cos values.",
- "intro": "Use two special triangles to find exact sin and cos values.\n\n- Look at the picture, read the example, then tap **Show working**.\n- **Your turn:** type your answers and press **Check**. Then **See answer** opens the full working.",
+ "question": "Use the special triangles (30°–60°, 45°, 3-4-5, 5-12-13) to find sin and cos values.",
+ "intro": "Use the special triangles (30°–60°, 45°, 3-4-5, 5-12-13) to find sin and cos values.\n\n- Look at the picture, read the example, then tap **Show working**.\n- **Your turn:** type your answers and press **Check**. Then **See answer** opens the full working.",
  "questions": [
   {
    "title": "Words first: leg and hypotenuse",
@@ -72,49 +72,17 @@
    }
   },
   {
-   "title": "The 45° triangle: 1 : 1 : √2",
-   "prompt": "- The angles are 45°, 45° and 90°. It is half of a square.\n- The two legs are **equal**.\n- hypotenuse = leg \\(\\times\\sqrt2\\)",
-   "figure": "3-3-45.svg",
-   "figure_alt": "A right triangle with two 45 degree angles. Both legs are 1 and the hypotenuse is root 2.",
-   "example": "**Example:** both legs are 3. Find the hypotenuse.",
+   "title": "The 3-4-5 triangle: about 37° and 53°",
+   "prompt": "- The sides are 3, 4 and 5. Check: \\(3^2+4^2=9+16=25=5^2\\).\n- The angle across from 3 is **about 37°**. The angle across from 4 is **about 53°**.\n- The exact angles are 36.87° and 53.13°. We round them.\n- A bigger triangle with the same angles has the sides 3, 4 and 5 times the same number.",
+   "figure": "3-3-345.svg",
+   "figure_alt": "A right triangle with sides 3, 4 and hypotenuse 5. The angle at the bottom is about 37 degrees and the angle at the top is about 53 degrees.",
+   "example": "**Example:** the angles are about 37° and 53° and the hypotenuse is 15. Find the leg across from 37°.",
    "steps": [
-    "Where does \\(\\sqrt2\\) come from? Use legs 1 and 1.\n\n\\[\n\\begin{aligned}\nc^2 &= 1^2+1^2 \\\\\n&= 2 \\\\\nc &= \\sqrt2\n\\end{aligned}\n\\]",
-    "Now the legs are 3, so everything is 3 times as big.\n\n\\[\n\\begin{aligned}\n\\text{hypotenuse} &= 3\\times\\sqrt2 \\\\\n&= \\boxed{3\\sqrt2}\n\\end{aligned}\n\\]"
+    "How many times bigger than 5 is the hypotenuse?\n\n\\[\n\\begin{aligned}\n15\\div5 &= 3\n\\end{aligned}\n\\]",
+    "Across from 37° is the side 3. Multiply it by 3.\n\n\\[\n\\begin{aligned}\n\\text{leg} &= 3\\times3 \\\\\n&= \\boxed{9}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "One leg is 5. Find the hypotenuse \\(c\\). Use the **√** button for a square root.",
-    "head": [
-     "Question",
-     "Answer"
-    ],
-    "rows": [
-     [
-      "c"
-     ]
-    ],
-    "answers": [
-     7.071067811865
-    ],
-    "tolerance": 0.005,
-    "solution": [
-     "The hypotenuse is the leg times \\(\\sqrt2\\).\n\n\\[\n\\begin{aligned}\nc &= 5\\times\\sqrt2 \\\\\n&= \\boxed{5\\sqrt2}\n\\end{aligned}\n\\]"
-    ],
-    "root": true,
-    "figure": "3-3-turn-45.svg",
-    "figure_alt": "A right triangle with a 45 degree angle. One leg is 5 and the hypotenuse is marked with a question mark."
-   }
-  },
-  {
-   "title": "45°: from the hypotenuse back to the leg",
-   "prompt": "- From leg to hypotenuse: \\(\\times\\sqrt2\\).\n- Back from hypotenuse to leg: \\(\\div\\sqrt2\\).",
-   "figure": "3-3-arrows.svg",
-   "figure_alt": "An arrow from leg to hypotenuse says times root 2. An arrow back says divide by root 2.",
-   "example": "**Example:** a 45° triangle has hypotenuse \\(3\\sqrt2\\). Find the leg.",
-   "steps": [
-    "\\[\n\\begin{aligned}\n\\text{leg} &= 3\\sqrt2\\div\\sqrt2 \\\\\n&= \\boxed{3}\n\\end{aligned}\n\\]"
-   ],
-   "practice": {
-    "intro": "The hypotenuse is \\(8\\sqrt2\\). Find the leg \\(a\\).",
+    "intro": "The angle at the bottom is about 53° and the hypotenuse is 20. Find the leg \\(a\\) across from 53°.",
     "head": [
      "Question",
      "Answer"
@@ -125,46 +93,48 @@
      ]
     ],
     "answers": [
-     8.0
+     16.0
     ],
     "tolerance": 0.005,
     "solution": [
-     "\\[\n\\begin{aligned}\na &= 8\\sqrt2\\div\\sqrt2 \\\\\n&= \\boxed{8}\n\\end{aligned}\n\\]"
+     "How many times bigger than 5 is the hypotenuse?\n\n\\[\n\\begin{aligned}\n20\\div5 &= 4\n\\end{aligned}\n\\]",
+     "Across from 53° is the side 4. Multiply it by 4.\n\n\\[\n\\begin{aligned}\na &= 4\\times4 \\\\\n&= \\boxed{16}\n\\end{aligned}\n\\]"
     ],
-    "figure": "3-3-turn-back.svg",
-    "figure_alt": "A right triangle with a 45 degree angle. The hypotenuse is 8 root 2 and one leg is a."
+    "figure": "3-3-turn-345.svg",
+    "figure_alt": "A right triangle with an angle of about 53 degrees at the bottom. The hypotenuse is 20. The upright leg, across from 53 degrees, is a."
    }
   },
   {
-   "title": "45°: when the hypotenuse is 1",
-   "prompt": "- Divide by \\(\\sqrt2\\) as before.\n- Now a root is at the bottom. Multiply top and bottom by \\(\\sqrt2\\).",
-   "figure": "3-3-45-one.svg",
-   "figure_alt": "A right triangle with two 45 degree angles and hypotenuse 1. Both legs are marked with question marks.",
-   "example": "**Example:** the hypotenuse is 1. Find the leg.",
+   "title": "The 5-12-13 triangle",
+   "prompt": "- The sides are 5, 12 and 13. Check: \\(5^2+12^2=25+144=169=13^2\\).\n- 13 is the hypotenuse. 5 is the **short** leg, 12 is the **long** leg.\n- Same angles, bigger triangle: all three sides are times the same number.",
+   "figure": "3-3-51213.svg",
+   "figure_alt": "A right triangle with legs 12 and 5 and hypotenuse 13.",
+   "example": "**Example:** the short leg is 10 and the hypotenuse is 26. Find the long leg.",
    "steps": [
-    "\\[\n\\begin{aligned}\n\\text{leg} &= \\frac{1}{\\sqrt2} \\\\\n&= \\frac{1\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+    "How many times bigger is the triangle?\n\n\\[\n\\begin{aligned}\n10\\div5 &= 2 \\\\\n26\\div13 &= 2\n\\end{aligned}\n\\]",
+    "Multiply the long leg 12 by 2.\n\n\\[\n\\begin{aligned}\n\\text{long leg} &= 12\\times2 \\\\\n&= \\boxed{24}\n\\end{aligned}\n\\]"
    ],
    "practice": {
-    "intro": "The hypotenuse is 10. Find the leg \\(a\\). Use the **√** button for a square root.",
+    "intro": "The short leg is 15 and the hypotenuse is 39. Find the long leg \\(b\\).",
     "head": [
      "Question",
      "Answer"
     ],
     "rows": [
      [
-      "a"
+      "b"
      ]
     ],
     "answers": [
-     7.071067811865
+     36.0
     ],
     "tolerance": 0.005,
     "solution": [
-     "\\[\n\\begin{aligned}\na &= \\frac{10}{\\sqrt2} \\\\\n&= \\frac{10\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\frac{10\\sqrt2}{2} \\\\\n&= \\boxed{5\\sqrt2}\n\\end{aligned}\n\\]"
+     "How many times bigger is the triangle?\n\n\\[\n\\begin{aligned}\n15\\div5 &= 3 \\\\\n39\\div13 &= 3\n\\end{aligned}\n\\]",
+     "Multiply the long leg 12 by 3.\n\n\\[\n\\begin{aligned}\nb &= 12\\times3 \\\\\n&= \\boxed{36}\n\\end{aligned}\n\\]"
     ],
-    "root": true,
-    "figure": "3-3-turn-ten.svg",
-    "figure_alt": "A right triangle with a 45 degree angle. The hypotenuse is 10 and one leg is a."
+    "figure": "3-3-turn-51213.svg",
+    "figure_alt": "A right triangle. The short leg is 15, the hypotenuse is 39 and the long leg is b."
    }
   },
   {
@@ -204,6 +174,39 @@
     "root": true,
     "figure": "3-3-turn-30-60.svg",
     "figure_alt": "A right triangle with a 30 degree angle. The side across from 30 degrees is 7, the hypotenuse is a and the other leg is b."
+   }
+  },
+  {
+   "title": "The 45° triangle: 1 : 1 : √2",
+   "prompt": "- The angles are 45°, 45° and 90°. It is half of a square, so the two legs are **equal**.\n- From leg to hypotenuse: \\(\\times\\sqrt2\\). Back from hypotenuse to leg: \\(\\div\\sqrt2\\).\n- A root at the bottom: multiply top and bottom by \\(\\sqrt2\\).",
+   "figure": "3-3-45.svg",
+   "figure_alt": "A right triangle with two 45 degree angles. Both legs are 1 and the hypotenuse is root 2.",
+   "example": "**Example:** the hypotenuse is 1. Find the leg.",
+   "steps": [
+    "Where does \\(\\sqrt2\\) come from? Use legs 1 and 1.\n\n\\[\n\\begin{aligned}\nc^2 &= 1^2+1^2 \\\\\n&= 2 \\\\\nc &= \\sqrt2\n\\end{aligned}\n\\]",
+    "Back from the hypotenuse 1 to the leg: divide by \\(\\sqrt2\\).\n\n\\[\n\\begin{aligned}\n\\text{leg} &= \\frac{1}{\\sqrt2} \\\\\n&= \\frac{1\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\boxed{\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "The hypotenuse is 10. Find the leg \\(a\\). Use the **√** button for a square root.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "a"
+     ]
+    ],
+    "answers": [
+     7.071067811865
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "\\[\n\\begin{aligned}\na &= \\frac{10}{\\sqrt2} \\\\\n&= \\frac{10\\times\\sqrt2}{\\sqrt2\\times\\sqrt2} \\\\\n&= \\frac{10\\sqrt2}{2} \\\\\n&= \\boxed{5\\sqrt2}\n\\end{aligned}\n\\]"
+    ],
+    "root": true,
+    "figure": "3-3-turn-ten.svg",
+    "figure_alt": "A right triangle with a 45 degree angle. The hypotenuse is 10 and one leg is a."
    }
   },
   {
@@ -325,6 +328,40 @@
     "root": true,
     "figure": "3-3-turn-120.svg",
     "figure_alt": "A circle of radius 10. A line at 120 degrees points left and up to P. The side across is x and the side up is y."
+   }
+  },
+  {
+   "title": "53° on the unit circle: 3-4-5 with hypotenuse 1",
+   "prompt": "- Divide every side of the 3-4-5 triangle by 5. Now the hypotenuse is 1: the sides are \\(\\frac35\\), \\(\\frac45\\) and 1.\n- Put it in the unit circle at about 53°: across is \\(\\cos 53^\\circ\\), up is \\(\\sin 53^\\circ\\).\n- For other quadrants: same triangle, then + or −, then times \\(r\\).",
+   "figure": "3-3-unit-53.svg",
+   "figure_alt": "A circle of radius 1. A line at about 53 degrees meets it at P. The side across is cos 53 degrees and the side up is sin 53 degrees.",
+   "example": "**Example:** find \\(\\cos 53^\\circ\\) and \\(\\sin 53^\\circ\\).",
+   "steps": [
+    "Divide 3, 4 and 5 by 5, so the hypotenuse is 1.",
+    "At 53° the side across is the 3 and the side up is the 4 (across from 53°).\n\n\\[\n\\begin{aligned}\n\\cos 53^\\circ &\\approx \\boxed{\\frac35} \\\\\n\\sin 53^\\circ &\\approx \\boxed{\\frac45}\n\\end{aligned}\n\\]"
+   ],
+   "practice": {
+    "intro": "The radius is 10 and the angle is about \\(127^\\circ\\). Find \\(x\\). Type a whole number.",
+    "head": [
+     "Question",
+     "Answer"
+    ],
+    "rows": [
+     [
+      "x"
+     ]
+    ],
+    "answers": [
+     -6.0
+    ],
+    "tolerance": 0.005,
+    "solution": [
+     "How far is the line from 180°?\n\n\\[\n\\begin{aligned}\n\\text{reference angle} &= 180^\\circ-127^\\circ \\\\\n&= 53^\\circ\n\\end{aligned}\n\\]",
+     "The line points left, so cos is minus.\n\n\\[\n\\begin{aligned}\n\\cos 127^\\circ &\\approx -\\frac35\n\\end{aligned}\n\\]",
+     "Multiply by 10.\n\n\\[\n\\begin{aligned}\nx &= 10\\times\\left(-\\frac35\\right) \\\\\n&= \\boxed{-6}\n\\end{aligned}\n\\]"
+    ],
+    "figure": "3-3-turn-127.svg",
+    "figure_alt": "A circle of radius 10. A line at about 127 degrees points left and up to P. The side across is x and the side up is y."
    }
   }
  ],
