@@ -47,14 +47,14 @@ The hypotenuse is 12. Find the leg $a$.
 
 ## 3. Cosine in another quadrant
 
-Find $\cos 225^\circ$. In the exam: $\cos\frac{5\pi}{4}$.
+Find $\cos 150^\circ$. In the exam: $\cos\frac{5\pi}{6}$.
 
-![A circle of radius 1. A line at 225 degrees points left and down.](media/3-3-q3.svg)
+![A circle of radius 1. A line at 150 degrees points left and a little up.](media/3-3-q3.svg)
 
-- **A.** $-\frac{\sqrt2}{2}$
-- **B.** $\frac{\sqrt2}{2}$
+- **A.** $-\frac{\sqrt3}{2}$
+- **B.** $\frac{\sqrt3}{2}$
 - **C.** $-\frac12$
-- **D.** $-\frac{\sqrt3}{2}$
+- **D.** $-\frac{\sqrt2}{2}$
 
 ## 4. A point on the unit circle
 
@@ -69,14 +69,14 @@ P is on the unit circle at $300^\circ$. In the exam: $\theta=\frac{5\pi}{3}$. Fi
 
 ## 5. A bigger circle
 
-The radius is 12 and the angle is $135^\circ$. In the exam: $\theta=\frac{3\pi}{4}$. Find P.
+The radius is 10 and the angle is about $127^\circ$, which is $180^\circ-53^\circ$. Find P.
 
-![A circle of radius 12. A line at 135 degrees points left and up to P.](media/3-3-q5.svg)
+![A circle of radius 10. A line at about 127 degrees points left and up to P.](media/3-3-q5.svg)
 
-- **A.** $(6\sqrt2,6\sqrt2)$
-- **B.** $(-6\sqrt2,6\sqrt2)$
-- **C.** $\left(-\frac{\sqrt2}{2},\frac{\sqrt2}{2}\right)$
-- **D.** $(-6\sqrt2,-6\sqrt2)$
+- **A.** $(6,8)$
+- **B.** $(-6,8)$
+- **C.** $(-8,6)$
+- **D.** $\left(-\frac35,\frac45\right)$
 
 ---
 
@@ -118,13 +118,13 @@ $$
 
 6 is the short leg, across from 30°.
 
-**3. A — 45° past 180°, pointing left**
+**3. A — 30° short of 180°, pointing left**
 
 $$
 \begin{aligned}
-\text{reference angle} &= 225^\circ-180^\circ \\
-&= 45^\circ \\
-\cos 45^\circ &= \frac{\sqrt2}{2}
+\text{reference angle} &= 180^\circ-150^\circ \\
+&= 30^\circ \\
+\cos 30^\circ &= \frac{\sqrt3}{2}
 \end{aligned}
 $$
 
@@ -132,11 +132,11 @@ The line points left, so cos is minus.
 
 $$
 \begin{aligned}
-\cos 225^\circ &= \boxed{-\frac{\sqrt2}{2}}
+\cos 150^\circ &= \boxed{-\frac{\sqrt3}{2}}
 \end{aligned}
 $$
 
-$\frac{\sqrt2}{2}$ forgets the minus sign.
+$\frac{\sqrt3}{2}$ forgets the minus sign. $-\frac12$ is the size of sin 30°, not cos 30°.
 
 **4. C — Right is plus, down is minus**
 
@@ -157,21 +157,21 @@ $$
 
 $\left(\frac{\sqrt3}{2},-\frac12\right)$ swaps cos and sin. It is the point for 330°.
 
-**5. B — Unit circle point × 12**
+**5. B — 3-4-5 point × 10**
 
-The reference angle is 45°. The line points left and up: cos is minus, sin is plus.
+The reference angle is 53°. From the 3-4-5 triangle: $\cos 53^\circ\approx\frac35$ and $\sin 53^\circ\approx\frac45$. The line points left and up: cos is minus, sin is plus.
 
 $$
 \begin{aligned}
-x &= 12\times\left(-\frac{\sqrt2}{2}\right) \\
-&= -6\sqrt2 \\
-y &= 12\times\frac{\sqrt2}{2} \\
-&= 6\sqrt2
+x &= 10\times\left(-\frac35\right) \\
+&= -6 \\
+y &= 10\times\frac45 \\
+&= 8
 \end{aligned}
 $$
 
-$\boxed{P=(-6\sqrt2,6\sqrt2)}$
+$\boxed{P=(-6,8)}$
 
-$\left(-\frac{\sqrt2}{2},\frac{\sqrt2}{2}\right)$ is the point on the unit circle. It still needs × 12.
+(−8, 6) swaps cos and sin. $\left(-\frac35,\frac45\right)$ is the point on the unit circle. It still needs × 10.
 
 </details>

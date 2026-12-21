@@ -3,7 +3,7 @@
  "title": "AP Precalculus 3.3 — Sine and Cosine Function Values",
  "course": "AP Precalculus",
  "unit": "3.3",
- "question": "Use two special triangles to find exact sin and cos values.",
+ "question": "Use the special triangles (30°–60°, 45°, 3-4-5, 5-12-13) to find sin and cos values.",
  "intro": "**Words:**\n\n- **legs**: the two sides that make the right angle\n- **hypotenuse**: the longest side, across from the right angle\n- **unit circle**: the circle with centre (0, 0) and radius 1\n- **quadrants**: the four quarters of the page, I to IV\n- **reference angle**: the small angle between the line and the x-axis\n\nThe Material page shows each word in a picture. Give exact values: keep the square root.",
  "questions": [
   {
@@ -41,18 +41,18 @@
   {
    "title": "Cosine in another quadrant",
    "type": "mcq",
-   "prompt": "Find \\(\\cos 225^\\circ\\). In the exam: \\(\\cos\\frac{5\\pi}{4}\\).",
+   "prompt": "Find \\(\\cos 150^\\circ\\). In the exam: \\(\\cos\\frac{5\\pi}{6}\\).",
    "figure": "3-3-q3.svg",
-   "figure_alt": "A circle of radius 1. A line at 225 degrees points left and down.",
+   "figure_alt": "A circle of radius 1. A line at 150 degrees points left and a little up.",
    "choices": [
-    "\\(-\\frac{\\sqrt2}{2}\\)",
-    "\\(\\frac{\\sqrt2}{2}\\)",
+    "\\(-\\frac{\\sqrt3}{2}\\)",
+    "\\(\\frac{\\sqrt3}{2}\\)",
     "\\(-\\frac12\\)",
-    "\\(-\\frac{\\sqrt3}{2}\\)"
+    "\\(-\\frac{\\sqrt2}{2}\\)"
    ],
    "answer": "A",
-   "solution_title": "45° past 180°, pointing left",
-   "solution": "\\[\n\\begin{aligned}\n\\text{reference angle} &= 225^\\circ-180^\\circ \\\\\n&= 45^\\circ \\\\\n\\cos 45^\\circ &= \\frac{\\sqrt2}{2}\n\\end{aligned}\n\\]\n\nThe line points left, so cos is minus.\n\n\\[\n\\begin{aligned}\n\\cos 225^\\circ &= \\boxed{-\\frac{\\sqrt2}{2}}\n\\end{aligned}\n\\]\n\n\\(\\frac{\\sqrt2}{2}\\) forgets the minus sign."
+   "solution_title": "30° short of 180°, pointing left",
+   "solution": "\\[\n\\begin{aligned}\n\\text{reference angle} &= 180^\\circ-150^\\circ \\\\\n&= 30^\\circ \\\\\n\\cos 30^\\circ &= \\frac{\\sqrt3}{2}\n\\end{aligned}\n\\]\n\nThe line points left, so cos is minus.\n\n\\[\n\\begin{aligned}\n\\cos 150^\\circ &= \\boxed{-\\frac{\\sqrt3}{2}}\n\\end{aligned}\n\\]\n\n\\(\\frac{\\sqrt3}{2}\\) forgets the minus sign. \\(-\\frac12\\) is the size of sin 30°, not cos 30°."
   },
   {
    "title": "A point on the unit circle",
@@ -73,18 +73,18 @@
   {
    "title": "A bigger circle",
    "type": "mcq",
-   "prompt": "The radius is 12 and the angle is \\(135^\\circ\\). In the exam: \\(\\theta=\\frac{3\\pi}{4}\\). Find P.",
+   "prompt": "The radius is 10 and the angle is about \\(127^\\circ\\), which is \\(180^\\circ-53^\\circ\\). Find P.",
    "figure": "3-3-q5.svg",
-   "figure_alt": "A circle of radius 12. A line at 135 degrees points left and up to P.",
+   "figure_alt": "A circle of radius 10. A line at about 127 degrees points left and up to P.",
    "choices": [
-    "\\((6\\sqrt2,6\\sqrt2)\\)",
-    "\\((-6\\sqrt2,6\\sqrt2)\\)",
-    "\\(\\left(-\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2}\\right)\\)",
-    "\\((-6\\sqrt2,-6\\sqrt2)\\)"
+    "\\((6,8)\\)",
+    "\\((-6,8)\\)",
+    "\\((-8,6)\\)",
+    "\\(\\left(-\\frac35,\\frac45\\right)\\)"
    ],
    "answer": "B",
-   "solution_title": "Unit circle point × 12",
-   "solution": "The reference angle is 45°. The line points left and up: cos is minus, sin is plus.\n\n\\[\n\\begin{aligned}\nx &= 12\\times\\left(-\\frac{\\sqrt2}{2}\\right) \\\\\n&= -6\\sqrt2 \\\\\ny &= 12\\times\\frac{\\sqrt2}{2} \\\\\n&= 6\\sqrt2\n\\end{aligned}\n\\]\n\n\\(\\boxed{P=(-6\\sqrt2,6\\sqrt2)}\\)\n\n\\(\\left(-\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2}\\right)\\) is the point on the unit circle. It still needs × 12."
+   "solution_title": "3-4-5 point × 10",
+   "solution": "The reference angle is 53°. From the 3-4-5 triangle: \\(\\cos 53^\\circ\\approx\\frac35\\) and \\(\\sin 53^\\circ\\approx\\frac45\\). The line points left and up: cos is minus, sin is plus.\n\n\\[\n\\begin{aligned}\nx &= 10\\times\\left(-\\frac35\\right) \\\\\n&= -6 \\\\\ny &= 10\\times\\frac45 \\\\\n&= 8\n\\end{aligned}\n\\]\n\n\\(\\boxed{P=(-6,8)}\\)\n\n(−8, 6) swaps cos and sin. \\(\\left(-\\frac35,\\frac45\\right)\\) is the point on the unit circle. It still needs × 10."
   }
  ],
  "link": [
