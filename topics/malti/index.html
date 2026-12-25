@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Malti">
+<meta name="description" content="Maltese word practice in sets of 20 words by category.">
+<meta name="color-scheme" content="light dark">
+<title>Malti words</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  --bg: #f4f6fb; --card: #ffffff; --ink: #161a23; --muted: #5b6375; --line: #dde2ec; --soft: #eef1f7;
+  --accent: #2f5bea; --accent-ink: #ffffff; --accent-soft: #e7edfd;
+  --ok: #1d7f47; --ok-soft: #e4f4eb; --bad: #c3303b; --bad-soft: #fcebed;
+  --shadow: 0 1px 2px rgba(20, 28, 45, .05), 0 6px 18px rgba(20, 28, 45, .06);
+  --radius: 16px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e1117; --card: #171b23; --ink: #e7eaf1; --muted: #9ba3b4; --line: #2a303b; --soft: #1f242e;
+    --accent: #7c98ff; --accent-ink: #0b0e14; --accent-soft: #1c2542;
+    --ok: #52c98f; --ok-soft: #12291f; --bad: #ff7d87; --bad-soft: #341a1f;
+    --shadow: none;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; overflow-wrap: break-word;
+}
+a { color: var(--accent); }
+button, textarea { font: inherit; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+h1:focus, .feedback:focus { outline: none; }
+.wrap {
+  max-width: 640px; margin: 0 auto;
+  padding: calc(12px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right))
+           calc(112px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+}
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px; margin-top: 12px; }
+.muted { color: var(--muted); }
+.small { font-size: 15px; }
+.num { font-variant-numeric: tabular-nums; }
+h1 { font-size: 26px; line-height: 1.2; letter-spacing: -.01em; }
+h2 { font-size: 19px; line-height: 1.3; }
+.bar { height: 8px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+.bar.full > i { background: var(--ok); }
+
+.btn {
+  display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; padding: 10px 16px;
+  border: 1.5px solid transparent; border-radius: 14px; font-weight: 650; text-align: center; text-decoration: none;
+  cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.btn.primary { background: var(--accent); color: var(--accent-ink); }
+.btn.secondary { background: var(--card); border-color: var(--line); color: var(--ink); }
+.btn.danger { background: var(--card); border-color: var(--bad); color: var(--bad); }
+.btn:disabled { opacity: .45; cursor: default; }
+.btn.two { flex-direction: column; line-height: 1.3; }
+.btn.two small { font-size: 14px; font-weight: 500; opacity: .9; }
+.stack { display: grid; gap: 10px; margin-top: 16px; }
+
+.total { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 14px 0 8px; }
+.total b { font-size: 34px; line-height: 1.1; letter-spacing: -.02em; }
+.today { margin-top: 14px; }
+.days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 12px; text-align: center; list-style: none; }
+.days li { padding: 6px 0; border-radius: 10px; background: var(--soft); color: var(--muted); font-size: 13px; line-height: 1.3; }
+.days b { display: block; font-size: 17px; }
+.days .some b { color: var(--ok); }
+.days .now { outline: 1.5px solid var(--accent); outline-offset: -1.5px; }
+
+details.part { margin-top: 12px; }
+details.part > summary {
+  display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 8px 14px; cursor: pointer; list-style: none;
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+}
+summary::-webkit-details-marker { display: none; }
+details.part > summary::after, .fold > summary::after { content: "+"; margin-left: auto; font-size: 22px; line-height: 1; color: var(--muted); }
+details.part[open] > summary::after, .fold[open] > summary::after { content: "\2212"; }
+.part .cap { min-width: 0; line-height: 1.35; }
+.part .cap b, .part .cap span { display: block; }
+.cat { padding: 14px 14px 6px; }
+.cat > header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.cat .lvl { flex: none; }
+.setrow {
+  display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 6px 0; color: var(--ink); text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.setrow + .setrow { border-top: 1px solid var(--line); }
+.setrow .name { flex: none; font-weight: 650; color: var(--accent); }
+.setrow .fact { min-width: 0; font-size: 15px; color: var(--muted); }
+.tag { flex: none; margin-left: auto; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 650; background: var(--soft); color: var(--muted); }
+.tag.progress { background: var(--accent-soft); color: var(--accent); }
+.tag.done { background: var(--ok-soft); color: var(--ok); }
+
+.topbar {
+  position: sticky; top: 0; z-index: 5; margin: calc(-12px - env(safe-area-inset-top)) -16px 0;
+  padding: calc(6px + env(safe-area-inset-top)) 16px 10px; background: var(--bg);
+}
+.topbar .row { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; color: var(--muted); }
+.quit {
+  flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin-left: -12px; border-radius: 10px;
+  color: var(--muted); font-size: 22px; line-height: 1; text-decoration: none;
+}
+.topbar .count { margin-left: auto; flex: none; font-weight: 650; color: var(--ink); }
+.topbar .where { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.back { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+
+.word { font-size: 38px; line-height: 1.2; font-weight: 700; letter-spacing: -.01em; }
+.word.long { font-size: 29px; }
+.kindline { margin-top: 6px; color: var(--muted); }
+.forms { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin-top: 14px; }
+.forms dt { color: var(--muted); font-size: 15px; line-height: 1.7; }
+.forms dd { font-weight: 550; }
+.sentence { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 20px; line-height: 1.4; }
+.sentence b { color: var(--accent); }
+.reveal { margin-top: 16px; min-height: 104px; border-radius: 14px; }
+button.reveal { width: 100%; border: 1.5px dashed var(--line); background: var(--soft); color: var(--accent); font-weight: 650; cursor: pointer; }
+div.reveal { padding: 14px; background: var(--accent-soft); }
+.reveal .en { font-size: 21px; font-weight: 650; line-height: 1.35; }
+.doubt { margin-top: 10px; font-size: 14px; color: var(--muted); }
+
+.ask { color: var(--muted); font-size: 15px; }
+.prompt { margin-top: 6px; font-size: 30px; line-height: 1.25; font-weight: 700; }
+.prompt.long { font-size: 22px; line-height: 1.35; font-weight: 650; }
+.choices { display: grid; gap: 10px; margin-top: 14px; }
+.choice {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 10px 14px;
+  border: 1.5px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink);
+  font-size: 19px; line-height: 1.3; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.choice > span:nth-child(2) { min-width: 0; }
+.choice .key {
+  flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px;
+  background: var(--soft); color: var(--muted); font-size: 15px; font-weight: 650;
+}
+.choice:disabled { cursor: default; opacity: 1; color: var(--ink); }
+.choice.right { border-color: var(--ok); background: var(--ok-soft); }
+.choice.wrong { border-color: var(--bad); background: var(--bad-soft); }
+.choice.right .key { background: var(--ok); color: var(--card); }
+.choice.wrong .key { background: var(--bad); color: var(--card); }
+.choice.rest { color: var(--muted); }
+@media (hover: hover) { .choice:not(:disabled):hover { border-color: var(--accent); } }
+.feedback { margin-top: 14px; padding: 14px; border-radius: 14px; scroll-margin-bottom: calc(96px + env(safe-area-inset-bottom)); }
+.feedback.ok { background: var(--ok-soft); }
+.feedback.bad { background: var(--bad-soft); }
+.feedback .verdict { font-weight: 700; }
+.feedback.ok .verdict { color: var(--ok); }
+.feedback.bad .verdict { color: var(--bad); }
+.feedback .ex { margin-top: 8px; }
+
+.actions {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; background: var(--bg); border-top: 1px solid var(--line);
+  padding: 10px calc(16px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+}
+.actions > div { display: flex; gap: 10px; max-width: 608px; margin: 0 auto; }
+.actions .narrow { flex: 0 0 34%; }
+
+.score { font-size: 46px; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
+.list { list-style: none; margin-top: 8px; }
+.list li { display: flex; align-items: baseline; gap: 12px; padding: 9px 0; border-top: 1px solid var(--line); }
+.list li:first-child { border-top: 0; }
+.list b { flex: 0 1 46%; min-width: 0; }
+.list li > span { flex: 1 1 0; min-width: 0; color: var(--muted); }
+.list i { flex: none; font-style: normal; font-size: 14px; color: var(--muted); }
+.list i.got { color: var(--ok); }
+.fold > summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; list-style: none; font-weight: 650; }
+textarea { width: 100%; min-height: 84px; margin-top: 10px; padding: 10px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--ink); font: 16px/1.35 ui-monospace, Menlo, Consolas, monospace; word-break: break-all; }
+.foot { margin-top: 22px; text-align: center; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main id="app" class="wrap"><noscript>This page needs JavaScript.</noscript></main>
+<script type="application/json" id="hub-data">{"version":"5aadec2f54ce","kinds":[{"id":"mt-en","title":"Maltese to English","question":"What does this Maltese word mean?"},{"id":"en-mt","title":"English to Maltese","question":"Which is the Maltese for this?"},{"id":"cloze","title":"Missing word","question":"Which word is missing?"}],"categories":[{"id":"greetings","title":"Greetings and politeness","level_from":"A1","level_to":"A2","file":"data/greetings.json?v=2fc79e7b86","sets":[{"id":"greetings-1","words":["bongu-expr","bonswa-expr","il-lejl-it-tajjeb-expr","il-jum-it-tajjeb-expr","il-waranofsinhar-it-tajjeb-expr","sahha-expr","lilek-ukoll-expr","merhba-expr","grazzi-expr","grazzi-hafna-expr","ta-xejn-expr","jekk-joghgbok-expr","skuzi-expr","jiddispjacini-expr","kif-int-expr","x-jismek-expr","ghandi-pjacir-expr","awguri-expr","iva-part","le-part"]}]},{"id":"numbers-1","title":"Numbers 1 to 20","level_from":"A1","level_to":"A1","file":"data/numbers-1.json?v=6863146297","sets":[{"id":"numbers-1-1","words":["wiehed-num","tnejn-num","tlieta-num","erbgha-num","hamsa-num","sitta-num","sebgha-num","tmienja-num","disgha-num","ghaxra-num","hdax-num","tnax-num","tlettax-num","erbatax-num","hmistax-num","sittax-num","sbatax-num","tmintax-num","dsatax-num","ghoxrin-num"]}]},{"id":"numbers-2","title":"Numbers from 30 and ordinals","level_from":"A1","level_to":"A2","file":"data/numbers-2.json?v=c85f18d896","sets":[{"id":"numbers-2-1","words":["tletin-num","erbghin-num","hamsin-num","sittin-num","sebghin-num","tmenin-num","disghin-num","mija-num","mitejn-num","elf-num","miljun-n","nofs-n","kwart-n","ewwel-num","tieni-num","tielet-num","raba-num","hames-num","ghaxar-num","ahhar-num"]}]},{"id":"days-months","title":"Days and months","level_from":"A1","level_to":"A1","file":"data/days-months.json?v=7e24c7b5a9","sets":[{"id":"days-months-1","words":["it-tnejn-n","it-tlieta-n","l-erbgha-n","il-hamis-n","il-gimgha-n","is-sibt-n","il-hadd-n","jannar-n","frar-n","marzu-n","april-n","mejju-n","gunju-n","lulju-n","awwissu-n","settembru-n","ottubru-n","novembru-n","dicembru-n","gimgha-n"]}]},{"id":"time","title":"Clock and time words","level_from":"A1","level_to":"A2","file":"data/time.json?v=feb98262c9","sets":[{"id":"time-1","words":["siegha-n","minuta-n","hin-n","zmien-n","illum-adv","ghada-adv","ilbierah-adv","pitghada-adv","issa-adv","dalwaqt-adv","kmieni-adv","tard-adv","filghodu-adv","waranofsinhar-n","filghaxija-adv","billejl-adv","nofsinhar-n","gurnata-n","kuljum-adv","lejl-n"]}]},{"id":"question-words","title":"Question words and short questions","level_from":"A1","level_to":"A2","file":"data/question-words.json?v=dd0fadc41c","sets":[{"id":"question-words-1","words":["x-int","b-xiex-int","min-int","fejn-int","meta-int","kif-int","ghaliex-int","ghalfejn-int","kemm-int","liema-int","xhin-int","minn-fejn-int","ta-min-int","ma-min-int","kemm-il-darba-expr","x-hin-hu-expr","kemm-jiswa-expr","fejn-toqghod-expr","kemm-ghandek-zmien-expr","xi-trid-expr"]}]},{"id":"pronouns","title":"Pronouns and pointing words","level_from":"A1","level_to":"A2","file":"data/pronouns.json?v=1e292f091a","sets":[{"id":"pronouns-1","words":["jien-pron","int-pron","hu-pron","hi-pron","ahna-pron","intom-pron","huma-pron","dan-pron","din-pron","dawn-pron","dak-pron","dik-pron","dawk-pron","hadd-pron","xi-hadd-pron","xejn-pron","xi-haga-pron","kulhadd-pron","kollox-pron","tieghi-pron"]}]},{"id":"family","title":"Family","level_from":"A1","level_to":"A2","file":"data/family.json?v=b7be0fcb7a","sets":[{"id":"family-1","words":["familja-n","omm-n","missier-n","genituri-n","oht-n","hu-n","ahwa-n","iben-n","bint-n","nannu-n","nanna-n","ziju-n","zija-n","kugin-n","kugina-n","neputi-n","neputija-n","gharus-n","gharusa-n","tieg-n"]}]},{"id":"people","title":"People and describing them","level_from":"A1","level_to":"B1","file":"data/people.json?v=73c0d2fdc0","sets":[{"id":"people-1","words":["ragel-n","mara-n","tifel-n","tifla-n","tarbija-n","habib-n","gar-n","persuna-n","nies-n","isem-n","kunjom-n","eta-n","zaghzugh-n","adult-n","xih-n","anzjan-adj","barrani-n","malti-adj","sinjur-n","sinjura-n"]}]},{"id":"body","title":"The body","level_from":"A1","level_to":"A2","file":"data/body.json?v=a8c2ced06d","sets":[{"id":"body-1","words":["ras-n","wicc-n","ghajn-n","widna-n","mnieher-n","halq-n","sinna-n","ilsien-n","xaghar-n","ghonq-n","driegh-n","id-n","saba-n","sider-n","zaqq-n","dahar-n","rigel-n","sieq-n","qalb-n","mohh-n"]}]},{"id":"food-drink","title":"Food and drink","level_from":"A1","level_to":"A2","file":"data/food-drink.json?v=2294526f75","sets":[{"id":"food-drink-1","words":["hobz-n","halib-n","ilma-n","kafe-n","te-n","birra-n","meraq-n","gobon-n","hut-n","laham-n","tigieg-n","bajda-n","zokkor-n","kiel-v","xorob-v","melh-n","tajjeb-adj","helu-adj","shun-adj","kiesah-adj"]}]},{"id":"fruit-vegetables","title":"Fruit and vegetables","level_from":"A1","level_to":"A2","file":"data/fruit-vegetables.json?v=efe0ae6389","sets":[{"id":"fruit-vegetables-1","words":["frott-n","haxix-n","tuffieha-n","laringa-n","lumija-n","banana-n","hawha-n","langasa-n","frawla-n","gheneb-n","bettieha-n","cirasa-n","tadama-n","patata-n","basla-n","tewm-n","karrotta-n","hjara-n","kabocca-n","zebbuga-n"]}]},{"id":"cooking-eating-out","title":"Cooking and eating out","level_from":"A2","level_to":"B1","file":"data/cooking-eating-out.json?v=e5d9667ae4","sets":[{"id":"cooking-eating-out-1","words":["sajjar-v","qela-v","ghalla-v","ordna-v","ristorant-n","menu-n","wejter-n","kont-n","ricetta-n","ingredjent-n","borma-n","tagen-n","ikla-n","kolazzjon-n","ikla-ta-nofsinhar-n","ikla-ta-filghaxija-n","dezerta-n","zalza-n","moqli-adj","mixwi-adj"]}]},{"id":"home","title":"The home","level_from":"A1","level_to":"A2","file":"data/home.json?v=cefd73c6d6","sets":[{"id":"home-1","words":["dar-n","appartament-n","kamra-n","kcina-n","kamra-tas-sodda-n","kamra-tal-banju-n","salott-n","bieb-n","tieqa-n","hajt-n","saqaf-n","art-n","tarag-n","bejt-n","gallarija-n","bitha-n","garaxx-n","sular-n","lift-n","gnien-n"]}]},{"id":"furniture-objects","title":"Furniture and household things","level_from":"A1","level_to":"A2","file":"data/furniture-objects.json?v=a44c72667e","sets":[{"id":"furniture-objects-1","words":["mejda-n","siggu-n","sodda-n","sufan-n","gwardarobba-n","xkaffa-n","mera-n","lampa-n","cavetta-n","platt-n","tazza-n","furketta-n","sikkina-n","mgharfa-n","flixkun-n","frigg-n","forn-n","xugaman-n","sapuna-n","arlogg-n"]}]},{"id":"clothes","title":"Clothes","level_from":"A1","level_to":"A2","file":"data/clothes.json?v=1517f12291","sets":[{"id":"clothes-1","words":["hwejjeg-n","qmis-n","flokk-n","qalziet-n","libsa-n","dublett-n","gakketta-n","kowt-n","gersi-n","zarbun-n","sandli-n","kalzetta-n","kappell-n","beritta-n","ingwanti-n","nuccali-n","malja-n","daqs-n","libes-v","nehha-v"]}]},{"id":"colours-shapes","title":"Colours and shapes","level_from":"A1","level_to":"A2","file":"data/colours-shapes.json?v=26824ab9f2","sets":[{"id":"colours-shapes-1","words":["abjad-adj","iswed-adj","ahmar-adj","ahdar-adj","isfar-adj","blu-adj","griz-adj","kannella-adj","roza-adj","orangjo-adj","vjola-adj","celesti-adj","kulur-n","car-adj","skur-adj","tond-adj","cirku-n","kwadru-n","trijangolu-n","linja-n"]}]},{"id":"weather-seasons","title":"Weather and seasons","level_from":"A1","level_to":"A2","file":"data/weather-seasons.json?v=6e63295e47","sets":[{"id":"weather-seasons-1","words":["temp-n","xemx-n","xita-n","rih-n","sajf-n","xitwa-n","rebbiegha-n","harifa-n","bard-n","shana-n","shaba-n","maltempata-n","silg-n","borra-n","cpar-n","qawsalla-n","xemxi-adj","imsahhab-adj","temperatura-n","stagun-n"]}]},{"id":"transport","title":"Transport","level_from":"A1","level_to":"A2","file":"data/transport.json?v=f2ad34d9c5","sets":[{"id":"transport-1","words":["karozza-n","xarabank-n","biljett-n","stejg-n","rota-n","taxi-n","vapur-n","ajruplan-n","mutur-n","trakk-n","vann-n","lanca-n","ferrovija-n","sewwieq-n","passiggier-n","licenzja-n","petrol-n","parkegg-n","sewqan-n","tajer-n"]}]},{"id":"directions","title":"Directions and position","level_from":"A1","level_to":"A2","file":"data/directions.json?v=a623adfd73","sets":[{"id":"directions-1","words":["xellug-n","lemin-n","dritt-adj","triq-n","qrib-adv","boghod-adv","kantuniera-n","faccata-adv","isfel-adv","mappa-n","direzzjoni-n","sinjal-n","naha-n","tarf-n","pont-n","bankina-n","sqaq-n","kilometru-n","distanza-n","tramuntana-n"]}]},{"id":"town","title":"Places in town","level_from":"A1","level_to":"A2","file":"data/town.json?v=3e93c4fbb1","sets":[{"id":"town-1","words":["hanut-n","spizerija-n","knisja-n","bank-n","pjazza-n","suq-n","supermarket-n","muzew-n","teatru-n","cinema-n","librerija-n","centru-n","posta-n","belt-n","rahal-n","kafetterija-n","bini-n","stadju-n","monument-n","funtana-n"]}]},{"id":"work","title":"Work and jobs","level_from":"A1","level_to":"B1","file":"data/work.json?v=f73498391c","sets":[{"id":"work-1","words":["xoghol-n","ufficcju-n","haddiem-n","bennej-n","inginier-n","avukat-n","segretarja-n","maniger-n","bidwi-n","sajjied-n","furnar-n","pustier-n","mastrudaxxa-n","kollega-n","klijent-n","paga-n","laqgha-n","pawza-n","intervista-n","esperjenza-n"]}]},{"id":"study","title":"Study and the classroom","level_from":"A1","level_to":"A2","file":"data/study.json?v=5377c0613f","sets":[{"id":"study-1","words":["skola-n","lezzjoni-n","ktieb-n","pitazz-n","ghalliem-n","student-n","klassi-n","ezami-n","mistoqsija-n","twegiba-n","kelma-n","lapes-n","pinna-n","karta-n","pagna-n","sentenza-n","kors-n","lingwa-n","dizzjunarju-n","ezempju-n"]}]},{"id":"university-lab","title":"University and the lab","level_from":"A2","level_to":"B2","file":"data/university-lab.json?v=376cb49705","sets":[{"id":"university-lab-1","words":["universita-n","laboratorju-n","professur-n","ricerka-n","esperiment-n","rizultat-n","rapport-n","xjenzat-n","supervizur-n","tezi-n","dottorat-n","metodu-n","kejl-n","dejta-n","analizi-n","teorija-n","ipotezi-n","graff-n","kampjun-n","taghmir-n"]}]},{"id":"health","title":"Health and the doctor","level_from":"A2","level_to":"B1","file":"data/health.json?v=8a9e412b52","sets":[{"id":"health-1","words":["tabib-n","sptar-n","ugigh-n","medicina-n","pillola-n","appuntament-n","deni-n","marid-adj","infermier-n","dentist-n","klinika-n","soghla-n","influwenza-n","marda-n","ambulanza-n","pazjent-n","ghajnuna-n","demm-n","ferita-n","operazzjoni-n"]}]},{"id":"shopping","title":"Shopping","level_from":"A1","level_to":"A2","file":"data/shopping.json?v=7993dbf356","sets":[{"id":"shopping-1","words":["prezz-n","hallas-v","rhis-adj","ghali-adj","borza-n","rcevuta-n","lista-n","kilo-n","rigal-n","xtara-v","miftuh-adj","maghluq-adj","offerta-n","bqija-n","kaxxier-n","bejjiegh-n","xiri-n","bejgh-n","pakkett-n","kwalita-n"]}]},{"id":"money-bank","title":"Money and the bank","level_from":"A2","level_to":"B2","file":"data/money-bank.json?v=4a4ee79a2c","sets":[{"id":"money-bank-1","words":["flus-n","ewro-n","centezmu-n","munita-n","kont-tal-bank-n","karta-tal-kreditu-n","kera-n","hlas-n","spiza-n","taxxa-n","self-n","dejn-n","tfaddil-n","kontanti-n","multa-n","assigurazzjoni-n","bagit-n","bilanc-n","dhul-n","depozitu-n"]}]},{"id":"daily-verbs","title":"Daily routine verbs","level_from":"A1","level_to":"A2","file":"data/daily-verbs.json?v=a68329bb2d","sets":[{"id":"daily-verbs-1","words":["qam-v","nhasel-v","tefa-v","libbes-v","raqad-v","hadem-v","laghab-v","hasel-v","naddaf-v","studja-v","strieh-v","ghamel-v","qara-v","pogga-v","ha-hsieb-v","qaghad-v","ghex-v","spicca-v","hares-v","stenna-v"]}]},{"id":"verbs-strong","title":"Common verbs: strong","level_from":"A1","level_to":"B1","file":"data/verbs-strong.json?v=1607b52a33","sets":[{"id":"verbs-strong-1","words":["kiteb-v","fetah-v","ghalaq-v","kiser-v","bidel-v","ghazel-v","tilef-v","rebah-v","haseb-v","qabad-v","gabar-v","talab-v","qata-v","baghat-v","fehem-v","dahak-v","holom-v","zifen-v","nefaq-v","zamm-v"]}]},{"id":"verbs-weak","title":"Common verbs: weak and hollow","level_from":"A1","level_to":"B1","file":"data/verbs-weak.json?v=048c327ce8","sets":[{"id":"verbs-weak-1","words":["kien-v","qal-v","sab-v","gab-v","biegh-v","nesa-v","beda-v","ra-v","ta-v","ha-v","bena-v","kera-v","mela-v","ghen-v","zied-v","sar-v","gara-v","baqa-v","sema-v","zar-v"]}]},{"id":"verbs-loan","title":"Common verbs: from Italian and English","level_from":"A2","level_to":"B2","file":"data/verbs-loan.json?v=ae5e4123b1","sets":[{"id":"verbs-loan-1","words":["gawda-v","ppreferixxa-v","uza-v","spjega-v","pparkja-v","attenda-v","applika-v","pprepara-v","kanta-v","ddecieda-v","organizza-v","ccelebra-v","ffirma-v","kkuntattja-v","kkancella-v","kkonferma-v","rrilassa-v","rrepeta-v","rrakkomanda-v","ssuggerixxa-v"]}]},{"id":"verbs-derived","title":"Common verbs: derived forms","level_from":"A2","level_to":"B2","file":"data/verbs-derived.json?v=bcf275c270","sets":[{"id":"verbs-derived-1","words":["tghallem-v","ltaqa-v","tkellem-v","ntilef-v","twieled-v","staqsa-v","wiegeb-v","fittex-v","ftakar-v","fakkar-v","cempel-v","waqqaf-v","nbidel-v","nkiser-v","nghalaq-v","nfetah-v","kisser-v","sewwa-v","stieden-v","ftiehem-v"]}]},{"id":"verbs-modal","title":"Can, must, want and have","level_from":"A1","level_to":"B1","file":"data/verbs-modal.json?v=8f92ce04b9","sets":[{"id":"verbs-modal-1","words":["ried-v","seta-v","xtaq-v","ghandu-v","jaf-v","jehtieg-v","halla-v","pprova-v","kompla-v","dam-v","ghadu-v","ilu-v","qisu-v","jismu-v","deher-v","rnexxa-v","messu-v","hemm-bzonn-expr","bilfors-adv","kapaci-adj"]}]},{"id":"movement-verbs","title":"Verbs of movement","level_from":"A1","level_to":"A2","file":"data/movement-verbs.json?v=610002272d","sets":[{"id":"movement-verbs-1","words":["mar-v","gie-v","mexa-v","gera-v","dahal-v","hareg-v","telaq-v","wasal-v","tela-v","nizel-v","rikeb-v","qabez-v","siefer-v","rega-v","dar-v","ghadda-v","waqaf-v","saq-v","tar-v","waqa-v"]}]},{"id":"adjectives-1","title":"Common adjectives","level_from":"A1","level_to":"A2","file":"data/adjectives-1.json?v=f2d0d29980","sets":[{"id":"adjectives-1-1","words":["kbir-adj","zghir-adj","hazin-adj","gdid-adj","qadim-adj","sabih-adj","ikrah-adj","nadif-adj","mahmug-adj","tqil-adj","hafif-adj","facli-adj","difficli-adj","mimli-adj","vojt-adj","iebes-adj","artab-adj","famuz-adj","differenti-adj","niexef-adj"]}]},{"id":"adjectives-2","title":"More adjectives","level_from":"A2","level_to":"B2","file":"data/adjectives-2.json?v=b1a21a53d2","sets":[{"id":"adjectives-2-1","words":["importanti-adj","utli-adj","interessanti-adj","possibbli-adj","impossibbli-adj","specjali-adj","normali-adj","modern-adj","antik-adj","komdu-adj","perikoluz-adj","popolari-adj","semplici-adj","komplikat-adj","lest-adj","liberu-adj","shih-adj","stramb-adj","recenti-adj","perfett-adj"]}]},{"id":"adverbs","title":"Adverbs","level_from":"A1","level_to":"B1","file":"data/adverbs.json?v=de70a1407c","sets":[{"id":"adverbs-1","words":["hafna-adv","dejjem-adv","qatt-adv","spiss-adv","kultant-adv","malajr-adv","bil-mod-adv","biss-adv","wisq-adv","bizzejjed-adv","ftit-adv","kwazi-adv","forsi-adv","flimkien-adv","ezatt-adv","normalment-adv","tassew-adv","sewwa-adv","rari-adv","iktar-adv"]}]},{"id":"prepositions","title":"Prepositions","level_from":"A1","level_to":"A2","file":"data/prepositions.json?v=455e6d009d","sets":[{"id":"prepositions-1","words":["fi-prep","ma-prep","minn-prep","ghal-prep","bi-prep","ta-prep","lil-prep","fuq-prep","taht-prep","bejn-prep","wara-prep","lejn-prep","sa-prep","ghand-prep","dwar-prep","go-prep","minghajr-prep","matul-prep","madwar-prep","kontra-prep"]}]},{"id":"linking-words","title":"Linking words","level_from":"A2","level_to":"B2","file":"data/linking-words.json?v=46546e4425","sets":[{"id":"linking-words-1","words":["u-conj","imma-conj","ghax-conj","biex-conj","jekk-conj","imbaghad-adv","wkoll-adv","ghalhekk-adv","qabel-prep","perezempju-adv","izda-conj","allura-adv","minhabba-prep","wara-li-conj","bhal-prep","jigifieri-adv","ghalkemm-conj","peress-li-conj","barra-minn-hekk-expr","b-hekk-adv"]}]},{"id":"feelings","title":"Feelings","level_from":"A1","level_to":"B1","file":"data/feelings.json?v=e5e978ff16","sets":[{"id":"feelings-1","words":["ferhan-adj","imdejjaq-adj","ghajjien-adj","irrabjat-adj","nervuz-adj","kuntent-adj","inkwetat-adj","ansjuz-adj","kburi-adj","mistaghgeb-adj","mahsud-adj","bil-guh-expr","bil-ghatx-expr","mhabba-n","ferh-n","biza-n","rabja-n","niket-n","tama-n","sorpriza-n"]}]},{"id":"character","title":"Character and behaviour","level_from":"A2","level_to":"B2","file":"data/character.json?v=42463a1d70","sets":[{"id":"character-1","words":["onest-adj","pacenzjuz-adj","ghazzien-adj","generuz-adj","gentili-adj","intelligenti-adj","misthi-adj","kwiet-adj","biezel-adj","edukat-adj","kuragguz-adj","responsabbli-adj","serju-adj","kreattiv-adj","gust-adj","leali-adj","umli-adj","ambizzjuz-adj","sincier-adj","karattru-n"]}]},{"id":"free-time","title":"Free time and sport","level_from":"A1","level_to":"B1","file":"data/free-time.json?v=cd9dfe89b0","sets":[{"id":"free-time-1","words":["sport-n","futbol-n","ballun-n","loghba-n","muzika-n","kanzunetta-n","film-n","passatemp-n","hin-liberu-expr","zifna-n","kitarra-n","mixja-n","giri-n","tellieqa-n","tim-n","plejer-n","ritratt-n","rivista-n","kuncert-n","kompetizzjoni-n"]}]},{"id":"nature","title":"Nature and the countryside","level_from":"A2","level_to":"B1","file":"data/nature.json?v=f650e42449","sets":[{"id":"nature-1","words":["natura-n","sigra-n","fjura-n","warda-n","werqa-n","fergha-n","gherq-n","zerriegha-n","pjanta-n","ghalqa-n","hamrija-n","gholja-n","wied-n","muntanja-n","xmara-n","ghadira-n","foresta-n","kampanja-n","blata-n","ghar-n"]}]},{"id":"sea","title":"The sea and the coast","level_from":"A1","level_to":"B1","file":"data/sea.json?v=82ce5ce2b8","sets":[{"id":"sea-1","words":["bahar-n","bajja-n","ramel-n","mewga-n","dghajsa-n","luzzu-n","port-n","xatt-n","kosta-n","ghawm-n","sajd-n","xibka-n","qarnita-n","lampuka-n","granc-n","denfil-n","moll-n","kurrent-n","qiegh-n","alka-n"]}]},{"id":"animals","title":"Animals","level_from":"A1","level_to":"A2","file":"data/animals.json?v=52098bf002","sets":[{"id":"animals-1","words":["annimal-n","kelb-n","qattus-n","ghasfur-n","huta-n","ziemel-n","fenek-n","baqra-n","naghga-n","moghza-n","hanzir-n","tigiega-n","hmar-n","gurdien-n","farfett-n","serp-n","fekruna-n","papra-n","iljunfant-n","nemla-n"]}]},{"id":"malta-life","title":"Malta life","level_from":"A1","level_to":"B1","file":"data/malta-life.json?v=6c06a59992","sets":[{"id":"malta-life-1","words":["festa-n","gzira-n","ghawdex-n","banda-n","loghob-tan-nar-expr","purcissjoni-n","qaddis-n","parrocca-n","quddiesa-n","karnival-n","milied-n","ghid-n","presepju-n","kazin-n","qanpiena-n","katidral-n","torri-n","tempju-n","tradizzjoni-n","bizzilla-n"]}]},{"id":"travel","title":"Travel and holidays","level_from":"A2","level_to":"B1","file":"data/travel.json?v=d47d76a5f6","sets":[{"id":"travel-1","words":["passaport-n","lukanda-n","titjira-n","bagalja-n","ajruport-n","btala-n","vjagg-n","turist-n","pajjiz-n","karta-tal-imbarkazzjoni-expr","wasla-n","tluq-n","dewmien-n","fruntiera-n","dwana-n","gwida-n","zjara-n","destinazzjoni-n","tifkira-n","kamp-n"]}]},{"id":"technology","title":"Technology and communication","level_from":"A2","level_to":"B2","file":"data/technology.json?v=5b76a556b4","sets":[{"id":"technology-1","words":["kompjuter-n","mowbajl-n","messagg-n","telefonata-n","skrin-n","sit-n","posta-elettronika-expr","batterija-n","buttuna-n","tastiera-n","applikazzjoni-n","magna-n","konnessjoni-n","sistema-n","programm-n","teknologija-n","netwerk-n","ghodda-n","utent-n","holqa-n"]}]},{"id":"documents-services","title":"Documents and public services","level_from":"A2","level_to":"B2","file":"data/documents-services.json?v=24b3c29f03","sets":[{"id":"documents-services-1","words":["formola-n","firma-n","karta-tal-identita-expr","indirizz-n","dokument-n","kopja-n","certifikat-n","permess-n","servizz-n","dipartiment-n","ittra-n","kuntratt-n","avviz-n","talba-n","ufficjal-n","registrazzjoni-n","ilment-n","timbru-n","informazzjoni-n","residenza-n"]}]},{"id":"news-society","title":"News and society","level_from":"B1","level_to":"B2","file":"data/news-society.json?v=3e9cccf54a","sets":[{"id":"news-society-1","words":["gvern-n","ligi-n","elezzjoni-n","gazzetta-n","ahbar-n","ministru-n","parlament-n","politika-n","partit-n","vot-n","poplu-n","socjeta-n","ekonomija-n","krizi-n","gwerra-n","paci-n","dritt-n","faqar-n","gurnalist-n","kunsill-lokali-expr"]}]},{"id":"environment","title":"Environment and city life","level_from":"B1","level_to":"B2","file":"data/environment.json?v=f1c548b37d","sets":[{"id":"environment-1","words":["ambjent-n","tniggis-n","traffiku-n","storbju-n","skart-n","zibel-n","riciklagg-n","arja-n","duhhan-n","plastik-n","kostruzzjoni-n","klima-n","energija-n","elettriku-n","spazju-n","zvilupp-n","hsara-n","resident-n","nuqqas-n","protezzjoni-n"]}]},{"id":"opinions-discussion","title":"Opinions and discussion","level_from":"B1","level_to":"B2","file":"data/opinions-discussion.json?v=034a21bd75","sets":[{"id":"opinions-discussion-1","words":["nahseb-li-expr","fl-opinjoni-tieghi-expr","naqbel-expr","ma-naqbilx-expr","opinjoni-n","raguni-n","vantagg-n","zvantagg-n","argument-n","idea-n","problema-n","soluzzjoni-n","fatt-n","differenza-n","decizjoni-n","ghazla-n","diskussjoni-n","proposta-n","dubju-n","min-naha-l-ohra-expr"]}]}]}</script>
+<script type="module" src="app.js?v=6cbb1174d5"></script>
+</body>
+</html>

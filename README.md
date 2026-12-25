@@ -19,6 +19,7 @@ the areas the notes cover.
 | [Medical Imaging](index.md#medical-imaging) | Diffuse optical imaging, from photon transport in tissue to oxygenation maps | 5 |
 | [Quantum Computing](index.md#quantum-computing) | Grover search, QSVT, Dürr–Høyer minimum finding with its query bound, and the Interaction-Guided Schedule Oracle | 5 |
 | [Basic Math](index.md#basic-math) | Practice quizzes and worked math material by course and topic | 126 |
+| [Malti](index.md#malti) | 1,040 Maltese words in 52 sets of 20 by category, with word cards and choice cards | 1 |
 | [Animations](index.md#animations) | Animated concept figures for mathematics, machine learning, and quantum search, with the style register | 22 |
 | [Papers](index.md#papers) | Handwritten guides to the author's own papers, and the reading queue | 3 |
 | [Field Notes](field-notes/index.md) | One idea at a time, worked through in several languages with the vocabulary alongside | 3 |

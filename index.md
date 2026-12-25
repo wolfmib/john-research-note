@@ -212,6 +212,14 @@ Practice quizzes and worked math material by course and topic.
 | [Math Material — Sinusoidal Function Context and Data Modeling](topics/basic-math/math-material-sinusoidal-function-context-and-data-modeling/content.md) | Construct and use sinusoidal models of periodic contexts. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sinusoidal-function-context-and-data-modeling/material.html) |
 | [AP Precalculus 3.7 — Sinusoidal Function Context and Data Modeling](topics/basic-math/ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/content.md) | Construct and use sinusoidal models of periodic contexts. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/quiz.html) |
 
+## Malti
+
+Maltese word practice by category, in sets of 20 words.
+
+| Topic | Question | Page |
+|---|---|---|
+| [Malti — Maltese Words by Category](topics/malti/content.md) | What do 1,040 everyday Maltese words in 52 categories mean, and how does each one stand in a sentence? | [Open](https://wolfmib.github.io/john-research-note/topics/malti/) |
+
 ## Animations
 
 Animated SVG concept figures (GitHub plays the SMIL animation inline).
