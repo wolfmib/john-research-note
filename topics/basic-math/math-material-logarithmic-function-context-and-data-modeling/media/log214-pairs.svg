@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 522 186' width='522' height='186' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='520' height='184' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<text x='261.0' y='32.0' font-size='20' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>Two measurements</text>
+<line x1='14.0' y1='47.0' x2='508.0' y2='47.0' stroke='#d0d7de' stroke-width='1.5' stroke-linecap='round'/>
+<text x='55.0' y='76.3' font-size='21' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
+<text x='199.5' y='77.0' font-size='23' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>1</text>
+<text x='402.5' y='77.0' font-size='23' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>1000</text>
+<line x1='14.0' y1='90.0' x2='508.0' y2='90.0' stroke='#d0d7de' stroke-width='1.5' stroke-linecap='round'/>
+<text x='55.0' y='119.3' font-size='21' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>log x</text>
+<text x='199.5' y='120.0' font-size='23' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>0</text>
+<text x='402.5' y='120.0' font-size='23' font-weight='650' text-anchor='middle' fill='#8250df' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>3</text>
+<line x1='14.0' y1='133.0' x2='508.0' y2='133.0' stroke='#d0d7de' stroke-width='1.5' stroke-linecap='round'/>
+<text x='55.0' y='162.3' font-size='21' font-weight='650' text-anchor='middle' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
+<text x='199.5' y='163.1' font-size='23' font-weight='650' text-anchor='middle' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>7</text>
+<text x='402.5' y='163.1' font-size='23' font-weight='650' text-anchor='middle' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>19</text>
+</svg>
