@@ -213,6 +213,7 @@ Practice quizzes and worked math material by course and topic.
 | [AP Precalculus 3.7 — Sinusoidal Function Context and Data Modeling](topics/basic-math/ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/content.md) | Construct and use sinusoidal models of periodic contexts. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/quiz.html) |
 | [Math Material — Logarithmic Function Context and Data Modeling](topics/basic-math/math-material-logarithmic-function-context-and-data-modeling/content.md) | How do multiplying inputs turn into steady output changes? | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-logarithmic-function-context-and-data-modeling/material.html) |
 | [Math Material — Circle Area by Integration](topics/basic-math/math-material-circle-area-by-integration/content.md) | How can vertical strips give the area of a circle? | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-circle-area-by-integration/material.html) |
+| [Math Material — Find a Logarithmic Equation from a Table](topics/basic-math/math-material-logarithmic-equation-from-a-table/content.md) | How can we find the equation when x doubles and y increases by two? | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-logarithmic-equation-from-a-table/material.html) |
 
 ## Malti
 
