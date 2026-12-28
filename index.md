@@ -212,6 +212,7 @@ Practice quizzes and worked math material by course and topic.
 | [Math Material — Sinusoidal Function Context and Data Modeling](topics/basic-math/math-material-sinusoidal-function-context-and-data-modeling/content.md) | Construct and use sinusoidal models of periodic contexts. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-sinusoidal-function-context-and-data-modeling/material.html) |
 | [AP Precalculus 3.7 — Sinusoidal Function Context and Data Modeling](topics/basic-math/ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/content.md) | Construct and use sinusoidal models of periodic contexts. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-3-7-sinusoidal-function-context-and-data-modeling/quiz.html) |
 | [Math Material — Logarithmic Function Context and Data Modeling](topics/basic-math/math-material-logarithmic-function-context-and-data-modeling/content.md) | How do multiplying inputs turn into steady output changes? | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-logarithmic-function-context-and-data-modeling/material.html) |
+| [Math Material — Circle Area by Integration](topics/basic-math/math-material-circle-area-by-integration/content.md) | How can vertical strips give the area of a circle? | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-circle-area-by-integration/material.html) |
 
 ## Malti
 

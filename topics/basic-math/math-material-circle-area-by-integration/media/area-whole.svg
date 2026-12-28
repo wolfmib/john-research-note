@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 498 284' width='498' height='284' font-family='-apple-system, Segoe UI, Helvetica, Arial, sans-serif'>
+<rect x='1' y='1' width='496' height='282' rx='14' fill='#ffffff' stroke='#d0d7de' stroke-width='2'/>
+<defs><marker id='a57606a' markerWidth='5' markerHeight='5' refX='4.5' refY='2.5' orient='auto'><path d='M 0 0 L 5 2.5 L 0 5 Z' fill='#57606a'/></marker></defs>
+<circle cx="145" cy="147" r="100" fill="#f3f8ff" stroke="#0969da" stroke-width="3"/>
+<path d="M145 47 A100 100 0 0 1 245 147 H145 Z" fill="#dff3ea"/>
+<path d="M145 47 A100 100 0 0 1 245 147" fill="none" stroke="#0969da" stroke-width="3.5"/>
+<line x1='19.0' y1='147.0' x2='266.0' y2='147.0' stroke='#57606a' stroke-width='2' stroke-linecap='round' marker-end='url(#a57606a)'/>
+<line x1='145.0' y1='268.0' x2='145.0' y2='20.0' stroke='#57606a' stroke-width='2' stroke-linecap='round' marker-end='url(#a57606a)'/>
+<text x='277.0' y='153.3' font-size='18' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>x</text>
+<text x='145.0' y='15.6' font-size='16' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>y</text>
+<line x1='145.0' y1='147.0' x2='205.0' y2='67.0' stroke='#cf222e' stroke-width='3' stroke-linecap='round'/>
+<text x='177.0' y='127.3' font-size='18' font-weight='650' text-anchor='middle' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>R</text>
+<text x='99.0' y='114.3' font-size='18' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>II</text>
+<text x='103.0' y='195.3' font-size='18' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>III</text>
+<text x='192.0' y='195.3' font-size='18' font-weight='650' text-anchor='middle' fill='#57606a' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>IV</text>
+<text x='201.0' y='118.7' font-size='19' font-weight='650' text-anchor='middle' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>I</text>
+<line x1='296.0' y1='44.0' x2='296.0' y2='246.0' stroke='#d0d7de' stroke-width='1.5' stroke-linecap='round'/>
+<text x='395.0' y='77.3' font-size='18' font-weight='650' text-anchor='middle' fill='#1f2328' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>Whole disk</text>
+<text x='395.0' y='126.3' font-size='21' font-weight='650' text-anchor='middle' fill='#cf222e' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>R = 6 cm</text>
+<text x='395.0' y='169.3' font-size='21' font-weight='650' text-anchor='middle' fill='#0969da' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>four quarters</text>
+<text x='395.0' y='212.3' font-size='21' font-weight='650' text-anchor='middle' fill='#1a7f37' paint-order='stroke' stroke='#ffffff' stroke-width='6' stroke-linejoin='round'>area ?</text>
+</svg>

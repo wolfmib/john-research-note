@@ -1,0 +1,290 @@
+{
+  "slug": "math-material-circle-area-by-integration",
+  "title": "Math Material — Circle Area by Integration",
+  "course": "Math Material",
+  "unit": "Calculus · Definite integrals",
+  "question": "How can vertical strips give the area of a circle?",
+  "intro": "Start with a radius and a right triangle. Build one quarter of a disk, then compare the result with thin rings.",
+  "questions": [
+    {
+      "title": "Start with one quarter",
+      "prompt": "- A **radius** \\(R\\) is the distance from the centre to the circle. Put the centre at the origin.\n- A **quadrant** is one of the four regions made by the axes. In the first quadrant both coordinates are nonnegative.\n- A **leg** is one of the two sides forming the right angle of a right triangle.\n- Write \\(Q\\) for the shaded area. Reflections make four equal pieces.",
+      "figure": "area-quarters.svg",
+      "figure_alt": "First quadrant. radius R, area Q, 4 equal parts. The upper right quarter is shaded.",
+      "example": "**Example:** Find the circle equation and the fraction of the disk in the first quadrant.",
+      "steps": [
+        "The horizontal and vertical legs have lengths \\(x\\) and \\(y\\). Apply Pythagoras to the radius.",
+        "\\[\n\\begin{aligned}\nx^2+y^2&=R^2\n\\end{aligned}\n\\]",
+        "The four quarters fill the disk, so the shaded fraction is",
+        "\\[\n\\begin{aligned}\nA&=4Q \\\\\n\\frac{Q}{A}&=\\boxed{\\frac14}\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "A point lies on a circle with radius 7. Find \\(x^2+y^2\\).",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "x^2+y^2"
+          ]
+        ],
+        "answers": [
+          49.0
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "Use the squared distance to the centre.",
+          "\\[\n\\begin{aligned}\nx^2+y^2&=7^2 \\\\\n&=\\boxed{49}\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-radius.svg",
+        "figure_alt": "Distance. R = 7, (x, y), on the circle. Right triangle inside the first quadrant."
+      }
+    },
+    {
+      "title": "Find the height of the arc",
+      "prompt": "- An **arc** is part of the curved edge of a circle.\n- The **upper semicircle** is the half at or above the horizontal axis.\n- For each position \\(x\\), use the nonnegative square root to find the height.",
+      "figure": "area-height.svg",
+      "figure_alt": "Upper arc. R = 5, x = 3, y = ?. Right triangle inside the first quadrant.",
+      "example": "**Example:** Write the height in terms of the radius and horizontal position. Evaluate it at the marked point.",
+      "steps": [
+        "\\[\n\\begin{aligned}\nx^2+y^2&=R^2 \\\\\ny^2&=R^2-x^2 \\\\\ny&=\\sqrt{R^2-x^2}\n\\end{aligned}\n\\]",
+        "The negative root would put the point below the axis.",
+        "\\[\n\\begin{aligned}\ny&=\\sqrt{5^2-3^2} \\\\\n&=\\sqrt{16} \\\\\n&=\\boxed{4}\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "Find the height at the marked point.",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "y"
+          ]
+        ],
+        "answers": [
+          12.0
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "\\[\n\\begin{aligned}\ny&=\\sqrt{13^2-5^2} \\\\\n&=\\sqrt{169-25} \\\\\n&=\\sqrt{144} \\\\\n&=\\boxed{12}\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-height-turn.svg",
+        "figure_alt": "Upper arc. R = 13, x = 5, y = ?. Right triangle inside the first quadrant."
+      }
+    },
+    {
+      "title": "Build a vertical strip",
+      "prompt": "- A **strip** is a narrow rectangle with its base on the horizontal axis. Its height comes from the arc.\n- For a small width \\(\\Delta x\\), the rectangle approximates a slice of the disk. In the integral we write the width as \\(dx\\).",
+      "figure": "area-strip.svg",
+      "figure_alt": "One slice. R = 5, x = 3, width 0.1. One narrow vertical rectangle under the arc.",
+      "example": "**Example:** Use the height from the previous example. Estimate the slice area.",
+      "steps": [
+        "\\[\n\\begin{aligned}\n\\Delta A&\\approx y\\,\\Delta x \\\\\n&\\approx4(0.1) \\\\\n&\\approx\\boxed{0.4}\n\\end{aligned}\n\\]",
+        "In the limit the area element is",
+        "\\[\n\\begin{aligned}\ndA&=\\sqrt{R^2-x^2}\\,dx\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "Use a rectangle at the marked input. Estimate its area in square units.",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "\\Delta A"
+          ]
+        ],
+        "answers": [
+          2.0
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "\\[\n\\begin{aligned}\ny&=\\sqrt{10^2-6^2} \\\\\n&=8\n\\end{aligned}\n\\]",
+          "\\[\n\\begin{aligned}\n\\Delta A&\\approx8(0.25) \\\\\n&\\approx\\boxed{2}\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-strip-turn.svg",
+        "figure_alt": "One slice. R = 10, x = 6, width 0.25. One narrow vertical rectangle under the arc."
+      }
+    },
+    {
+      "title": "Choose the limits",
+      "prompt": "- An **integral** adds the areas of strips as their widths approach zero.\n- Its **limits** are the starting and ending inputs. For vertical strips, read them on the horizontal axis.",
+      "figure": "area-bounds.svg",
+      "figure_alt": "Sweep right. centre line, to the edge, area Q. Midpoint rectangles approximate a quarter disk.",
+      "example": "**Example:** Set up the area of one quarter for any positive radius.",
+      "steps": [
+        "The first strip starts at \\(x=0\\). Its height is the radius.",
+        "The last position is \\(x=R\\). Here the height is zero.",
+        "\\[\n\\begin{aligned}\nQ&=\\int_0^R y\\,dx \\\\\n&=\\boxed{\\int_0^R\\sqrt{R^2-x^2}\\,dx}\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "A disk has diameter 26. The diameter spans the disk through its centre. Find the upper limit \\(b\\) for the quarter disk.",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "b"
+          ]
+        ],
+        "answers": [
+          13.0
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "The upper limit is the positive horizontal intercept. It is one radius from the centre.",
+          "\\[\n\\begin{aligned}\n2R&=26 \\\\\nR&=13 \\\\\nb&=\\boxed{13}\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-bounds-turn.svg",
+        "figure_alt": "Right endpoint. diameter 26, 0 to b, height zero. Thin vertical strips approximate the quarter disk."
+      }
+    },
+    {
+      "title": "Replace the position by an angle",
+      "prompt": "- A **radian** is the angle at the centre for an arc as long as the radius. A full turn measures \\(2\\pi\\) radians.\n- A **substitution** changes the variable in the integral. Measure \\(\\theta\\) from the upward vertical to the radius, in radians.\n- The triangle shows the same angle at its top because its vertical side is parallel to the vertical axis.\n- The horizontal leg lies opposite this angle. The vertical leg lies alongside it.",
+      "figure": "area-angle.svg",
+      "figure_alt": "Right triangle. radius R, x opposite, y adjacent. The angle at the upper vertex is opposite the horizontal leg.",
+      "example": "**Example:** Express the height, width and both endpoints using this angle.",
+      "steps": [
+        "\\[\n\\begin{aligned}\n\\sin\\theta&=\\frac{x}{R} \\\\\nx&=R\\sin\\theta \\\\\ny&=R\\cos\\theta\n\\end{aligned}\n\\]",
+        "Check the square root directly. Cosine is nonnegative throughout the first quadrant.",
+        "\\[\n\\begin{aligned}\ny&=\\sqrt{R^2-R^2\\sin^2\\theta} \\\\\n&=R\\sqrt{1-\\sin^2\\theta} \\\\\n&=R\\sqrt{\\cos^2\\theta} \\\\\n&=R\\cos\\theta\n\\end{aligned}\n\\]",
+        "The radius stays constant. The derivative of sine in radians is cosine. This changes the width as well.",
+        "\\[\n\\begin{aligned}\n\\frac{dx}{d\\theta}&=R\\cos\\theta \\\\\ndx&=R\\cos\\theta\\,d\\theta\n\\end{aligned}\n\\]",
+        "At the top, \\(x=0\\) gives \\(\\theta=0\\). At the right edge, \\(x=R\\) gives \\(\\theta=\\pi/2\\). This is a quarter turn.",
+        "Multiply the height by the new width. One cosine comes from each.",
+        "\\[\n\\begin{aligned}\nQ&=\\int_0^{\\pi/2}(R\\cos\\theta)^2\\,d\\theta \\\\\n&=\\boxed{R^2\\int_0^{\\pi/2}\\cos^2\\theta\\,d\\theta}\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "At \\(\\theta=\\pi/6\\) the radius is 18. Find the horizontal position.",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "x"
+          ]
+        ],
+        "answers": [
+          9.0
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "Use the opposite leg. The angle is 30°, whose sine is one half.",
+          "\\[\n\\begin{aligned}\nx&=18\\sin(\\pi/6) \\\\\n&=18\\cdot\\frac12 \\\\\n&=\\boxed{9}\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-angle-turn.svg",
+        "figure_alt": "Position. R = 18, θ = π/6, x = ?. The angle at the upper vertex is opposite the horizontal leg."
+      }
+    },
+    {
+      "title": "Remove the square",
+      "prompt": "- A **unit circle** is a circle of radius one.\n- An **identity** holds for every allowed angle. The double-angle identity turns a square into a constant plus a cosine.\n- The dashed line marks the constant part of the curve. The **integrand** is the expression being integrated.",
+      "figure": "area-double.svg",
+      "figure_alt": "Cosine squared descends from one to zero across a quarter turn. A quarter turn of cosine squared",
+      "example": "**Example:** Rewrite \\(\\cos^2\\theta\\) so that both terms are easy to integrate.",
+      "steps": [
+        "Use the cosine addition rule with the same angle twice.",
+        "\\[\n\\begin{aligned}\n\\cos(2\\theta)&=\\cos^2\\theta-\\sin^2\\theta\n\\end{aligned}\n\\]",
+        "On the unit circle the squared coordinates add to one. Replace \\(\\sin^2\\theta\\) by \\(1-\\cos^2\\theta\\).",
+        "\\[\n\\begin{aligned}\n\\cos(2\\theta)&=2\\cos^2\\theta-1 \\\\\n2\\cos^2\\theta&=1+\\cos(2\\theta) \\\\\n\\cos^2\\theta&=\\boxed{\\frac{1+\\cos(2\\theta)}2}\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "For radius 8, write the transformed integrand as \\(k[1+\\cos(2\\theta)]\\). Find \\(k\\).",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "k"
+          ]
+        ],
+        "answers": [
+          32.0
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "Multiply both terms of the identity by the squared radius.",
+          "\\[\n\\begin{aligned}\n8^2\\cos^2\\theta&=64\\cdot\\frac{1+\\cos(2\\theta)}2 \\\\\n&=32[1+\\cos(2\\theta)] \\\\\nk&=\\boxed{32}\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-factor.svg",
+        "figure_alt": "Cosine squared descends from one to zero across a quarter turn. Scale the height by R²"
+      }
+    },
+    {
+      "title": "Evaluate the quarter area",
+      "prompt": "- An **antiderivative** gives the integrand when differentiated. Evaluate it at the upper limit and subtract its value at the lower limit.\n- Differentiating \\(\\sin(2\\theta)\\) brings out a factor of two. Divide by two when integrating \\(\\cos(2\\theta)\\).",
+      "figure": "area-quarter.svg",
+      "figure_alt": "Quarter turn. θ from 0, to π/2, area Q. The arc runs from the top to the right intercept.",
+      "example": "**Example:** Find the exact area of the first quadrant of the disk.",
+      "steps": [
+        "\\[\n\\begin{aligned}\nQ&=R^2\\int_0^{\\pi/2}\\frac{1+\\cos(2\\theta)}2\\,d\\theta\n\\end{aligned}\n\\]",
+        "The constant term gives half the angle. For the other term, check the factor of one quarter by differentiating.",
+        "\\[\n\\begin{aligned}\n\\frac{d}{d\\theta}\\frac{\\sin(2\\theta)}4&=\\frac{2\\cos(2\\theta)}4 \\\\\n&=\\frac{\\cos(2\\theta)}2\n\\end{aligned}\n\\]",
+        "\\[\n\\begin{aligned}\nQ&=R^2\\left[\\frac{\\theta}{2}+\\frac{\\sin(2\\theta)}4\\right]_0^{\\pi/2}\n\\end{aligned}\n\\]",
+        "Both sine terms vanish. At the top limit the argument is \\(\\pi\\), and at the bottom it is zero.",
+        "\\[\n\\begin{aligned}\nQ&=R^2\\left(\\frac{\\pi}{4}-0\\right) \\\\\n&=\\boxed{\\frac{\\pi R^2}{4}}\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "For radius 10, express the quarter area as \\(k\\pi\\). Find \\(k\\).",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "k"
+          ]
+        ],
+        "answers": [
+          25.0
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "\\[\n\\begin{aligned}\nQ&=\\frac{\\pi(10)^2}{4} \\\\\n&=25\\pi \\\\\nk&=\\boxed{25}\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-quarter-turn.svg",
+        "figure_alt": "One quarter. R = 10, area kπ, k = ?. Thin vertical strips approximate the quarter disk."
+      }
+    },
+    {
+      "title": "Recover the whole disk",
+      "prompt": "- Reflect the first quarter across both axes. The four equal areas give the whole disk.\n- **Concentric rings** share a centre. They offer a second way to add up the same area.",
+      "figure": "area-rings.svg",
+      "figure_alt": "Two methods. radius R, 4 quarters, thin rings. Concentric rings inside the circle.",
+      "example": "**Example:** Show that vertical strips and thin rings give the same total area.",
+      "steps": [
+        "\\[\n\\begin{aligned}\nA&=4Q \\\\\n&=4\\cdot\\frac{\\pi R^2}{4} \\\\\n&=\\pi R^2\n\\end{aligned}\n\\]",
+        "A ring of radius \\(r\\) has circumference \\(2\\pi r\\). Multiply by its thickness \\(dr\\), then add from the centre to the outer edge.",
+        "\\[\n\\begin{aligned}\nA&=\\int_0^R 2\\pi r\\,dr \\\\\n&=[\\pi r^2]_0^R \\\\\n&=\\boxed{\\pi R^2}\n\\end{aligned}\n\\]"
+      ],
+      "practice": {
+        "intro": "A disk has radius 6 cm. Use its four quarters to find the total area in square centimetres to one decimal place.",
+        "head": [
+          "Question",
+          "Answer"
+        ],
+        "rows": [
+          [
+            "A"
+          ]
+        ],
+        "answers": [
+          113.1
+        ],
+        "tolerance": 0.005,
+        "solution": [
+          "\\[\n\\begin{aligned}\nQ&=\\frac{\\pi(6)^2}{4} \\\\\n&=9\\pi\n\\end{aligned}\n\\]",
+          "\\[\n\\begin{aligned}\nA&=4(9\\pi) \\\\\n&=36\\pi \\\\\n&\\approx\\boxed{113.1}\\text{ cm}^2\n\\end{aligned}\n\\]"
+        ],
+        "figure": "area-whole.svg",
+        "figure_alt": "Whole disk. R = 6 cm, four quarters, area ?. The upper right quarter is shaded."
+      }
+    }
+  ]
+}
