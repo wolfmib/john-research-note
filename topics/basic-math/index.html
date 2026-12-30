@@ -430,6 +430,17 @@ a.quiz .m { font-size: 14px; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
+
+.range-entry { margin-top: 16px; }
+.range-entry input {
+  width: 100%; padding: 12px; margin: 6px 0 8px; border: 1px solid var(--muted);
+  font-size: 19px; color: var(--ink); background: var(--card); border-radius: 10px;
+}
+.range-keys { display: grid; grid-template-columns: repeat(auto-fit,minmax(38px,1fr)); gap: 5px; }
+.range-keys button {
+  min-height: 44px; padding: 0; font-size: 20px; font-weight: 600; border-radius: 8px;
+  color: var(--accent); background: var(--accent-soft); touch-action: manipulation;
+}
 </style>
 </head>
 <body>
@@ -443,7 +454,7 @@ a.quiz .m { font-size: 14px; color: var(--muted); }
 <a class="quiz" href="#ap" data-root="ap">
         <span class="u">AP Precalculus · Math Material</span>
         <span class="t">AP</span>
-        <span class="m">29 quizzes · 22 material pages</span></a>
+        <span class="m">30 quizzes · 22 material pages</span></a>
 <a class="quiz" href="#malta" data-root="malta">
         <span class="u">Track 3 · Year 7 and Year 8</span>
         <span class="t">Malta Year 7, Year 8</span>
@@ -484,6 +495,10 @@ a.quiz .m { font-size: 14px; color: var(--muted); }
         <span class="u">Recap · Set B</span>
         <span class="t">Recap Set B (Unit 1 to 2.10)</span>
         <span class="m">13 questions<span class="lastscore"></span></span></a>
+<a class="quiz" href="ap-precalculus-choosing-the-correct-integral/quiz.html" data-slug="ap-precalculus-choosing-the-correct-integral">
+        <span class="u">Review</span>
+        <span class="t">Choosing the Correct Integral</span>
+        <span class="m">5 questions<span class="lastscore"></span></span></a>
 <a class="quiz" href="ap-precalculus-evaluating-series-and-summation-notation/quiz.html" data-slug="ap-precalculus-evaluating-series-and-summation-notation">
         <span class="u">Series</span>
         <span class="t">Evaluating Series and Summation Notation</span>

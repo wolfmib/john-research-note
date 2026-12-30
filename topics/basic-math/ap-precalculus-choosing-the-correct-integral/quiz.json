@@ -1,0 +1,85 @@
+{
+  "slug": "ap-precalculus-choosing-the-correct-integral",
+  "title": "AP Precalculus — Choosing the Correct Integral",
+  "unit": "Review",
+  "course": "AP Precalculus",
+  "intro": "Choose the integral that represents the shaded area or the volume shown. No calculation is needed. An **arc** is part of a circle’s circumference.",
+  "question": "Choose the integral that represents the shaded area or the volume shown.",
+  "questions": [
+    {
+      "title": "Area under a line",
+      "prompt": "Which integral gives the shaded area?",
+      "figure": "q1-figure.svg",
+      "figure_alt": "Shading beneath y = 3x from x = 0 to x = 5, with a vertical strip.",
+      "type": "mcq",
+      "answer": "B",
+      "choices": [
+        "$\\displaystyle \\int_0^{15}3x\\,dx$",
+        "$\\displaystyle \\int_0^5 3x\\,dx$",
+        "$\\displaystyle \\int_0^5 3\\,dx$",
+        "$\\displaystyle \\int_0^5 (3x)^2\\,dx$"
+      ],
+      "solution": "The strip has height $3x$ and width $dx$. Its leftmost position is $x=0$ and its rightmost position is $x=5$.\n\n- A uses the final height, 15, as the upper limit.\n- C uses the slope instead of the height.\n- D squares the height. The strip already has area $3x\\,dx$."
+    },
+    {
+      "title": "A shaded interval",
+      "prompt": "Which integral gives only the shaded area?",
+      "figure": "q2-figure.svg",
+      "figure_alt": "The region under y = x + 2 starts at x = 2 and ends at x = 6.",
+      "type": "mcq",
+      "answer": "D",
+      "choices": [
+        "$\\displaystyle \\int_0^6(x+2)\\,dx$",
+        "$\\displaystyle \\int_2^6x\\,dx$",
+        "$\\displaystyle \\int_4^8(x+2)\\,dx$",
+        "$\\displaystyle \\int_2^6(x+2)\\,dx$"
+      ],
+      "solution": "The first strip starts at $x=2$ and the last ends at $x=6$. Each extends from the axis to $y=x+2$.\n\n- A includes the unshaded region to the left.\n- B leaves out two units of height.\n- C uses the heights 4 and 8 as horizontal limits."
+    },
+    {
+      "title": "A solid of revolution",
+      "prompt": "The region beneath $y=2x$ rotates about the $x$-axis from $x=0$ to $x=3$. Which integral gives the volume?",
+      "figure": "q3-figure.svg",
+      "figure_alt": "A cone along the x-axis with a circular slice of radius 2x and thickness dx.",
+      "type": "mcq",
+      "answer": "A",
+      "choices": [
+        "$\\displaystyle \\int_0^3\\pi(2x)^2\\,dx$",
+        "$\\displaystyle \\int_0^3 2x\\,dx$",
+        "$\\displaystyle \\int_0^3 2\\pi(2x)\\,dx$",
+        "$\\displaystyle \\int_0^6\\pi(2x)^2\\,dx$"
+      ],
+      "solution": "Each disk has radius $2x$, so its face has area $\\pi(2x)^2$. Multiply by thickness $dx$ and add the disks from 0 to 3.\n\n- B gives the area under the line before rotation.\n- C uses the circumference of the disk.\n- D uses the final radius 6 for the length of the cone."
+    },
+    {
+      "title": "Concentric rings",
+      "prompt": "Which integral adds the thin rings to give the area of the full disk?",
+      "figure": "q4-figure.svg",
+      "figure_alt": "A disk of radius 6 with one ring of radius r and thickness dr.",
+      "type": "mcq",
+      "answer": "C",
+      "choices": [
+        "$\\displaystyle \\int_0^6\\pi r^2\\,dr$",
+        "$\\displaystyle \\int_0^{12}2\\pi r\\,dr$",
+        "$\\displaystyle \\int_0^6 2\\pi r\\,dr$",
+        "$\\displaystyle \\int_0^6 2\\pi(6)\\,dr$"
+      ],
+      "solution": "The radius grows from 0 to 6. A thin ring opens into a strip of length $2\\pi r$ and width $dr$.\n\n- A counts the entire inner disk at each step.\n- B uses the diameter 12 as the final radius.\n- D gives every ring the outer circumference."
+    },
+    {
+      "title": "A polar area element",
+      "prompt": "Which integral covers the entire disk of radius $5$ in polar coordinates?",
+      "figure": "q5-figure.svg",
+      "figure_alt": "A small curved sector inside a disk. Its angle is dθ and its radial thickness is dr.",
+      "type": "mcq",
+      "answer": "B",
+      "choices": [
+        "$\\displaystyle \\int_0^\\pi\\int_0^5 r\\,dr\\,d\\theta$",
+        "$\\displaystyle \\int_0^{2\\pi}\\int_0^5 r\\,dr\\,d\\theta$",
+        "$\\displaystyle \\int_0^{2\\pi}\\int_0^5 1\\,dr\\,d\\theta$",
+        "$\\displaystyle \\int_0^{2\\pi}\\int_0^5 r^2\\,dr\\,d\\theta$"
+      ],
+      "solution": "The arc length is $r\\,d\\theta$ and the thickness is $dr$. The radius runs from 0 to 5 and the angle runs from $0$ to $2\\pi$ for one full turn.\n\n- A sweeps only half the disk.\n- C omits the radius that converts angle into arc length.\n- D multiplies by the radius twice."
+    }
+  ]
+}
