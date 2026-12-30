@@ -215,6 +215,7 @@ Practice quizzes and worked math material by course and topic.
 | [Math Material — Circle Area by Integration](topics/basic-math/math-material-circle-area-by-integration/content.md) | How can vertical strips give the area of a circle? | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-circle-area-by-integration/material.html) |
 | [Math Material — Find a Logarithmic Equation from a Table](topics/basic-math/math-material-logarithmic-equation-from-a-table/content.md) | How can we find the equation when x doubles and y increases by two? | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/math-material-logarithmic-equation-from-a-table/material.html) |
 | [AP Precalculus — Choosing the Correct Integral](topics/basic-math/ap-precalculus-choosing-the-correct-integral/content.md) | Choose the integral that represents the shaded area or the volume shown. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-choosing-the-correct-integral/quiz.html) |
+| [AP Precalculus — Quadratic and Cubic Inequalities](topics/basic-math/ap-precalculus-polynomial-inequalities/content.md) | Solve each inequality for $x$. | [Open](https://wolfmib.github.io/john-research-note/topics/basic-math/ap-precalculus-polynomial-inequalities/quiz.html) |
 
 ## Malti
 
